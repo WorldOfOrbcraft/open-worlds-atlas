@@ -3,6 +3,15 @@
 What this site needed and did not find in Orbcraft, written as general capabilities (not patches for this site),
 with the stand-in the site uses meanwhile.
 
+## After 0.20.0 (2026-12-12)
+
+- Met: 3 (the `LabelProjection` cast is gone). 4 is available as `createRegistry([...], {open: true})`; the site still
+  calls `modelProblems`/`modelRules` directly, which gives the same checks.
+- Still open: 1 (region labels in the shared layout), 2 (markers as layout obstacles), 5 (a folder both precompressed
+  and data), 6 (fixed-view comparison as a command).
+- Behaviour taken from 0.20.0: region topologies are encoded with `ringStarts: false` (same format, arcs split only at
+  junctions; grayshore 56 arcs, valdris 18).
+
 ## Open (Orbcraft 0.17.0)
 
 1. **A region painter that takes part in `layoutLabels`.** Point and graticule labels share one layout, but region

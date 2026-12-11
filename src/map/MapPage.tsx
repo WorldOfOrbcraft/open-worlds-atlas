@@ -10,7 +10,7 @@ import { decodeRecords, decodeRegionTopology, type ContentEntity, type Region, t
 import { createRegionPainter, featurePaths, type MapKeepOut, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
 import { pickFirst, pointPicker, regionPicker, type Picker } from '@dajiaohuang/orbcraft/overlays/pick'
 import { graticule, scaleBar } from '@dajiaohuang/orbcraft/guides'
-import { graticuleLabelRequests, layoutLabels, placedLabelBoxes, pointLabelCandidates, POINTS_FIRST, type LabelProjection, type LabelRequest } from '@dajiaohuang/orbcraft/labels'
+import { graticuleLabelRequests, layoutLabels, placedLabelBoxes, pointLabelCandidates, POINTS_FIRST, type LabelRequest } from '@dajiaohuang/orbcraft/labels'
 import { fitPlaneCamera, fitPlaneZoom, planeScaleBar, type PlaneCameraFrame } from '@dajiaohuang/orbcraft/view'
 import { mapCameras, mountCameraView, planeCameras, type CameraViewFrame } from '@dajiaohuang/orbcraft/view/interact'
 import type { GeoProjection } from 'd3-geo'
@@ -140,8 +140,7 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
       return { kind: 'point', width, height: 14, candidates: pointLabelCandidates(x, y, width, 14, { positions: ['e', 'ne', 'se', 'w', 'nw', 'sw'] }), data: { text, kind: 'point' } }
     })
     ctx.font = GRATICULE_FONT
-    // 0.17.0 types a d3 projection's `stream` too narrowly for LabelProjection (fixed after 0.17.0, #116): a cast.
-    for (const r of graticuleLabelRequests(lines, projection as unknown as LabelProjection, { measure: t => [ctx.measureText(t).width + 2, 12], extent: [[0, 0], [w, h]] })) {
+    for (const r of graticuleLabelRequests(lines, projection, { measure: t => [ctx.measureText(t).width + 2, 12], extent: [[0, 0], [w, h]] })) {
       requests.push({ ...r, data: { text: r.data!.text, kind: 'graticule' } })
     }
     const controls: MapKeepOut = [w - 48, 0, w, 90]
