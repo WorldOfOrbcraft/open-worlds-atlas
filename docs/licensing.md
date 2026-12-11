@@ -52,6 +52,19 @@ agents, whatever its content licence allows. An earlier draft fetched 36 of its 
 Those copies, the entries drafted from them and the fetch script's Elegor list have been deleted, and the site does
 not fetch Elegor pages any more.
 
+## robots.txt of the sources (checked 2026-12-11)
+
+Each host the site's sources come from, read for its rules on AI agents before anything was taken from it
+(common rule: a host that refuses AI agents is not used, and no other route around the refusal is tried).
+
+| Source | robots.txt | Result | Use |
+| --- | --- | --- | --- |
+| github.com (filiph/grayshore, offendingcommit/valdris, nvkelso/natural-earth-vector) | <https://github.com/robots.txt>, accessed 2026-12-11 | allowed: ClaudeBot has its own group with `Crawl-delay: 1` and path rules (`Disallow: /*/raw/`, `/*/tree/`, `/*/*/commits/`, …); repository pages are not refused, and there is no `Disallow: /` or `ai-train=no` for it | the two setting repositories, cloned once at pinned commits (`bun run sources`) |
+| raw.githubusercontent.com (Natural Earth GeoJSON) | <https://raw.githubusercontent.com/robots.txt>, accessed 2026-12-11 | none (HTTP 404) | two GeoJSON files at a pinned commit |
+| www.naturalearthdata.com (terms of use) | <https://www.naturalearthdata.com/robots.txt>, accessed 2026-12-11 | allowed: `User-agent: *` with only `Disallow: /wp-admin/` | the terms page, read once |
+| offendingcommit.github.io (Valdris online version) | <https://offendingcommit.github.io/robots.txt>, accessed 2026-12-11 | none (HTTP 404) | linked only; nothing fetched |
+| lore.elegor.world (Elegor) | <https://lore.elegor.world/robots.txt>, accessed 2026-12-11 | disallowed: ClaudeBot and anthropic-ai refused, `ai-train=no` | not used (see above) |
+
 ## Common to both worlds
 
 - The site is unofficial and non-commercial: no ads, no sales, no affiliate links. Every page carries that notice

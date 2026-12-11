@@ -19,6 +19,8 @@ interface PlaneView { k: number, x: number, y: number }
 interface Point { ref: string, name: { en: string, zh?: string }, at: [number, number], kind: string }
 
 const FILL: Record<string, string> = { land: '#e9e2cf', water: '#c9dbe6' }
+// `map-drawn` marks the first frame with the map on it, for orbcraft-phone-perf and the smoke test.
+let markedDrawn = false
 const LAND_TINTS = ['#e8dcc0', '#dfe5c8', '#e6d3c3', '#d9e0d3', '#ece0cc', '#e1d6e2']
 
 export default function MapPage({ index, world, focus }: { index: SiteIndex, world: WorldId, focus?: string }) {
@@ -162,6 +164,7 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
       ctx.font = '11px system-ui, sans-serif'
       ctx.fillText(sb.m >= 1000 ? `${sb.m / 1000} km` : `${sb.m} m`, w - 20 - sb.px, h - 22)
     }
+    if (!markedDrawn) { markedDrawn = true; performance.mark('map-drawn') }
   }, [projection, data, selected, hover, lang, points])
 
   // Picking: a point within 9 px, else the region under the pointer.

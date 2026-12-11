@@ -1,29 +1,29 @@
 // The built site in headless Chrome (needs `bun run build`): switching world keeps the page (no reload), the map
 // draws and a click on a placed point opens its card, an entry links back, and search finds Chinese names.
 import { afterAll, beforeAll, expect, test } from 'bun:test'
-import { existsSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
+import { serveVercel, type ServedSite } from '@dajiaohuang/orbcraft/site'
 import { chromium, type Browser, type Page } from 'playwright-core'
 
 const chrome = ['C:/Program Files/Google/Chrome/Application/chrome.exe', '/usr/bin/google-chrome', '/usr/bin/chromium'].find(existsSync)
-const port = 4391
-let server: ReturnType<typeof Bun.spawn>, browser: Browser, page: Page
+let server: ServedSite, browser: Browser, page: Page, origin = ''
 const errors: string[] = []
 
 beforeAll(async () => {
   if (!existsSync(new URL('../dist/index.html', import.meta.url))) throw Error('run `bun run build` first')
   if (!chrome) throw Error('no Chrome found')
-  server = Bun.spawn([process.execPath, 'scripts/serve.ts', String(port)], { cwd: `${import.meta.dir}/..`, stdout: 'ignore', stderr: 'inherit' })
-  let up = false
-  for (let i = 0; i < 100 && !up; i++) { try { up = (await fetch(`http://localhost:${port}/`)).ok } catch { await Bun.sleep(100) } }
-  if (!up) throw Error('the test server did not start')
+  // The build as Vercel serves it, by the committed vercel.json (Orbcraft serveVercel, a free port).
+  const vercel = JSON.parse(readFileSync(new URL('../vercel.json', import.meta.url), 'utf8'))
+  server = await serveVercel({ dir: `${import.meta.dir}/../dist`, config: vercel })
+  origin = server.origin
   browser = await chromium.launch({ executablePath: chrome, headless: true })
   page = await browser.newPage({ viewport: { width: 1200, height: 860 }, locale: 'zh-CN' })
   page.on('pageerror', e => errors.push(String(e)))
 }, 20000)
-afterAll(async () => { await browser?.close(); server?.kill() })
+afterAll(async () => { await browser?.close(); await server?.close() })
 
 test('switching worlds does not reload the page', async () => {
-  await page.goto(`http://localhost:${port}/grayshore`, { waitUntil: 'networkidle' })
+  await page.goto(`${origin}/grayshore`, { waitUntil: 'networkidle' })
   await page.evaluate(() => { (window as any).__marker = 1 })
   await page.click('nav.worlds a:has-text("瓦尔德里斯")')
   await page.waitForSelector('h1:has-text("瓦尔德里斯")')
@@ -36,7 +36,7 @@ test('switching worlds does not reload the page', async () => {
 }, 20000)
 
 test('the Valdris map draws and a point opens its card', async () => {
-  await page.goto(`http://localhost:${port}/valdris/map?at=grimhaven`, { waitUntil: 'networkidle' })
+  await page.goto(`${origin}/valdris/map?at=grimhaven`, { waitUntil: 'networkidle' })
   await page.waitForTimeout(400)
   await page.waitForSelector('.map-card h2')
   expect(await page.textContent('.map-card h2')).toContain('格里姆黑文')
@@ -55,7 +55,7 @@ test('the Valdris map draws and a point opens its card', async () => {
 }, 20000)
 
 test('dragging pans the map and the zoom buttons zoom', async () => {
-  await page.goto(`http://localhost:${port}/grayshore/map`, { waitUntil: 'networkidle' })
+  await page.goto(`${origin}/grayshore/map`, { waitUntil: 'networkidle' })
   await page.waitForTimeout(300)
   const shot = () => page.locator('canvas.map').screenshot()
   const before = await shot()
@@ -71,7 +71,7 @@ test('dragging pans the map and the zoom buttons zoom', async () => {
 }, 20000)
 
 test('search finds a Chinese name across worlds', async () => {
-  await page.goto(`http://localhost:${port}/`, { waitUntil: 'networkidle' })
+  await page.goto(`${origin}/`, { waitUntil: 'networkidle' })
   await page.fill('form.search input', '灯塔')
   await page.press('form.search input', 'Enter')
   await page.waitForSelector('ul.entries li')

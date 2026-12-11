@@ -1,10 +1,8 @@
 // After vite build: checks the first-screen budget (the entry chunk and every chunk it imports statically, Brotli
-// at quality 11, at most 160 KB), then precompresses scripts, styles and JSON for Vercel (Orbcraft
-// precompressAssets: <dir>-br and <dir>-identity, picked by vercel.json's rewrites). The encoded maps (.bin) stay
-// as they are. Writes dist/budget.json with the numbers.
+// at quality 11, at most 160 KB) and writes dist/budget.json with the numbers. Precompression for Vercel follows
+// in `orbcraft-site precompress` (site.config.mjs), with the extensions vercel.json serves.
 import { readFileSync, writeFileSync } from 'node:fs'
 import { brotliCompressSync, constants } from 'node:zlib'
-import { precompressAssets } from '@dajiaohuang/orbcraft/bundler'
 
 const dist = new URL('../dist/', import.meta.url)
 const html = readFileSync(new URL('index.html', dist), 'utf8')
@@ -31,7 +29,3 @@ writeFileSync(new URL('budget.json', dist), JSON.stringify(budget, null, 1))
 console.log(`first screen: ${js.length} scripts, ${(first / 1024).toFixed(1)} KB brotli (+ css ${(styles / 1024).toFixed(1)} KB)`)
 if (first > budget.limit) { console.error('first-screen JS over 160 KB brotli'); process.exit(1) }
 
-for (const dir of ['dist/assets', 'dist/data']) {
-  const r = await precompressAssets({ dir, include: /\.(?:js|css|json)$/ })
-  console.log(`${dir}: precompressed ${JSON.stringify(r).slice(0, 160)}`)
-}

@@ -8,7 +8,7 @@ One site shell serves both, and switching between them never reloads the page.
 | **Grayshore** 灰岸 | CC0 | [filiph/grayshore](https://github.com/filiph/grayshore) | Real San Francisco Bay coastline (Natural Earth), divided into parts by this site |
 | **Valdris** 瓦尔德里斯 | CC BY-SA 4.0 | [offendingcommit/valdris](https://github.com/offendingcommit/valdris) | Illustrative plane map drawn by this site from the vault's directions |
 
-The repository also serves as a public example for [Orbcraft](https://github.com/WorldOfOrbcraft/orbcraft) 0.15.9:
+The repository also serves as a public example for [Orbcraft](https://github.com/WorldOfOrbcraft/orbcraft) 0.17.0:
 a small site that uses the library's content packs, region topology, encodings and map drawing instead of
 writing its own, and that you can copy to start a new world atlas (see below).
 
@@ -31,9 +31,8 @@ scripts/
   maps/valdris.ts           authors Valdris' coarse map (plane frame, metres)
   maps/grayshore.ts         cuts the Bay Area from Natural Earth and divides it into parts
   fetch-sources.ts          recreates .sources/ (setting repositories at pinned commits, Natural Earth)
-  postbuild.ts              first-screen budget (≤ 160 KB Brotli) and Brotli precompression for Vercel
-  vercel-config.ts          writes vercel.json (Orbcraft vercelBrotliRoutes, cache headers, routes)
-  serve.ts                  serves dist/ the way vercel.json does, for tests and measurements
+  postbuild.ts              first-screen budget (≤ 160 KB Brotli), dist/budget.json
+site.config.mjs             the site kit (orbcraft-site): vercel.json, precompression, serve, smoke test, checks
 src/
   app/                      the shell, routes (History API) and pages; imports no Orbcraft drawing code
   map/MapPage.tsx           the map (lazy chunk): createRegionPainter, featurePaths, graticule, scaleBar
@@ -46,10 +45,11 @@ tests/                      data checks and browser interaction tests
 
 ```sh
 bun install --frozen-lockfile
-bun run check        # typecheck, content check, data build dry run
-bun run build        # data, site, budget and precompression → dist/
+bun run check        # typecheck, content check, data build dry run, vercel.json up to date, orbcraft-site check
+bun run build        # data, site, budget and precompression (orbcraft-site precompress) → dist/
 bun run test         # data tests and headless-Chrome interaction tests (needs a build and Chrome)
-bun run serve        # serve dist/ at http://localhost:4317
+bun run smoke        # every route at desktop and phone size in headless Chrome (orbcraft-site smoke)
+bun run serve        # serve dist/ as vercel.json says, on a free port (orbcraft-site serve)
 bun run dev          # Vite dev server (run `bun run data` first)
 bun run sources      # recreate .sources/ for writing or for the copy check
 bun run maps         # redraw worlds/*/map/regions.json (Grayshore needs .sources/)
@@ -70,7 +70,8 @@ bun run maps         # redraw worlds/*/map/regions.json (Grayshore needs .source
 | Sphere and plane projections | `createProjection`, `panCamera`, `zoomCamera`, `planeFrameProjection` | map |
 | Graticule, its labels, scale bar | `/guides` `graticule`, `graticuleLabels`, `scaleBar` | map |
 | Search in both languages without an index | `createScanSearch`, `searchDocumentsOf` | search page |
-| Bundling | `/bundler` `splitModules`, `copySharedChunks`, `firstScreenGuard`, `precompressAssets`, `vercelBrotliRoutes` | `vite.config.ts`, postbuild |
+| Bundling | `/bundler` `splitModules`, `copySharedChunks`, `firstScreenGuard` | `vite.config.ts` |
+| vercel.json, precompression, local serving, smoke test, .vercelignore and licensing checks | `/site`, `orbcraft-site` | `site.config.mjs` |
 
 ## Starting a new world atlas from this repository
 
@@ -97,8 +98,8 @@ bun run maps         # redraw worlds/*/map/regions.json (Grayshore needs .source
    format). Every entry needs both languages and 3–6 claims that cite a source file. Put places on the map in
    `map/places.json` only where the source says where they are, and mark them `illustrative` unless they are
    real-world data.
-6. Run `bun run check`, `bun run build` and `bun run test`, then `bun run vercel` to regenerate `vercel.json` (add
-   the world's id to the route list there).
+6. Add the world's id to `worlds` in `site.config.mjs` and run `bun run vercel` to regenerate `vercel.json`, then
+   `bun run build`, `bun run check`, `bun run test` and `bun run smoke`.
 
 ## Status
 
