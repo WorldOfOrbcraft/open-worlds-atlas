@@ -70,6 +70,23 @@ test('dragging pans the map and the zoom buttons zoom', async () => {
   expect(Buffer.compare(panned, await shot())).not.toBe(0)
 }, 20000)
 
+test('a tap picks what is under it, and a drag does not', async () => {
+  await page.goto(`${origin}/valdris/map`, { waitUntil: 'networkidle' })
+  await page.waitForTimeout(300)
+  expect(await page.locator('.map-card').count()).toBe(0)
+  const box = (await page.locator('canvas.map').boundingBox())!
+  // A drag ends without a pick.
+  await page.mouse.move(box.x + box.width / 2, box.y + box.height * 0.75)
+  await page.mouse.down()
+  await page.mouse.move(box.x + box.width / 2 + 60, box.y + box.height * 0.75 + 20, { steps: 5 })
+  await page.mouse.up()
+  expect(await page.locator('.map-card').count()).toBe(0)
+  // A tap on the land picks the region (or a place) there and opens its card.
+  await page.mouse.click(box.x + box.width / 2 + 60, box.y + box.height * 0.75 + 20)
+  await page.waitForSelector('.map-card h2')
+  expect((await page.textContent('.map-card h2'))!.length).toBeGreaterThan(0)
+}, 20000)
+
 test('search finds a Chinese name across worlds', async () => {
   await page.goto(`${origin}/`, { waitUntil: 'networkidle' })
   await page.fill('form.search input', '灯塔')
