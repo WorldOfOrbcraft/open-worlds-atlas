@@ -1,7 +1,8 @@
 // An entry: its text, where it is on the map, what it rests on (claims, each with its nature and source) and
 // what the sources leave open.
 import { useEffect, useState } from 'react'
-import type { Claim, ContentEntity, ContentPack, SourceRecord } from '@dajiaohuang/orbcraft/content'
+import type { CitationLocator, Claim, ContentEntity, ContentPack, SourceRecord } from '@dajiaohuang/orbcraft/content'
+import { formatLocator } from '@dajiaohuang/orbcraft/content/model'
 import { loadEntity } from '../../data/load'
 import { ENTRY_KINDS, idOfRef, refOf, type SiteIndex, type WorldId } from '../../data/types'
 import { Link, Markdown, pick, T, useLang, useT } from '../ui'
@@ -40,6 +41,9 @@ export default function EntryPage({ index, world, id }: { index: SiteIndex, worl
   const pending = typeof e.attributes?.pending === 'string' ? e.attributes.pending.split('\n') : []
   const files = (e.attributes?.sources as string[] | undefined) ?? []
   const placed = !!e.places?.length
+  // How the position was arrived at (Orbcraft Placement): measured for real-world places, else inferred from the
+  // setting's directions on an illustrative map.
+  const placement = e.places?.[0]?.placement
   // Entries that point here.
   const backlinks = (outline?.entities ?? []).filter(x => x.ref !== e.ref && ((x.attributes?.related as string[] | undefined) ?? []).includes(e.ref))
   const inRegion = (outline?.entities ?? []).filter(x => x.ref !== e.ref && x.regions?.some(r => r.endsWith('/' + id)))
@@ -54,8 +58,9 @@ export default function EntryPage({ index, world, id }: { index: SiteIndex, worl
         {regionEntity && <><T en="Region" zh="所在地区" />: <Link to={{ page: 'entry', world, id: idOfRef(regionEntity.ref) }}>{pick(regionEntity.name, lang)}</Link> </>}
         {(placed || (info.map.kind !== 'none' && region === undefined && kind === 'region')) &&
           <Link to={{ page: 'map', world, focus: id }} className="button"><T en="Show on the map" zh="在地图上查看" /></Link>}
-        {placed && e.places![0].claims?.length === 0 && <span className="tag"><T en="position illustrative" zh="位置为示意" /></span>}
+        {placed && placement?.basis !== 'measured' && <span className="tag"><T en="position illustrative" zh="位置为示意" /></span>}
       </p>
+      {placement?.note && <p className="note"><T en="Placed on the map" zh="地图上的位置" />: <span lang="en">{pick(placement.note, 'en')}</span></p>}
       {e.body ? <div className="body"><Markdown text={pick(e.body, lang)} /></div>
         : <p className="note"><T en="Only a gazetteer line so far." zh="目前只有地名录中的一句说明。" /></p>}
       {typeof e.attributes?.hint === 'object' && e.attributes.hint && <p className="note"><T en="Where the sources put it" zh="原作中的方位" />: {pick(e.attributes.hint as any, lang)}</p>}
@@ -84,7 +89,7 @@ export default function EntryPage({ index, world, id }: { index: SiteIndex, worl
           return (
             <li key={c.id}>
               <span className={`nature ${c.nature}`}>{pick(NATURE[c.nature], lang)}</span> {pick(c.statement, lang)}
-              {src && <span className="src"> — {src.url ? <a href={sourceHref(src, link.pages)}>{src.title}</a> : src.title}{link.pages ? `, ${link.pages}` : ''}</span>}
+              {src && <span className="src"> — {src.url ? <a href={sourceHref(src, link.locator)}>{src.title}</a> : src.title}{link.locator ? `, ${formatLocator(link.locator, { language: lang })}` : ''}</span>}
             </li>
           )
         })}</ul>
@@ -94,8 +99,8 @@ export default function EntryPage({ index, world, id }: { index: SiteIndex, worl
   )
 }
 
-function sourceHref(src: SourceRecord, pages?: string) {
-  const file = pages?.split(' § ')[0]
+function sourceHref(src: SourceRecord, locator?: CitationLocator) {
+  const file = locator?.title
   if (!file) return src.url!
   if (/^https?:/.test(file)) return file
   if (src.url?.startsWith('https://github.com/') && src.locator?.startsWith('commit ')) {

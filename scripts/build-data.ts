@@ -13,6 +13,7 @@ import {
   serializeContentPack, splitContentPack, topologyStats, validateContentPack,
   type Claim, type ContentEntity, type ContentEvent, type ContentPack, type ContentRelation, type Region, type RegionLayer, type SourceRecord,
 } from '@dajiaohuang/orbcraft/content'
+import { modelProblems, modelRules } from '@dajiaohuang/orbcraft/content/model'
 import {
   ENTITY_TYPE, WORLD_IDS, refOf, type DraftEntry, type DraftEvent, type DraftFile, type DraftPlace, type DraftRoute,
   type PlacedPoint, type SiteIndex, type WorldSpec,
@@ -51,7 +52,8 @@ for (const id of WORLD_IDS) {
     claims.push({
       id: `${id}:claim:${cid}`, subject, nature, confidence: 'high',
       statement: { en: c.en, zh: c.zh },
-      links: [{ sourceId: src.source.id, relation: 'supports', ...(src.locator || c.section ? { pages: [src.locator, c.section].filter(Boolean).join(' § ') } : {}) }],
+      // Where in the source: the file of the repository (the source record names the commit) and its section.
+      links: [{ sourceId: src.source.id, relation: 'supports', ...(src.locator || c.section ? { locator: { kind: 'page', ...(src.locator ? { title: src.locator } : {}), ...(c.section ? { anchor: c.section } : {}) } } : {}) }],
     })
     return `${id}:claim:${cid}`
   }
@@ -182,9 +184,11 @@ for (const id of WORLD_IDS) {
     frames: [spec.frame], sources, claims, entities, relations, events: contentEvents,
     ...(layers.length ? { regionLayers: layers } : {}),
   }
-  const problems = validateContentPack(pack)
+  // Claim locators and placements are checked by Orbcraft's model (./content/model: modelProblems, modelRules) as
+  // well as the core validation; the core vocabulary itself stays open (site attributes are not declared per type).
+  const problems = [...validateContentPack(pack), ...modelProblems(pack)]
   if (problems.length) { console.error(`${id}: pack problems`, problems.slice(0, 10)); failed = true }
-  const audit = auditContentPack(pack)
+  const audit = auditContentPack(pack, { rules: modelRules })
   const serious = audit.issues.filter(i => i.severity === 'error')
   console.log(`${id}: ${entities.length} entities, ${contentEvents.length} events, ${claims.length} claims, audit ${audit.issues.length} notes (${serious.length} errors)`)
   if (serious.length) { console.error(serious.slice(0, 10)); failed = true }
@@ -220,9 +224,13 @@ for (const id of WORLD_IDS) {
 if (!dry) writeFileSync(new URL('index.json', out), JSON.stringify(index))
 if (failed) process.exit(1)
 
+// A place on the map and how its position was arrived at (Orbcraft Placement): real-world coordinates are
+// measured; a position on an authored map is inferred from the directions the setting gives (the note says which).
 function placeOf(spec: WorldSpec, ref: string, label: ContentEntity['name'], at: PlacedPoint, claimIds: string[]) {
+  const measured = at.nature === 'scientific'
   return {
     kind: 'place' as const, position: at.at, label, ref, frame: spec.frame.id,
-    claims: at.nature === 'scientific' ? claimIds : [],
+    placement: { basis: measured ? 'measured' : 'inferred', ...(at.note ? { note: { en: at.note } } : {}), ...(measured ? { claims: claimIds } : {}) },
+    claims: measured ? claimIds : [],
   }
 }
