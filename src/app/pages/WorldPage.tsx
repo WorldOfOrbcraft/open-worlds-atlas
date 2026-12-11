@@ -1,4 +1,4 @@
-// The home page (the three worlds) and a world's page (what it is, its licence, its entries by kind).
+// The home page (the two worlds) and a world's page (what it is, its licence, its entries by kind).
 import { useEffect, useState } from 'react'
 import type { ContentEntity, ContentPack } from '@dajiaohuang/orbcraft/content'
 import { loadOutline } from '../../data/load'
@@ -11,8 +11,8 @@ export function HomePage({ index }: { index: SiteIndex }) {
     <>
       <section className="intro">
         <h1><T en="Open Worlds Atlas" zh="开放世界图集" /></h1>
-        <p><T en="Three small fantasy worlds whose creators released them under open licences, mapped and described in English and Chinese. Each world keeps its own sources, licence and attribution."
-          zh="三个以开放许可发布的小型奇幻世界，以中英双语绘图与介绍。每个世界各自保留来源、许可与署名。" /></p>
+        <p><T en="Two small fantasy worlds whose creators released them under open licences, mapped and described in English and Chinese. Each world keeps its own sources, licence and attribution."
+          zh="两个以开放许可发布的小型奇幻世界，以中英双语绘图与介绍。每个世界各自保留来源、许可与署名。" /></p>
       </section>
       <div className="cards">
         {index.worlds.map(w => (

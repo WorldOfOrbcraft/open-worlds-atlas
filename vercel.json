@@ -43,11 +43,11 @@
       "destination": "/index.html"
     },
     {
-      "source": "/:world(grayshore|valdris|elegor)",
+      "source": "/:world(grayshore|valdris)",
       "destination": "/index.html"
     },
     {
-      "source": "/:world(grayshore|valdris|elegor)/:rest*",
+      "source": "/:world(grayshore|valdris)/:rest*",
       "destination": "/index.html"
     }
   ],

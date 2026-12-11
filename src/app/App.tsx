@@ -1,4 +1,4 @@
-// The shell shared by the three worlds: header with the world switcher, language and search; the page; the
+// The shell shared by the two worlds: header with the world switcher, language and search; the page; the
 // footer with the notice and the current world's attribution. Changing world or page swaps the page in place.
 import { lazy, Suspense, useEffect, useState, type FormEvent } from 'react'
 import type { Lang, SiteIndex, WorldId } from '../data/types'
@@ -58,8 +58,8 @@ export function App() {
         )}
       </main>
       <footer className="foot">
-        <p><T en="An unofficial, non-commercial fan atlas. Not affiliated with or endorsed by the creators of Grayshore, Valdris or Elegor."
-          zh="非官方、非商业的爱好者图集，与灰岸、瓦尔德里斯、埃莱戈尔的创作者无关联，也未获其认可。" /></p>
+        <p><T en="An unofficial, non-commercial fan atlas. Not affiliated with or endorsed by the creators of Grayshore or Valdris."
+          zh="非官方、非商业的爱好者图集，与灰岸、瓦尔德里斯的创作者无关联，也未获其认可。" /></p>
         {info ? <p className="attribution">{pick(info.attribution, lang)}</p> : (index?.worlds ?? []).map(w => <p key={w.id} className="attribution">{pick(w.attribution, lang)}</p>)}
         <p><Link to={{ page: 'about' }}><T en="Licences, sources and how to reuse this atlas" zh="许可、来源与复用方法" /></Link></p>
       </footer>

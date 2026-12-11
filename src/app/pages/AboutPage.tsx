@@ -7,8 +7,8 @@ export function AboutPage({ index }: { index: SiteIndex }) {
   return (
     <article className="entry">
       <h1><T en="Licences and sources" zh="许可与来源" /></h1>
-      <p><T en="This atlas is unofficial and non-commercial. Each world below is used under the licence its creators chose; the text here is written for this site in its own words, and the site's own versions are shared under the same terms as each world (CC0 for Grayshore, CC BY-SA 4.0 for Valdris, CC BY 4.0 for Elegor). No images, logos or fonts of the projects are used."
-        zh="本图集为非官方、非商业作品。以下各世界均按其创作者选择的许可使用；本站文字以自己的话写成，并按各世界相同的条款共享（灰岸 CC0、瓦尔德里斯 CC BY-SA 4.0、埃莱戈尔 CC BY 4.0）。本站不使用各项目的图片、标志或字体。" /></p>
+      <p><T en="This atlas is unofficial and non-commercial. Each world below is used under the licence its creators chose; the text here is written for this site in its own words, and the site's own versions are shared under the same terms as each world (CC0 for Grayshore, CC BY-SA 4.0 for Valdris). No images, logos or fonts of the projects are used."
+        zh="本图集为非官方、非商业作品。以下各世界均按其创作者选择的许可使用；本站文字以自己的话写成，并按各世界相同的条款共享（灰岸 CC0、瓦尔德里斯 CC BY-SA 4.0）。本站不使用各项目的图片、标志或字体。" /></p>
       {index.worlds.map(w => (
         <section key={w.id}>
           <h2>{pick(w.title, lang)}</h2>

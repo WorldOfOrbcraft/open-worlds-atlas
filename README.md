@@ -1,13 +1,12 @@
 # Open Worlds Atlas · 开放世界图集
 
-An unofficial, non-commercial, bilingual (English and Chinese) atlas of three openly licensed fantasy worlds.
-One site shell serves all three, and switching between them never reloads the page.
+An unofficial, non-commercial, bilingual (English and Chinese) atlas of two openly licensed fantasy worlds.
+One site shell serves both, and switching between them never reloads the page.
 
 | World | Licence | Source | Map |
 | --- | --- | --- | --- |
 | **Grayshore** 灰岸 | CC0 | [filiph/grayshore](https://github.com/filiph/grayshore) | Real San Francisco Bay coastline (Natural Earth), divided into parts by this site |
 | **Valdris** 瓦尔德里斯 | CC BY-SA 4.0 | [offendingcommit/valdris](https://github.com/offendingcommit/valdris) | Illustrative plane map drawn by this site from the vault's directions |
-| **Elegor** 埃莱戈尔 | CC BY 4.0 | [elegor.world](https://elegor.world), [Compendium](https://lore.elegor.world) | None: the geography is not published yet |
 
 The repository also serves as a public example for [Orbcraft](https://github.com/WorldOfOrbcraft/orbcraft) 0.15.9:
 a small site that uses the library's content packs, region topology, encodings and map drawing instead of
@@ -31,7 +30,7 @@ scripts/
   check-content.ts          shape, both languages, links, sources, and the copy check (12-word runs)
   maps/valdris.ts           authors Valdris' coarse map (plane frame, metres)
   maps/grayshore.ts         cuts the Bay Area from Natural Earth and divides it into parts
-  fetch-sources.ts          recreates .sources/ (setting repositories at pinned commits, Elegor pages, Natural Earth)
+  fetch-sources.ts          recreates .sources/ (setting repositories at pinned commits, Natural Earth)
   postbuild.ts              first-screen budget (≤ 160 KB Brotli) and Brotli precompression for Vercel
   vercel-config.ts          writes vercel.json (Orbcraft vercelBrotliRoutes, cache headers, routes)
   serve.ts                  serves dist/ the way vercel.json does, for tests and measurements
@@ -80,7 +79,7 @@ bun run maps         # redraw worlds/*/map/regions.json (Grayshore needs .source
    use or AI-generated derivative work, stop there.
 2. **Copy the shell.** Keep `src/`, `scripts/`, `tests/`, `vite.config.ts`, `package.json` and `vendor/`. Delete
    the worlds you do not need. A site with a single world can keep the switcher: it simply shows one tab.
-3. **Describe the world** in `worlds/<id>/world.json`, modelled on the three here:
+3. **Describe the world** in `worlds/<id>/world.json`, modelled on the two here:
    - `frame`. A planet is `shape: 'sphere'` with an explicit `radiusM`, or with `radiusStatus: 'unknown'` when the
      source gives none. A flat map is `shape: 'plane'` with an `extent` in metres (x east, y north).
    - `time`. Choose a `fictional` axis: stored values are `epochOffset − year`.

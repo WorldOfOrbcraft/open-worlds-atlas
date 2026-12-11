@@ -18,8 +18,8 @@ const config = {
     ...assets.rewrites, ...data.rewrites,
     { source: '/about', destination: '/index.html' },
     { source: '/search', destination: '/index.html' },
-    { source: '/:world(grayshore|valdris|elegor)', destination: '/index.html' },
-    { source: '/:world(grayshore|valdris|elegor)/:rest*', destination: '/index.html' },
+    { source: '/:world(grayshore|valdris)', destination: '/index.html' },
+    { source: '/:world(grayshore|valdris)/:rest*', destination: '/index.html' },
   ],
   headers: [
     ...assets.headers, ...data.headers,

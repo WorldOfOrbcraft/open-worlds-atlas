@@ -1,4 +1,4 @@
-// Search across the three worlds with Orbcraft's scan search (no index to build or ship; it finds a word
+// Search across the two worlds with Orbcraft's scan search (no index to build or ship; it finds a word
 // anywhere inside names, aliases and summaries, in either language, Chinese included).
 import { useEffect, useState } from 'react'
 import { createScanSearch, searchDocumentsOf, type ContentEntity, type ScanSearch } from '@dajiaohuang/orbcraft/content'

@@ -7,7 +7,7 @@ import lighthouse from 'lighthouse'
 import * as chromeLauncher from 'chrome-launcher'
 
 const base = process.argv[2] ?? 'http://localhost:4317'
-const pages = ['/', '/valdris', '/valdris/map', '/grayshore/map', '/valdris/entries/grimhaven', '/elegor/timeline']
+const pages = ['/', '/valdris', '/valdris/map', '/grayshore/map', '/valdris/entries/grimhaven', '/valdris/timeline']
 const chrome = await chromeLauncher.launch({ chromePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', chromeFlags: ['--headless=new'] })
 const results: Record<string, unknown>[] = []
 try {

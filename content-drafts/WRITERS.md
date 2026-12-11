@@ -1,6 +1,6 @@
 # Writer brief (shared by every drafting batch)
 
-You draft reader entries for an unofficial, non-commercial fan atlas of three openly licensed fantasy
+You draft reader entries for an unofficial, non-commercial fan atlas of two openly licensed fantasy
 settings. Editors check and merge your drafts; you only write the JSON file you are given.
 
 ## Sources
@@ -9,11 +9,6 @@ Read only the files you are told to read under `D:\repo\open-worlds-atlas\.sourc
 
 - Valdris: `.sources/valdris/` (Markdown, CC BY-SA 4.0, "the Valdris community", github.com/offendingcommit/valdris).
 - Grayshore: `.sources/grayshore/` (Markdown, CC0, Filip Hracek, github.com/filiph/grayshore).
-- Elegor: `.sources/elegor/*.txt` are text dumps of web pages (CC BY 4.0, Davide Ravasi, Riccardo Ravasi and the
-  Elegor Society). A file name maps to its URL: `main_<page>.html.txt` is `https://elegor.world/<page>`
-  (`main_index` is the home page); any other `a_b_c.html.txt` is `https://lore.elegor.world/a/b/c` (underscores
-  become slashes; `history_ages_modern-age` is `https://lore.elegor.world/history/ages/modern-age`). Ignore the
-  page chrome (menus, "Cite this entry", footers, newsletter boxes).
 
 ## Rules
 
