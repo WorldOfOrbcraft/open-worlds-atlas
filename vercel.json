@@ -3,9 +3,10 @@
   "framework": "vite",
   "installCommand": "bun install --frozen-lockfile",
   "buildCommand": "bun run build",
+  "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/assets/:file(.+\\.(?:js|css|json))",
+      "source": "/assets/:file(.+\\.(?:js|mjs|cjs|css|json|map|svg|txt|xml|wat|bin|pbf|wasm|geojson|topojson))",
       "has": [
         {
           "type": "header",
@@ -16,11 +17,11 @@
       "destination": "/assets-br/:file"
     },
     {
-      "source": "/assets/:file(.+\\.(?:js|css|json))",
+      "source": "/assets/:file(.+\\.(?:js|mjs|cjs|css|json|map|svg|txt|xml|wat|bin|pbf|wasm|geojson|topojson))",
       "destination": "/assets-identity/:file"
     },
     {
-      "source": "/data/:file(.+\\.(?:js|css|json))",
+      "source": "/data/:file(.+\\.(?:js|mjs|cjs|css|json|map|svg|txt|xml|wat|bin|pbf|wasm|geojson|topojson))",
       "has": [
         {
           "type": "header",
@@ -31,7 +32,7 @@
       "destination": "/data-br/:file"
     },
     {
-      "source": "/data/:file(.+\\.(?:js|css|json))",
+      "source": "/data/:file(.+\\.(?:js|mjs|cjs|css|json|map|svg|txt|xml|wat|bin|pbf|wasm|geojson|topojson))",
       "destination": "/data-identity/:file"
     },
     {
@@ -62,7 +63,7 @@
       ]
     },
     {
-      "source": "/assets/(.+\\.(?:js|css|json))",
+      "source": "/assets/(.+\\.(?:js|mjs|cjs|css|json|map|svg|txt|xml|wat|bin|pbf|wasm|geojson|topojson))",
       "headers": [
         {
           "key": "Vary",
@@ -71,7 +72,7 @@
       ]
     },
     {
-      "source": "/assets/(.+\\.(?:js|css|json))",
+      "source": "/assets/(.+\\.(?:js|mjs|cjs|css|json|map|svg|txt|xml|wat|bin|pbf|wasm|geojson|topojson))",
       "has": [
         {
           "type": "header",
@@ -91,12 +92,12 @@
       "headers": [
         {
           "key": "Cache-Control",
-          "value": "public, max-age=0, must-revalidate"
+          "value": "no-cache"
         }
       ]
     },
     {
-      "source": "/data/(.+\\.(?:js|css|json))",
+      "source": "/data/(.+\\.(?:js|mjs|cjs|css|json|map|svg|txt|xml|wat|bin|pbf|wasm|geojson|topojson))",
       "headers": [
         {
           "key": "Vary",
@@ -105,7 +106,7 @@
       ]
     },
     {
-      "source": "/data/(.+\\.(?:js|css|json))",
+      "source": "/data/(.+\\.(?:js|mjs|cjs|css|json|map|svg|txt|xml|wat|bin|pbf|wasm|geojson|topojson))",
       "has": [
         {
           "type": "header",
@@ -121,25 +122,7 @@
       ]
     },
     {
-      "source": "/data/(.*)\\.bin",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=0, must-revalidate"
-        }
-      ]
-    },
-    {
-      "source": "/",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "no-cache"
-        }
-      ]
-    },
-    {
-      "source": "/index.html",
+      "source": "/((?!assets/).*)",
       "headers": [
         {
           "key": "Cache-Control",

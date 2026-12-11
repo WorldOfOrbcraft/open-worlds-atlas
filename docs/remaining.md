@@ -24,5 +24,5 @@ First version: 2026-12-11.
 
 ## Site
 - Per-entry share images and a sitemap.
-- Desktop and mobile Lighthouse numbers are in perf/lighthouse.json. Re-measure after content growth.
+- Lighthouse numbers of the first version are in perf/lighthouse.json; later phone measurements (orbcraft-phone-perf) are in docs/performance.md. Re-measure after content growth.
 - Deployment (not done in this round; see the report).

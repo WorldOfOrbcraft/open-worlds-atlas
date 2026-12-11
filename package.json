@@ -7,15 +7,15 @@
   "scripts": {
     "dev": "vite",
     "data": "bun scripts/build-data.ts",
-    "build": "tsc --noEmit && bun scripts/build-data.ts && vite build && bun scripts/postbuild.ts",
+    "build": "tsc --noEmit && bun scripts/build-data.ts && vite build && bun scripts/postbuild.ts && orbcraft-site precompress",
     "typecheck": "tsc --noEmit && tsc -p tsconfig.scripts.json",
-    "check": "bun run typecheck && bun scripts/check-content.ts && bun scripts/build-data.ts --dry",
+    "check": "bun run typecheck && bun scripts/check-content.ts && bun scripts/build-data.ts --dry && orbcraft-site vercel --check && orbcraft-site check",
     "test": "bun test tests",
     "sources": "bun scripts/fetch-sources.ts",
-    "import": "bun scripts/import-drafts.ts",
-    "serve": "bun scripts/serve.ts",
+    "serve": "orbcraft-site serve",
+    "smoke": "orbcraft-site smoke",
     "maps": "bun scripts/maps/valdris.ts && bun scripts/maps/grayshore.ts",
-    "vercel": "bun scripts/vercel-config.ts"
+    "vercel": "orbcraft-site vercel"
   },
   "dependencies": {
     "@dajiaohuang/orbcraft": "file:vendor/dajiaohuang-orbcraft-0.17.0.tgz",
@@ -26,7 +26,6 @@
     "@types/bun": "^1.4.5",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "lighthouse": "^13.8.0",
     "playwright-core": "1.65.2",
     "polygon-clipping": "0.15.7",
     "typescript": "~5.9.3",
