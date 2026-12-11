@@ -3,7 +3,7 @@
 import type { Camera, ProjectionId } from '@dajiaohuang/orbcraft'
 import type { LocalizedText, TimeAxis, WorldFrame } from '@dajiaohuang/orbcraft/content'
 
-export const WORLD_IDS = ['grayshore', 'valdris', 'elegor'] as const
+export const WORLD_IDS = ['grayshore', 'valdris'] as const
 export type WorldId = typeof WORLD_IDS[number]
 export type Lang = 'en' | 'zh'
 

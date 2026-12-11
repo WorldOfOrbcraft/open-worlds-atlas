@@ -18,18 +18,11 @@ First version: 2026-12-11.
     grow upstream.
   - The coastline is Natural Earth 1:10m, coarse at Bay scale. A finer public-domain coast (for example the
     USGS/NOAA shoreline) would improve the map.
-- **Elegor**
-  - Species pages (humans, elves, dwarves, orcs, trows and others) and the four magic-tradition pages were empty
-    placeholders on 2026-12-11. Write them up when the Compendium fills them.
-  - Geography is unpublished: no map until the Compendium's Worlds pillar opens.
-  - 26 named places are listed without positions.
-  - The Glossary and the Voices pages are not yet used.
 - **All worlds**
   - The "open questions" notes are in English only.
   - The editors' check of each claim against its source covered spot checks, not every claim.
 
 ## Site
 - Per-entry share images and a sitemap.
-- An Elegor "worlds of the Nexus" diagram (illustrative) in place of a map.
 - Desktop and mobile Lighthouse numbers are in perf/lighthouse.json. Re-measure after content growth.
 - Deployment (not done in this round; see the report).

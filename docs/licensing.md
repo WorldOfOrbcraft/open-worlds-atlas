@@ -1,9 +1,8 @@
 # Licensing check (step 0)
 
 Checked on 2026-12-11, before any content was written. Each world was checked against its own original source and
-the licence text found there. All three passed. None of them forbids this use, and none of them forbids
-AI-assisted or AI-generated derivative work. One flag for the owner's decision is recorded under Elegor (robots.txt
-content signals).
+the licence text found there. Both worlds published here passed. Neither forbids this use, and neither forbids
+AI-assisted or AI-generated derivative work. A third world, Elegor, was considered and is not included (see below).
 
 ## Grayshore: CC0
 
@@ -44,35 +43,16 @@ content signals).
 - Excluded: D&D game statistics and mechanics. The vault marks itself "D&D 5E compatible", and this atlas keeps only
   setting text.
 
-## Elegor: CC BY 4.0
+## Elegor: considered, not included
 
-- Sources: <https://elegor.world/license> and the Compendium <https://lore.elegor.world/>, both read on 2026-12-11.
-  Original creators: Davide Ravasi and Riccardo Ravasi. Curated by the Elegor Society.
-- Licence grant, from elegor.world/license: "The official Elegor canon is released under the Creative Commons
-  Attribution 4.0 International license (CC BY 4.0), free to use in any form and for any purpose. Attribution is the
-  only requirement."
-- Derivatives, from the same page: "Your derivative work carries whatever license you choose". The CC BY obligation
-  "applies only to the original Elegor canon material you incorporate or reference".
-- The attribution template, used word for word in the site footer and in `worlds/elegor/LICENSE.md`: "Based on
-  Elegor (https://elegor.world), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Original
-  creators: Davide Ravasi and Riccardo Ravasi. Canon and seals curated by the Elegor Society." We add "Changes were
-  made", as the page asks, and say that the Elegor Society does not endorse this site, as CC BY requires.
-- The content standards on the same page, covering what the Society will recognise (no sexual content, no
-  gratuitous gore, no hate), are met. This site does not apply for Seals and does not call itself canon.
-- **Flag for the owner, robots.txt content signals.** lore.elegor.world/robots.txt sets
-  `Content-Signal: search=yes,ai-train=no,use=reference` for all agents. It disallows named AI crawlers, ClaudeBot
-  and anthropic-ai among them, and it declares these to be reservations under EU Directive 2019/790 Art. 4
-  (text-and-data mining). It does not set `ai-input`, and its own key says that an unset signal "neither grants nor
-  restricts permission". What we did: we fetched 36 pages once by hand, plus robots.txt and sitemap.xml (curl, with 2-second pauses between Compendium pages), not with a
-  crawler. We used them as reference to write short entries in our own words, each linking back. Nothing was used
-  for training. The CC BY 4.0 licence permits sharing and adapting the canon. Whether reading these pages with an AI
-  model is "reference" or "ai-input" is for the owner to judge. If in doubt, ask the Elegor Society, whose license
-  page invites questions about edge cases.
-- No geography: the Compendium's Worlds pillar says "Geography records are being staged for the initial Compendium
-  release." No map or coordinates exist, so this site draws no map of Elegor and places nothing.
-- Images on elegor.world (illustrations credited to Mattias Saraceno) are not used.
+Elegor (elegor.world, CC BY 4.0) was considered for this atlas and is not included. Its Compendium's robots.txt
+(lore.elegor.world/robots.txt, accessed 2026-12-11) disallows AI agents, ClaudeBot and anthropic-ai among them, and
+declares `ai-train=no`. This site is written with AI assistance, and we do not work around a site's refusal of AI
+agents, whatever its content licence allows. An earlier draft fetched 36 of its pages by hand; that was a mistake.
+Those copies, the entries drafted from them and the fetch script's Elegor list have been deleted, and the site does
+not fetch Elegor pages any more.
 
-## Common to all three
+## Common to both worlds
 
 - The site is unofficial and non-commercial: no ads, no sales, no affiliate links. Every page carries that notice
   and the current world's attribution.

@@ -29,8 +29,9 @@ test('switching worlds does not reload the page', async () => {
   await page.waitForSelector('h1:has-text("瓦尔德里斯")')
   expect(page.url()).toEndWith('/valdris')
   expect(await page.evaluate(() => (window as any).__marker)).toBe(1)
-  await page.click('nav.worlds a:has-text("埃莱戈尔")')
-  await page.waitForSelector('h1:has-text("埃莱戈尔")')
+  await page.click('nav.worlds a:has-text("灰岸")')
+  await page.waitForSelector('h1:has-text("灰岸")')
+  expect(page.url()).toEndWith('/grayshore')
   expect(await page.evaluate(() => (window as any).__marker)).toBe(1)
 }, 20000)
 

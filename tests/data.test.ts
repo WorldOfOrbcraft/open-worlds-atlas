@@ -53,16 +53,13 @@ describe.each(index.worlds.map(w => [w.id, w] as const))('%s', (id, world) => {
 })
 
 test('routes round-trip', () => {
-  for (const path of ['/', '/about', '/valdris', '/valdris/map', '/elegor/timeline', '/grayshore/entries/alcatraz']) {
+  for (const path of ['/', '/about', '/valdris', '/valdris/map', '/valdris/timeline', '/grayshore/entries/alcatraz']) {
     expect(href(parse(path))).toBe(path)
   }
   expect(parse('/nowhere').page).toBe('missing')
 })
 
 test('source files map to the pages they came from', () => {
-  const elegor = JSON.parse(readFileSync(new URL('../worlds/elegor/world.json', import.meta.url), 'utf8')) as WorldSpec
-  expect(sourceFor(elegor, 'elegor/history_ages_modern-age.html.txt')?.url).toBe('https://lore.elegor.world/history/ages/modern-age')
-  expect(sourceFor(elegor, 'elegor/main_license.html.txt')?.url).toBe('https://elegor.world/license')
   const valdris = JSON.parse(readFileSync(new URL('../worlds/valdris/world.json', import.meta.url), 'utf8')) as WorldSpec
   expect(sourceFor(valdris, 'valdris/World Map.md')?.url).toContain('/World%20Map.md')
 })
