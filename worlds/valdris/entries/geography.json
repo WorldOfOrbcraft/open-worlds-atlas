@@ -1,0 +1,2013 @@
+{
+  "world": "valdris",
+  "entries": [
+    {
+      "id": "continent-of-valdris",
+      "type": "overview",
+      "name": {
+        "en": "Valdris",
+        "zh": "瓦尔德里斯"
+      },
+      "aliases": [
+        {
+          "en": "The Continent of Valdris",
+          "zh": "瓦尔德里斯大陆"
+        }
+      ],
+      "summary": {
+        "en": "Valdris is a continent of roughly 800 by 600 miles, divided into five regions that each relate to the Architect ruins in their own way. Three governing systems overlap across its land.",
+        "zh": "瓦尔德里斯是一片东西约800英里、南北约600英里的大陆，被划分为五个地区，每个地区与建造者遗迹的关系各不相同。三种治理体系在全境相互交错。"
+      },
+      "body": {
+        "en": "### Size and shape\n\nValdris is about 800 miles wide from east to west and about 600 miles from north to south. Its landscape includes mountain ranges, river valleys, coastal plains and old road networks, and its climate is temperate and continental with regional variation. Architect ruins are scattered across all of it, and the World Map describes the land as one where the past keeps intruding on the present.\n\n### The five regions\n\nThe Whispering Valley sits at the heart of the continent, a broad depression around the golden city of Thymeris. The Northern Reaches fill the north, running from forests in the south to the Frozen Marches at the far edge. The Cerulean Coast forms the western rim, where the continent meets the Endless Sea. The Singing Hills rise from the central plains beside the Singing Spires of Kelathon. The Quiet Lands lie to the east, where communities have chosen to keep Architect technology at a distance.\n\n### Governance\n\nThree systems divide the land. Ruin-Holder kingdoms draw their power from control of ruins, Wanderer confederations travel with the ruins and follow their patterns, and Ruin-Shunner republics reject Architect technology in favour of human skill. Their territories overlap, and their borders are sometimes disputed.\n\n### Main trade routes\n\nThe Great Circuit is the principal route, looping through Grimhaven, Millbrook, Harmony, Stonehaven and Ironhold. The Northern Trail crosses the Reaches and must be redrawn as the Walking Gardens move. The Coastal Road follows the shore between port cities and fishing villages, and the Quiet Path offers a calmer, predictable route through the Quiet Lands.",
+        "zh": "### 面积与形状\n\n瓦尔德里斯东西宽约800英里，南北长约600英里。地貌包括山脉、河谷、沿海平原和古老的道路网络，气候属温和的大陆性气候，各地略有差异。建造者遗迹散布全境，世界地图描述这里的过去不断闯入现在。\n\n### 五大地区\n\n低语谷位于大陆中心，是环绕金色城市瑟梅里斯的宽阔洼地。北方荒原占据北部，从南部的森林一直延伸到遥远北端的冰封边境。蔚蓝海岸构成西部边缘，大陆在此与无尽之海相接。歌唱丘陵从中部平原隆起，紧邻凯拉松歌唱尖塔。静谧之地位于东部，那里的人们选择与建造者技术保持距离。\n\n### 治理\n\n三种体系分治全境。遗迹持有者王国的权力来自对遗迹的掌控；游民联盟随遗迹迁徙，并循着它们的规律行动；遗迹拒斥者共和国则崇尚人的技艺，拒绝建造者技术。三者的领地相互重叠，边界时有争议。\n\n### 主要贸易路线\n\n大循环线是最主要的路线，连接格里姆黑文、磨坊溪镇、和鸣镇、石港与铁堡。北方小道穿越北方荒原，每当行走花园移动，路线都要重新规划。海岸路沿海岸连接港口城市与渔村，静谧小径则为穿越静谧之地的商队提供较为平稳可预期的路线。"
+      },
+      "related": [
+        "northern-reaches",
+        "cerulean-coast",
+        "whispering-valley",
+        "singing-hills",
+        "quiet-lands"
+      ],
+      "sources": [
+        {
+          "file": "valdris/World Map.md"
+        },
+        {
+          "file": "valdris/Player Resources/Player Map.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The continent is divided into five major regions, each shaped by its relationship to the Architect Ruins.",
+          "zh": "大陆分为五个主要地区，每个地区都因与建造者遗迹的关系而各具特色。",
+          "file": "valdris/World Map.md",
+          "section": "Overview of the Continent"
+        },
+        {
+          "en": "Valdris spans about 800 miles east to west and 600 miles north to south.",
+          "zh": "瓦尔德里斯东西约800英里，南北约600英里。",
+          "file": "valdris/Player Resources/Player Map.md",
+          "section": "Continental Overview > General Geography"
+        },
+        {
+          "en": "The Great Circuit links Grimhaven, Millbrook, Harmony, Stonehaven and Ironhold in a loop.",
+          "zh": "大循环线把格里姆黑文、磨坊溪镇、和鸣镇、石港与铁堡连成一个环。",
+          "file": "valdris/World Map.md",
+          "section": "Continental Trade Routes > The Great Circuit"
+        },
+        {
+          "en": "Three governance models divide the land: Ruin-Holder kingdoms, Wanderer confederations and Ruin-Shunner republics.",
+          "zh": "三种治理模式划分全境：遗迹持有者王国、游民联盟与遗迹拒斥者共和国。",
+          "file": "valdris/World Map.md",
+          "section": "Political Boundaries and Governance Models"
+        },
+        {
+          "en": "The Quiet Lands are described as the eastern regions, and the Cerulean Coast as the western edge.",
+          "zh": "静谧之地被描述为东部地区，蔚蓝海岸位于西部边缘。",
+          "file": "valdris/World Map.md",
+          "section": "The Five Regions of Valdris"
+        }
+      ],
+      "pending": [
+        "Quiet Lands side: World Map.md and Regions/The Quiet Lands.md put the Quiet Lands in the east. Player Map.md calls them the Western Republics, and Common Knowledge.md also calls the Western Republics the Quiet Lands. Entry follows World Map.md (east).",
+        "Cerulean Coast side: World Map.md and Regions/Cerulean Coast.md put it on the western edge. Player Map.md lists the coastal regions under Southern Coasts. Entry follows World Map.md (west).",
+        "Whispering Valley side: World Map.md and Regions/The Heartlands.md put it at the heart of the continent. Player Map.md places Thymeris the Golden in the Eastern Kingdoms and in the eastern central region. Entry follows World Map.md (centre).",
+        "Whispering Valley and Heartlands: Regions/The Heartlands.md calls the central region the Heartlands and says it encompasses the Whispering Valley (valley floor plus surrounding highlands). World Map.md uses Whispering Valley for the same core area. Entry uses id whispering-valley and records the Heartlands name only here; the Heartlands name is not added as an alias pending an editor decision.",
+        "Millbrook: World Map.md and Regions/The Heartlands.md place Millbrook in the Whispering Valley. Settlements/Millbrook.md says it lies in the Quiet Lands. Entry follows World Map.md.",
+        "Singing Hills: World Map.md places the Singing Hills on the central plains. Player Map.md places the Singing Spires of Kelathon in the Northwestern region. Entry follows World Map.md.",
+        "Northern Reaches and Wandering Reaches: both files place the territory in the north, so this is a naming difference only; Regions/The Wandering Reaches.md is recorded as an alias."
+      ]
+    },
+    {
+      "id": "northern-reaches",
+      "type": "region",
+      "name": {
+        "en": "Northern Reaches",
+        "zh": "北方荒原"
+      },
+      "aliases": [
+        {
+          "en": "The Wandering Reaches",
+          "zh": "游荡荒原"
+        }
+      ],
+      "summary": {
+        "en": "The Northern Reaches are Valdris's wildest region: cold forests, windswept plains and ruins that move. Wanderer confederations travel its shifting routes under a council of pathfinders.",
+        "zh": "北方荒原是瓦尔德里斯最荒野的地区，有寒冷的森林、风蚀的平原，还有会移动的遗迹。游民联盟沿着不断变化的路线迁徙，由探路者议会引导。"
+      },
+      "body": {
+        "en": "### Land and climate\n\nThe region runs across the north of the continent and grows colder the farther one travels. Its southern edge is covered by Ironwood Forests, where tall, tough trees resist the harshest winters. The far north is the Frozen Marches. Between them, rolling hills carry hardy grasses and clumps of twisted trees. Winters are long and bitter, while summers are short but intense.\n\n### Moving landmarks\n\nThe defining feature is the Walking Gardens of Yss'andra, a mobile Architect structure that crosses the countryside on many legs and leaves exotic plants in its wake. Because of this, trails and settlements must be adjusted often, sometimes with little warning. Since the awakening the Gardens have moved faster, and the Northern Trail has to be redrawn whenever they pass.\n\n### Governance\n\nHere authority comes from knowing the land. The Wanderer Confederations are loose groups of nomadic tribes and mobile settlements, and the Council of Pathfinders guides them. Leaders are chosen for their skill in keeping people alive in hostile conditions rather than by birth.\n\n### Settlements and dangers\n\nIronhold guards the southern approach, Wanderer's Rest is the largest permanent community, and Frostwatch stands on the edge of the Frozen Marches. The dangers are real: Ice-Wraiths haunt the north, and some frozen ruins leak deadly cold. The region supplies frost-touched herbs, ironwood timber, ice-glass and metals salvaged from moving ruins.",
+        "zh": "### 地貌与气候\n\n北方荒原横跨大陆北部，越往北越寒冷。南缘是铁木林地，高大坚韧的树木能抵御最严酷的寒冬；最北端是冰封边境。两者之间是起伏的丘陵，长着耐寒的草和扭曲的小树丛。冬季漫长严酷，夏季短暂却猛烈。\n\n### 会移动的地标\n\n这里最具代表性的是伊桑德拉行走花园，一座靠许多条腿在原野上行走的建造者装置，身后留下奇异的植物。因此道路与聚落经常需要调整，有时几乎没有预警。觉醒以来，花园移动得更快，每当它经过，北方小道都得重新规划。\n\n### 治理\n\n这里的权威来自对土地的熟悉。游民联盟是由游牧部落和流动聚落组成的松散团体，由探路者议会引导。领袖凭借在恶劣环境中保护众人的能力产生，而非出身。\n\n### 聚落与危险\n\n铁堡守卫南方门户，游民驿站是最大的定居社区，霜望镇则位于冰封边境的边缘。危险确实存在：北方有冰怨灵出没，一些冻结的遗迹会泄出致命寒气。本地出产霜触草药、铁木、冰玻璃，以及从移动遗迹中回收的金属。"
+      },
+      "related": [
+        "walking-gardens-of-yssandra",
+        "continent-of-valdris"
+      ],
+      "sources": [
+        {
+          "file": "valdris/World Map.md"
+        },
+        {
+          "file": "valdris/Regions/The Wandering Reaches.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The Northern Reaches are the wild northern region, dominated by the Walking Gardens of Yss'andra.",
+          "zh": "北方荒原是狂野的北部地区，以伊桑德拉行走花园为主导。",
+          "file": "valdris/World Map.md",
+          "section": "The Five Regions of Valdris > The Northern Reaches"
+        },
+        {
+          "en": "Ironwood Forests lie in the south and the Frozen Marches in the far north.",
+          "zh": "铁木林地位于南部，冰封边境位于遥远的北端。",
+          "file": "valdris/World Map.md",
+          "section": "The Five Regions of Valdris > The Northern Reaches"
+        },
+        {
+          "en": "Wanderer confederations are led by a Council of Pathfinders chosen for expertise.",
+          "zh": "游民联盟由因专长而被选出的探路者议会领导。",
+          "file": "valdris/World Map.md",
+          "section": "Political Boundaries and Governance Models > Wanderer Confederations"
+        },
+        {
+          "en": "The Walking Gardens move across the land, forcing route changes and settlement relocation.",
+          "zh": "行走花园在大地上移动，迫使道路改线、聚落迁移。",
+          "file": "valdris/Regions/The Wandering Reaches.md",
+          "section": "Overview"
+        },
+        {
+          "en": "Ironhold, Wanderer's Rest and Frostwatch are the region's main settlements.",
+          "zh": "铁堡、游民驿站与霜望镇是本地的主要聚落。",
+          "file": "valdris/Regions/The Wandering Reaches.md",
+          "section": "Major Settlements and Mobile Communities"
+        }
+      ],
+      "pending": [
+        "The Wandering Reaches file is treated as the same territory as the Northern Reaches (alias). Its Frozen Marches and Ironwood Forests placement agrees with World Map.md."
+      ]
+    },
+    {
+      "id": "cerulean-coast",
+      "type": "region",
+      "name": {
+        "en": "Cerulean Coast",
+        "zh": "蔚蓝海岸"
+      },
+      "summary": {
+        "en": "The western edge of Valdris, where the continent meets the Endless Sea. Its great port, Grimhaven, and the Eternal Lighthouse make it the continent's gateway to the outside world.",
+        "zh": "瓦尔德里斯的西部边缘，大陆在此与无尽之海相接。大港格里姆黑文与永恒灯塔使这里成为大陆通往外部世界的门户。"
+      },
+      "body": {
+        "en": "### Coastline\n\nThe coast is shaped by cliffs, coves and harbors. The Grand Cliffs rise as high as 300 feet, honeycombed with sea caves, and where the cliffs give way there are harbor gaps that shelter ships. South of the main cliffs, the Silverfish River forms saltmarsh deltas that serve as fish nurseries. North of the coast, rocky headlands and hidden coves run toward the Northern Reaches. The climate is mild and wet, with warm humid summers and cold, stormy winters.\n\n### Settlements\n\nGrimhaven is the great port, built beneath the Eternal Lighthouse. Saltwind is a fishing village known for lighthouse catch, a bioluminescent fish. Cliff's Edge is a fortified town on the headlands that guards the northern passages. Tidecrest sits where the Silverfish River meets the sea and controls access to the marshes.\n\n### Governance\n\nThe coast follows a modified Ruin-Holder model. Lady Aurelia Brass-Heart rules Grimhaven and claims leadership of the coast through the Navigation Crown, an Architect device that controls the lighthouse. Coastal towns keep much of their independence through harbor masters, fishing guilds and merchant councils.\n\n### Dangers and trade\n\nStorm-Wraiths appear in bad weather, and the Siren's Depths beyond the lighthouse's reach are said to lure ships to ruin. Recent lighthouse malfunctions have caused groundings and hurt trade. The coast is the gateway for foreign merchants, and it exports Architect artifacts, lighthouse catch and sea-glass.",
+        "zh": "### 海岸线\n\n海岸由悬崖、小湾与港口构成。大断崖高达300英尺，布满海蚀洞穴；悬崖在某些地方断开，形成可以庇护船只的港湾缺口。主要悬崖以南，银鱼河形成盐沼三角洲，是鱼类的育幼场。海岸以北，岩石岬角与隐秘小湾一直延伸到北方荒原。气候温和湿润，夏季温暖潮湿，冬季寒冷多风暴。\n\n### 聚落\n\n格里姆黑文是大港，建在永恒灯塔之下。咸风村以荧光鱼「灯塔鱼获」闻名。崖边镇是位于岬角上的设防城镇，守卫北方通道。潮冠镇位于银鱼河入海处，控制通往沼泽的通道。\n\n### 治理\n\n海岸沿用经过调整的遗迹持有者制度。奥勒莉亚·布拉斯海特女士（Lady Aurelia Brass-Heart）统治格里姆黑文，并借由控制灯塔的建造者装置「导航王冠」宣称对整个海岸的领导权。沿海城镇通过港务官、渔会与商会保持大量自主权。\n\n### 危险与贸易\n\n恶劣天气时会有风暴怨灵出现，灯塔范围之外的海妖之渊据说会把船只引向毁灭。近期灯塔故障造成船只搁浅，也损害了贸易。海岸是外国商人的门户，出口建造者器物、灯塔鱼获与海玻璃。"
+      },
+      "related": [
+        "grimhaven",
+        "continent-of-valdris"
+      ],
+      "sources": [
+        {
+          "file": "valdris/World Map.md"
+        },
+        {
+          "file": "valdris/Regions/Cerulean Coast.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The Cerulean Coast stretches along the western edge of Valdris, where the continent meets the Endless Sea.",
+          "zh": "蔚蓝海岸沿瓦尔德里斯西缘延伸，大陆在此与无尽之海相接。",
+          "file": "valdris/World Map.md",
+          "section": "The Five Regions of Valdris > The Cerulean Coast"
+        },
+        {
+          "en": "The Grand Cliffs rise up to 300 feet above the sea, and the Silverfish River forms saltmarsh deltas south of the main cliffs.",
+          "zh": "大断崖高出海面达300英尺，银鱼河在主要悬崖以南形成盐沼三角洲。",
+          "file": "valdris/Regions/Cerulean Coast.md",
+          "section": "Overview > Physical Coastline"
+        },
+        {
+          "en": "Lady Aurelia Brass-Heart rules Grimhaven and claims coastal leadership through the Navigation Crown.",
+          "zh": "奥勒莉亚·布拉斯海特女士统治格里姆黑文，并通过导航王冠主张对海岸的领导权。",
+          "file": "valdris/Regions/Cerulean Coast.md",
+          "section": "Political Structure and Governance > The Navigation Crown"
+        },
+        {
+          "en": "Coastal towns keep significant autonomy through harbor masters, fishing guilds and merchant councils.",
+          "zh": "沿海城镇通过港务官、渔会和商会保持显著的自主权。",
+          "file": "valdris/Regions/Cerulean Coast.md",
+          "section": "Political Structure and Governance > Regional Autonomy"
+        },
+        {
+          "en": "Recent lighthouse malfunctions have caused ships to run aground and have hurt trade.",
+          "zh": "近期灯塔故障导致船只搁浅，并损害了贸易。",
+          "file": "valdris/World Map.md",
+          "section": "The Five Regions of Valdris > The Cerulean Coast > Dangers"
+        }
+      ],
+      "pending": [
+        "Player Map.md lists the coastal regions under Southern Coasts, while World Map.md and this file put the coast on the western edge. Entry follows World Map.md (see overview pending).",
+        "Cliff's Edge is called a guardian of the Northern Passages in World Map.md; Regions/Cerulean Coast.md places the Northern Passages as rocky headlands that run north toward the Northern Reaches."
+      ]
+    },
+    {
+      "id": "whispering-valley",
+      "type": "region",
+      "name": {
+        "en": "Whispering Valley",
+        "zh": "低语谷"
+      },
+      "summary": {
+        "en": "The heart of Valdris: a fertile valley around the golden city of Thymeris the Golden, where a constant hum of gears drifts through the morning mist.",
+        "zh": "瓦尔德里斯的心脏：环绕金色城市瑟梅里斯的肥沃山谷，清晨的薄雾中飘着不绝的齿轮声。"
+      },
+      "body": {
+        "en": "### Valley and waters\n\nThe Whispering Valley is a broad depression ringed by rolling hills. Its soil is unusually fertile, and Architect channels still carry water through the fields. The Goldwater River is the main waterway, carrying trade and rumored to flow over buried Architect machinery. The Singing Channels hum with musical tones as they irrigate the land, and Gear-Grove, a forest of brass trees in geometric rows, grows within the valley.\n\n### Surrounding highlands\n\nThe Heartlands file treats the valley floor and the highlands around it as one region. The floor holds the Golden Fields, the Gear Meadows and the Harmony Plains, along with terraced slopes. The highlands include the Crown Hills, where noble estates overlook the city, the Gear Peaks, the Echo Ridges and the Watch Heights.\n\n### Settlements\n\nThymeris the Golden is the great city at the centre of the valley, visible for dozens of miles at night. Millbrook is a prosperous village guarded by the Silent Sentinel, a clockwork guardian. Goldwater Crossing controls the valley's main trade route through its customs houses.\n\n### Governance and dangers\n\nThe valley operates under the Ruin-Holder model, where noble families claim power through control of Architect ruins and rulers wear ancient devices as signs of their right to rule. Its beauty hides danger. Brass Fever drives people to obsess over mechanical patterns, and Gear-Wraiths in brass masks appear more often as the ruins wake.",
+        "zh": "### 山谷与水系\n\n低语谷是一片被起伏丘陵环绕的宽阔洼地。土壤异常肥沃，建造者水渠仍把水引入田间。金水河是主要水道，承载贸易，传说它流经埋在地下的建造者机械。歌唱水渠在灌溉时发出乐音，齿轮林则是一片按几何行列生长的黄铜树林。\n\n### 周边高地\n\n《心脏地带》一文把山谷底部与周围的高地视为同一地区。谷底有金色田野、齿轮草甸和和声平原，还有梯田坡地。高地包括王冠丘陵（贵族庄园俯瞰城市之处）、齿轮山峰、回声山脊和瞭望高地。\n\n### 聚落\n\n金色瑟梅里斯是位于山谷中心的大城，夜里可在数十英里外望见。磨坊溪镇是繁荣的村庄，由一座名为静默哨兵的齿轮守卫看护。金水渡口掌控山谷的主要商路，设有海关。\n\n### 治理与危险\n\n山谷实行遗迹持有者制度，贵族家族通过控制建造者遗迹获得权力，统治者以古老装置作为统治正当性的标志。山谷的美丽之下暗藏危险：黄铜热让人沉迷于机械纹样，遗迹苏醒后，戴着黄铜面具的齿轮幽灵出现得越来越频繁。"
+      },
+      "related": [
+        "thymeris-the-golden",
+        "millbrook",
+        "continent-of-valdris"
+      ],
+      "sources": [
+        {
+          "file": "valdris/World Map.md"
+        },
+        {
+          "file": "valdris/Regions/The Heartlands.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The Whispering Valley forms the heart of Valdris, around Thymeris the Golden.",
+          "zh": "低语谷构成瓦尔德里斯的心脏，环绕着金色瑟梅里斯。",
+          "file": "valdris/World Map.md",
+          "section": "The Five Regions of Valdris > The Whispering Valley"
+        },
+        {
+          "en": "The Goldwater River is the primary waterway, and the Singing Channels and Gear-Grove lie within the valley.",
+          "zh": "金水河是主要水道，歌唱水渠与齿轮林位于山谷之内。",
+          "file": "valdris/World Map.md",
+          "section": "The Five Regions of Valdris > The Whispering Valley > Notable Features"
+        },
+        {
+          "en": "The Heartlands file describes the valley floor and surrounding highlands, including the Crown Hills and Gear Peaks.",
+          "zh": "《心脏地带》一文描述了山谷底部与周围高地，包括王冠丘陵和齿轮山峰。",
+          "file": "valdris/Regions/The Heartlands.md",
+          "section": "Geography and Climate > The Whispering Valley"
+        },
+        {
+          "en": "Millbrook is guarded by the Silent Sentinel, and Goldwater Crossing controls the valley's trade route.",
+          "zh": "磨坊溪镇由静默哨兵守卫，金水渡口控制山谷的商路。",
+          "file": "valdris/World Map.md",
+          "section": "The Five Regions of Valdris > The Whispering Valley"
+        },
+        {
+          "en": "Brass Fever and Gear-Wraiths are the valley's main hazards.",
+          "zh": "黄铜热与齿轮幽灵是山谷的主要危险。",
+          "file": "valdris/World Map.md",
+          "section": "Regional Dangers and Opportunities > Environmental Hazards"
+        }
+      ],
+      "pending": [
+        "World Map.md and Regions/The Heartlands.md place the Whispering Valley at the centre, while Player Map.md puts Thymeris and its region in the eastern central area. See overview pending.",
+        "The Heartlands file uses a different ruler and political structure from Thymeris the Golden; see that entry."
+      ]
+    },
+    {
+      "id": "singing-hills",
+      "type": "region",
+      "name": {
+        "en": "Singing Hills",
+        "zh": "歌唱丘陵"
+      },
+      "summary": {
+        "en": "Rolling central highlands where the Singing Spires of Kelathon sing and the valleys carry whispers for miles. Its people weave music and magic together.",
+        "zh": "起伏的中部高地，凯拉松歌唱尖塔在此歌唱，山谷能把低语传出数英里。这里的人把音乐与魔法交织在一起。"
+      },
+      "body": {
+        "en": "### Land\n\nThe Singing Hills rise from the central plains, a region of smooth, rounded hills covered in short grass. Scattered groves of Resonance Trees, tall slender trees that amplify sound, stand among them. Natural amphitheaters are cut into the hillsides, and the valleys are so acoustically clear that a whisper can carry for miles. The climate is pleasant, with warm summers and mild winters.\n\n### Settlements\n\nHarmony is the largest settlement, built around a natural amphitheater. Kelathon's Rest is a pilgrimage site near the Singing Spires. Echo Valley is a village whose people talk across great distances using the hills' acoustics. The Great Amphitheater can hold thousands of spectators, and the Resonance Groves are forests where the trees seem to sing.\n\n### Governance\n\nThe hills use a council that blends the three governance models. The Chorus of Voices includes representatives from Ruin-Holder families, Wanderer clans and Ruin-Shunner communities. Its decisions are reached in ceremonial debates set to music, which people say the Song of Kelathon steers.\n\n### Dangers and trade\n\nSong-Madness takes those who listen too long to certain ruins, and Echo-Storms can trap travelers in loops of reflected sound. Discordant Zones near malfunctioning ruins can drive people insane. Trade centers on Resonance Wood, used for fine instruments, and Harmony Stones, which can store and replay sound. Musicians and scholars come from across the continent.",
+        "zh": "### 地貌\n\n歌唱丘陵从中部平原隆起，是一片被短草覆盖的圆润丘陵。其间散布着共鸣树林，那是一种高而纤细、能放大声音的树。山坡上天然形成露天剧场，山谷的声学条件极好，耳语也能传出数英里。气候宜人，夏季温暖，冬季温和。\n\n### 聚落\n\n和鸣镇是最大的聚落，建在天然剧场周围。凯拉松歇脚处是靠近歌唱尖塔的朝圣地。回声谷的居民利用山丘的声学条件，在远距离之间交谈。大露天剧场可容纳数千名观众，共鸣林则是树木仿佛在歌唱的森林。\n\n### 治理\n\n丘陵实行一种融合三种治理模式的议会制度。「众声合唱团」中有遗迹持有者家族、游民部落与遗迹拒斥者社区的代表。决定通过充满音乐的仪式性辩论作出，据说由凯拉松之歌指引。\n\n### 危险与贸易\n\n长时间聆听某些遗迹的人会陷入歌声疯狂，回声风暴会把旅人困在反射声的循环里。故障遗迹附近的不谐区会让人发疯。本地贸易以共鸣木为主，它用于制作精良的乐器；还有和声石，能储存并重放声音。音乐家与学者从大陆各地慕名而来。"
+      },
+      "related": [
+        "singing-spires-of-kelathon",
+        "kelathon",
+        "continent-of-valdris"
+      ],
+      "sources": [
+        {
+          "file": "valdris/World Map.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The Singing Hills rise from the central plains, and the Singing Spires of Kelathon sing there.",
+          "zh": "歌唱丘陵从中部平原隆起，凯拉松歌唱尖塔在此歌唱。",
+          "file": "valdris/World Map.md",
+          "section": "The Five Regions of Valdris > The Singing Hills"
+        },
+        {
+          "en": "Harmony, Kelathon's Rest and Echo Valley are the region's major settlements.",
+          "zh": "和鸣镇、凯拉松歇脚处与回声谷是本地的主要聚落。",
+          "file": "valdris/World Map.md",
+          "section": "The Five Regions of Valdris > The Singing Hills > Major Settlements"
+        },
+        {
+          "en": "The region's council blends Ruin-Holder, Wanderer and Ruin-Shunner representatives, and decisions are guided by the Song of Kelathon.",
+          "zh": "本地议会融合遗迹持有者、游民与遗迹拒斥者的代表，决策由凯拉松之歌指引。",
+          "file": "valdris/World Map.md",
+          "section": "Political Boundaries and Governance Models"
+        },
+        {
+          "en": "Song-Madness, Echo-Storms and Discordant Zones are the hills' hazards.",
+          "zh": "歌之疯狂、回声风暴与不谐区是丘陵的危险。",
+          "file": "valdris/World Map.md",
+          "section": "Regional Dangers and Opportunities > Environmental Hazards"
+        }
+      ],
+      "pending": [
+        "No Regions file exists for the Singing Hills. The region description comes from World Map.md alone.",
+        "Player Map.md places the Singing Spires in the Northwestern region. Entry follows World Map.md (central plains)."
+      ]
+    },
+    {
+      "id": "quiet-lands",
+      "type": "region",
+      "name": {
+        "en": "Quiet Lands",
+        "zh": "静谧之地"
+      },
+      "summary": {
+        "en": "A region of plains, gentle hills and managed forests where communities keep Architect technology at arm's length. Its government is a council of craft-masters chosen for skill.",
+        "zh": "一片由平原、缓丘与经营林地组成的地区，居民选择与建造者技术保持距离。治理者是因技艺而被选出的工匠大师议会。"
+      },
+      "body": {
+        "en": "### Land and climate\n\nThe Quiet Lands lie in the east of Valdris, a region of fertile plains bordered by stone walls built over generations. Gentle hills carry sheep and windmills, and managed forests supply timber, charcoal and game through careful cutting. Meandering rivers power mills and irrigate farms. The climate is temperate and continental, with clear seasons. Large Architect ruins are almost absent, and small artifacts that turn up in fields are buried or handed to scholars.\n\n### Towns\n\nStonehaven is the largest city and the seat of the Assembly of Craft-Masters. Craftsman's Pride is known for artisans whose metalwork and woodcarving sell across the continent. Greenhill is the breadbasket, home to the Master's Fields. Millford sits where three rivers meet and runs dozens of water mills. Shepherd's Rest is a market town where wool merchants trade the finest fleeces.\n\n### Governance\n\nThe region is a Ruin-Shunner republic. Elected representatives from each settlement sit on the Assembly of Craft-Masters, which meets quarterly in Stonehaven. Leaders are chosen for traditional skill rather than control of ancient technology, and their posts rotate to prevent power from concentrating.\n\n### Pressures\n\nThe Gear-Rust plague spreads from border regions and corrodes metal tools. Refugees from awakening areas have strained housing and services, and extremists have attacked people suspected of using Architect technology. Many young people leave for the excitement of the awakened ruins.",
+        "zh": "### 地貌与气候\n\n静谧之地位于瓦尔德里斯东部，是一片肥沃的平原，四周有世代垒起的石墙。缓坡上放牧绵羊、转动风车，经营林地则通过有节制的砍伐提供木材、木炭与猎物。曲折的河流推动磨坊、灌溉农田。气候属温和的大陆性气候，四季分明。几乎没有大型建造者遗迹，田里偶尔出土的小件器物会被埋回地下或交给学者。\n\n### 城镇\n\n石港是最大的城市，也是工匠大师议会所在地。工匠之荣以技艺高超的工匠闻名，其金属器与木雕远销大陆。绿丘镇是粮仓，那里有大师田。米尔福德（Millford）位于三河交汇处，拥有数十座水磨。牧人驿是集市小镇，羊毛商在此交易最好的羊毛。\n\n### 治理\n\n这里是遗迹拒斥者共和国。各聚落选出的代表组成工匠大师议会，每季度在石港开会。领导人因传统技艺而被选出，而非因掌控古老技术，任期轮换，防止权力集中。\n\n### 压力\n\n齿轮锈病从边境蔓延，腐蚀金属工具。来自觉醒地区的难民使住房与公共服务紧张，极端分子也攻击过被怀疑使用建造者技术的人。许多年轻人为觉醒遗迹的刺激而离开。"
+      },
+      "related": [
+        "stonehaven",
+        "continent-of-valdris"
+      ],
+      "sources": [
+        {
+          "file": "valdris/World Map.md"
+        },
+        {
+          "file": "valdris/Regions/The Quiet Lands.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The Quiet Lands encompass the eastern regions of Valdris, where traditional communities reject Architect influence.",
+          "zh": "静谧之地涵盖瓦尔德里斯东部地区，传统社区拒绝建造者的影响。",
+          "file": "valdris/World Map.md",
+          "section": "The Five Regions of Valdris > The Quiet Lands"
+        },
+        {
+          "en": "The region's government is the Assembly of Craft-Masters, whose members are elected for their skill.",
+          "zh": "本地政府是工匠大师议会，成员因技艺被选出。",
+          "file": "valdris/Regions/The Quiet Lands.md",
+          "section": "Political Structure and Governance > The Assembly of Craft-Masters"
+        },
+        {
+          "en": "Stonehaven, Craftsman's Pride, Greenhill, Millford and Shepherd's Rest are the main towns.",
+          "zh": "石港、工匠之荣、绿丘镇、米尔福德与牧人驿是主要城镇。",
+          "file": "valdris/Regions/The Quiet Lands.md",
+          "section": "Major Settlements"
+        },
+        {
+          "en": "Gear-Rust spreads from border regions and corrodes metal tools.",
+          "zh": "齿轮锈病从边境蔓延，腐蚀金属工具。",
+          "file": "valdris/Regions/The Quiet Lands.md",
+          "section": "Regional Dangers and Challenges > External Threats"
+        }
+      ],
+      "pending": [
+        "Player Map.md calls the Quiet Lands the Western Republics. World Map.md and Regions/The Quiet Lands.md call them eastern. Entry follows World Map.md (see overview pending)."
+      ]
+    },
+    {
+      "id": "grimhaven",
+      "type": "settlement",
+      "name": {
+        "en": "Grimhaven",
+        "zh": "格里姆黑文"
+      },
+      "summary": {
+        "en": "Valdris's largest port, built around a crescent harbor beneath the Eternal Lighthouse. Its captains, merchants and salvagers draw traders from many lands.",
+        "zh": "瓦尔德里斯最大的港口，建在一个新月形港湾之上，永恒灯塔高悬其上。船长、商人与打捞者吸引着来自各地的商贩。"
+      },
+      "body": {
+        "en": "### Harbor and city\n\nGrimhaven wraps around a deep natural harbor sheltered by rocky headlands in a near-perfect crescent. The Eternal Lighthouse rises above it, a spiraling crystal tower whose aurora-like light has never gone out. Old timber piers sit beside newer quays reinforced with Architect alloys. The city climbs from the harbor through the Merchant Quarter, with its Brass Bell Plaza, to the Residential Heights where captains and merchants live.\n\n### People and economy\n\nShip captains form the city's aristocracy, and the Captains' Council meets monthly at the lighthouse base. Merchants and shipwrights make up the middle class, and sailors and dockworkers the working class. Shipping, salvage of Architect artifacts from underwater ruins and shipbuilding with Architect materials drive the economy. A gray market in artifacts also thrives.\n\n### Political position\n\nGrimhaven stays neutral among the three governing systems, since its trade depends on all of them. An informal accord recognizes its special status because of the lighthouse. In return, the city guides all ships through the region's waters and keeps its free-port status.\n\n### Recent changes\n\nSince the awakening, the lighthouse has begun projecting new patterns that navigators do not recognize. Ships that follow them have found unknown islands, and salvage crews report lights moving beneath the harbor.",
+        "zh": "### 港湾与城市\n\n格里姆黑文环绕一个深邃的天然港湾，岩石岬角围成近乎完美的新月形。永恒灯塔高耸于港湾之上，是一座螺旋上升的水晶塔，极光般的光芒从未熄灭。老旧的木质码头与加固了建造者合金的新码头并列。城市从港口经商人区（其中有黄铜钟广场）向上延伸，直到富人与商人居住的住宅高地。\n\n### 人口与经济\n\n船长构成城市的贵族阶层，船长议会每月在灯塔底座开会。商人与造船工匠是中产阶层，水手与码头工人是劳动阶层。航运、从水下遗迹打捞建造者器物，以及用建造者材料造船，共同支撑经济。器物的灰色市场也很兴旺。\n\n### 政治地位\n\n格里姆黑文在三种治理体系之间保持中立，因为它的贸易依赖所有这三者。一项非正式协议因灯塔而承认它的特殊地位；作为回报，这座城市为所有船只引航，并保有自由港地位。\n\n### 近期变化\n\n觉醒以来，灯塔开始投射出航海者认不出的新图案。循着它们航行的船只发现了未知的岛屿，打捞队则报告港口下方有灯光移动。"
+      },
+      "region": "cerulean-coast",
+      "related": [
+        "cerulean-coast",
+        "continent-of-valdris"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Settlements/Grimhaven.md"
+        },
+        {
+          "file": "valdris/World Map.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Grimhaven is the great port of the Cerulean Coast, built around a harbor beneath the Eternal Lighthouse.",
+          "zh": "格里姆黑文是蔚蓝海岸的大港，建在永恒灯塔之下的港湾周围。",
+          "file": "valdris/World Map.md",
+          "section": "The Five Regions of Valdris > The Cerulean Coast > Major Settlements"
+        },
+        {
+          "en": "The Architect Lighthouse has never gone silent and rises above the harbor.",
+          "zh": "建造者灯塔从未熄灭，高耸于港湾之上。",
+          "file": "valdris/Settlements/Grimhaven.md",
+          "section": "Physical Description > The Harbor District"
+        },
+        {
+          "en": "The Captains' Council governs the city and meets monthly in the lighthouse base.",
+          "zh": "船长议会治理这座城市，每月在灯塔底座开会。",
+          "file": "valdris/Settlements/Grimhaven.md",
+          "section": "Culture and Society > Social Hierarchy"
+        },
+        {
+          "en": "A Lighthouse Accord grants Grimhaven free-port status in return for navigation help.",
+          "zh": "灯塔协议以导航援助换取格里姆黑文的自由港地位。",
+          "file": "valdris/Settlements/Grimhaven.md",
+          "section": "Political Situation > The Lighthouse Accord"
+        },
+        {
+          "en": "Since the awakening, the lighthouse projects new navigation patterns that lead ships to unknown routes.",
+          "zh": "觉醒以来，灯塔投射出新的导航图案，把船只引向未知航线。",
+          "file": "valdris/Settlements/Grimhaven.md",
+          "section": "Recent Awakening Impact"
+        }
+      ],
+      "pending": [
+        "Population: Settlements/Grimhaven.md gives about 8,000 residents; Player Map.md gives 15,000.",
+        "Lighthouse position: Settlements/Grimhaven.md places the lighthouse on the western headland of the harbor, while Regions/Cerulean Coast.md says it crowns the Grand Cliffs."
+      ]
+    },
+    {
+      "id": "kelathon",
+      "type": "settlement",
+      "name": {
+        "en": "Kelathon",
+        "zh": "凯拉松"
+      },
+      "summary": {
+        "en": "A city of about 3,200 people built on the terraced slopes of the Singing Hills, around the Singing Spires. Residents live with the spires' songs through acoustic routines and protective rituals.",
+        "zh": "约3,200人居住的城市，建在歌唱丘陵的梯田坡地上，环绕着歌唱尖塔。居民通过声学作息与守护仪式与尖塔的歌声共处。"
+      },
+      "body": {
+        "en": "### Layout\n\nKelathon grows out from the seven crystal towers of the Singing Spires. The Resonance Ward at the centre is restricted to authorized researchers, Tinker-Priests and trained guides, and it holds the Melodic Monastery, the Silence-Keepers' fortress-like headquarters. Below, the Echo Quarter houses residents in homes with curved walls, and the Harmony Plaza is a carved amphitheater that filters the most harmful frequencies. The Scholar's Terrace holds research institutions, and Pilgrim's Rest serves visitors with inns and workshops.\n\n### Daily life\n\nLife follows the spires' unpredictable schedule. Melody Bells warn of approaching songs, and residents keep acoustic calendars. Silent hours are used for markets and building work, while the evening performances at sunset are discussed over shared meals. The Festival of Seven Voices falls at the winter solstice.\n\n### Economy\n\nAcoustic research is the main industry, alongside musical tourism, crystal harvesting and instrument making. Kelathon exports resonant crystals, acoustic safety gear and therapy for song madness. It has to import food, because local farming suffers from acoustic disruption.\n\n### Politics\n\nA seven-member Resonant Council governs, one member for each spire. Nearby, the Harmonial Principality claims the city but lacks the means to control it, and the Quiet Valley Republic wants quarantine zones around the spires.",
+        "zh": "### 布局\n\n凯拉松从歌唱尖塔的七座水晶塔周围生长起来。中心的共鸣区仅对获准的研究人员、锡匠祭司与受训向导开放，那里矗立着静默守护者的堡垒式总部旋律修道院。下方的回声区里，居民住在弧形墙壁的房屋中；和声广场是一座雕凿在山坡上的剧场，能过滤最有害的频率。学者区聚集着研究机构，朝圣者歇息处则以旅馆与工坊接待访客。\n\n### 日常生活\n\n生活围绕尖塔难以预测的演出时间展开。旋律钟会在歌声将至时发出警示，居民自己保存着声学日历。寂静时段用于市集与建造，日落时分的演出则在共享的餐桌上被讨论。七声节在冬至举行。\n\n### 经济\n\n声学研究是主要产业，此外还有音乐旅游、水晶采集与乐器制作。凯拉松出口共鸣水晶、声学防护装备与治疗歌声疯狂的服务。由于本地农业受声学干扰，它不得不进口粮食。\n\n### 政治\n\n一个由七名成员组成的共鸣议会负责治理，每座尖塔对应一名成员。附近的和声公国声称拥有此城，却没有力量控制；静谷共和国则希望在尖塔周围设立隔离区。"
+      },
+      "region": "singing-hills",
+      "related": [
+        "singing-spires-of-kelathon",
+        "singing-hills",
+        "thymeris-the-golden",
+        "walking-gardens-of-yssandra"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Settlements/Kelathon.md"
+        },
+        {
+          "file": "valdris/World Map.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Kelathon lies on the Singing Hills, built across their terraced slopes around the Singing Spires.",
+          "zh": "凯拉松位于歌唱丘陵，建在环绕歌唱尖塔的梯田坡地上。",
+          "file": "valdris/Settlements/Kelathon.md",
+          "section": "Overview"
+        },
+        {
+          "en": "The Resonance Ward is restricted to authorized researchers, Tinker-Priests and guides.",
+          "zh": "共鸣区仅对获准的研究人员、锡匠祭司与向导开放。",
+          "file": "valdris/Settlements/Kelathon.md",
+          "section": "Physical Description > The Resonance Ward"
+        },
+        {
+          "en": "The Resonant Council has seven members, one for each spire.",
+          "zh": "共鸣议会有七名成员，每座尖塔一名。",
+          "file": "valdris/Settlements/Kelathon.md",
+          "section": "Political Situation > Governance"
+        },
+        {
+          "en": "Kelathon's economy rests on acoustic research, musical tourism and crystal harvesting.",
+          "zh": "凯拉松的经济以声学研究、音乐旅游与水晶采集为基础。",
+          "file": "valdris/Settlements/Kelathon.md",
+          "section": "Economy and Trade > Primary Industries"
+        },
+        {
+          "en": "Kelathon has a rival claimant in the Harmonial Principality and resistance from the Whisperwind Confederation.",
+          "zh": "凯拉松面临和声公国的主权主张，以及低语风联盟的抵制。",
+          "file": "valdris/Settlements/Kelathon.md",
+          "section": "Political Situation > External Relations"
+        }
+      ],
+      "pending": [
+        "Awakening date: Settlements/Kelathon.md says the Recent Awakening began five years ago; Common Knowledge.md and Architect Ruins/Thymeris the Golden.md say three months ago.",
+        "Location: Player Map.md places Kelathon and the Singing Spires in the Northwestern region. Entry follows World Map.md and the Kelathon file (Singing Hills, central)."
+      ]
+    },
+    {
+      "id": "millbrook",
+      "type": "settlement",
+      "name": {
+        "en": "Millbrook",
+        "zh": "磨坊溪镇"
+      },
+      "summary": {
+        "en": "A farming village of about 1,200 people in the valley, protected by a clockwork guardian whose gear patterns guide planting and harvest.",
+        "zh": "山谷中约1,200人居住的农业村庄，由一座齿轮守卫看护，它的齿轮图案指引着播种与收获。"
+      },
+      "body": {
+        "en": "### The common\n\nMillbrook's heart is a circular village common dominated by the Harvest Guardian, a bronze and copper clockwork figure about fifteen feet tall with six arms. Gears visible through its chest panels turn in patterns that match the seasons. Around the common stand the Council Hall, built partly from stones of an Architect foundation, the Grain House and the Festival Green.\n\n### Fields and mill\n\nHomes spread out in planned rings, and each of the village's families holds a farm plot. Concentric cropland reaches nearly two miles from the centre, and the crops there resist disease. The mill beside Clearwater Brook has Architect gearing that keeps it turning even in low water. North of the village, a sacred grove of ancient oaks may not be cut.\n\n### Governance and trade\n\nTwelve elected members of the Council of Seasons govern, usually by consensus. Farmers use the Guardian's gear patterns to choose planting times, and the village sells its agricultural timing guidance to other communities. Millbrook trades food for tools with Grimhaven and keeps a careful distance from nomadic groups.\n\n### Since the awakening\n\nThe Guardian hums with frequencies from distant ruins, its arms point toward places beyond the village, and its panels show symbols no one recognizes. Village leaders have organized a militia, prepared evacuation plans for the Guardian and tightened diplomacy to stay neutral.",
+        "zh": "### 村中央\n\n磨坊溪镇的中心是一片圆形村庄广场，其上矗立着丰收守卫，一座青铜与紫铜制成的齿轮人形，约十五英尺高，有六条手臂。胸前的水晶面板里能看到齿轮，它们按照季节转动。广场周围有议事厅（部分石料取自一座建造者地基）、粮仓与节庆草坪。\n\n### 田地与磨坊\n\n住房按规划成环状展开，每户家庭都有一块农田。同心圆状的耕地向外延伸近两英里，那里的作物抗病能力很强。溪边的磨坊装有建造者齿轮，即使水位很低也能转动。村北有一片神圣的古橡树林，禁止砍伐。\n\n### 治理与贸易\n\n议事会由十二名选出的成员组成，通常以共识决策。农民借守卫的齿轮图案选择播种时间，村庄也把农事时令指引卖给其他社区。磨坊溪镇用粮食与格里姆黑文交换工具，并与游牧群体保持谨慎的距离。\n\n### 觉醒以来\n\n守卫会随远处遗迹的频率轻轻嗡鸣，手臂指向村庄之外的地方，胸前的面板上浮现无人认得的符号。村中领袖组织了民兵，为守卫准备了撤离方案，并加强外交以保持中立。"
+      },
+      "region": "whispering-valley",
+      "related": [
+        "whispering-valley",
+        "thymeris-the-golden",
+        "continent-of-valdris"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Settlements/Millbrook.md"
+        },
+        {
+          "file": "valdris/World Map.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Millbrook is a prosperous farming village in the valley, placed among the settlements of the Whispering Valley.",
+          "zh": "磨坊溪镇是山谷中繁荣的农业村庄，被列为低语谷的聚落之一。",
+          "file": "valdris/World Map.md",
+          "section": "The Five Regions of Valdris > The Whispering Valley > Major Settlements"
+        },
+        {
+          "en": "The Harvest Guardian is a fifteen-foot bronze and copper clockwork figure in the village common.",
+          "zh": "丰收守卫是村中广场上一座十五英尺高的青铜与紫铜齿轮人形。",
+          "file": "valdris/Settlements/Millbrook.md",
+          "section": "Physical Description > The Village Common"
+        },
+        {
+          "en": "The Council of Seasons has twelve elected members who govern by consensus.",
+          "zh": "季节议会由十二名选出的成员组成，以共识治理。",
+          "file": "valdris/Settlements/Millbrook.md",
+          "section": "Culture and Society > The Council of Seasons"
+        },
+        {
+          "en": "Millbrook's farms reach about two miles from the centre, and the crops resist disease.",
+          "zh": "磨坊溪镇的农田从中心向外延伸约两英里，作物抗病。",
+          "file": "valdris/Settlements/Millbrook.md",
+          "section": "Physical Description > The Agricultural Districts"
+        },
+        {
+          "en": "The Guardian has developed new behaviours since the Recent Awakening.",
+          "zh": "自近期觉醒以来，守卫出现了新的行为。",
+          "file": "valdris/Settlements/Millbrook.md",
+          "section": "Recent Awakening Impact > Guardian Changes"
+        }
+      ],
+      "pending": [
+        "Region: Settlements/Millbrook.md says the village lies in the Quiet Lands. World Map.md and Regions/The Heartlands.md place it in the Whispering Valley. Entry follows World Map.md.",
+        "Guardian name: World Map.md and Regions/The Heartlands.md call the clockwork guardian the Silent Sentinel; Settlements/Millbrook.md calls it the Harvest Guardian. Entry uses Harvest Guardian.",
+        "Population: Settlements/Millbrook.md gives about 1,200 people; Player Map.md gives 800."
+      ]
+    },
+    {
+      "id": "stonehaven",
+      "type": "settlement",
+      "name": {
+        "en": "Stonehaven",
+        "zh": "石港"
+      },
+      "summary": {
+        "en": "Capital of the Quiet Lands and the Ruin-Shunner republics: a city of about 12,000 built entirely by hand, with a domed assembly hall and the continent's largest library of human knowledge.",
+        "zh": "静谧之地与遗迹拒斥者共和国的首府：约12,000人居住的城市，完全由人手建成，拥有穹顶议会厅与大陆最大的人类知识藏书。"
+      },
+      "body": {
+        "en": "### The Assembly Quarter\n\nThe heart of Stonehaven is the Grand Assembly Hall, a massive domed building whose dome, about 200 feet across, was raised without any Architect help. The hall seats around 2,000 people, and its Speaking Circle carries the inscription that all voices are heard. Around it stand guild headquarters, government offices and the Academy of Traditional Arts, where apprentices train for seven years.\n\n### Artisan districts\n\nFive artisan districts spread out from the Assembly Quarter like spokes. The Forge District's Great Forge can smelt any metal found in Valdris, and its Quality Guildhall certifies master craftsmen. Smiths, weavers and stonemasons work along the Great Workshop Way.\n\n### Learning and farmland\n\nThe Grand Library holds the continent's largest collection of human-made knowledge. Its ground floor is open to all, but its upper floors require greater scholarship. The surrounding farmland, the Master's Fields, feeds the city and much of the Quiet Lands.\n\n### Government and trade\n\nA council of master crafts governs, with seats for seven professions and leadership that rotates every three years. Only citizens who finish a master-level apprenticeship may vote. Stonehaven limits essential imports to a tenth of need, and it exports tools, textiles and pure-strain crops under trade agreements that are renegotiated every year.",
+        "zh": "### 议会区\n\n石港的中心是大议会厅，那是一座巨大的穹顶建筑，穹顶直径约200英尺，建造时完全没有借助建造者的力量。议事厅可容纳约2,000人，其中的「发言圆环」上刻着「所有声音皆被听见」。周围是行会总部、政府办公室与传统艺术学院，学徒在那里学习七年。\n\n### 工匠区\n\n五个工匠区像车辐一样从议会区向外展开。锻造区的大熔炉能冶炼瓦尔德里斯出产的任何金属，其质检行会负责认证大师工匠。铁匠、织工与石匠沿着大工坊大道劳作。\n\n### 学问与农田\n\n大图书馆藏有大陆最大的人造知识收藏。底层对所有人开放，上层则需要更高的学识才能进入。周围的农田名为大师田，供养着全城以及静谧之地的大部分人口。\n\n### 治理与贸易\n\n名匠议会负责治理，设七个行业的席位，领导人每三年轮换。只有完成大师级学徒训练的公民才有投票权。石港把进口的必需品限制在所需量的十分之一以内，并出口工具、纺织品与纯种作物，所有贸易协议每年重新谈判。"
+      },
+      "region": "quiet-lands",
+      "related": [
+        "quiet-lands",
+        "continent-of-valdris"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Settlements/Stonehaven.md"
+        },
+        {
+          "file": "valdris/World Map.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Stonehaven is the capital of the Quiet Lands and sits in the region's heart.",
+          "zh": "石港是静谧之地的首府，位于该地区的中心。",
+          "file": "valdris/World Map.md",
+          "section": "The Five Regions of Valdris > The Quiet Lands > Major Settlements"
+        },
+        {
+          "en": "The Grand Assembly Hall has a dome about 200 feet across, built without Architect technology.",
+          "zh": "大议会厅的穹顶直径约200英尺，建造时未用建造者技术。",
+          "file": "valdris/Settlements/Stonehaven.md",
+          "section": "Physical Description > The Assembly Quarter"
+        },
+        {
+          "en": "The Grand Library contains over 100,000 volumes, with restricted upper floors.",
+          "zh": "大图书馆藏书超过十万册，上层受到限制。",
+          "file": "valdris/Settlements/Stonehaven.md",
+          "section": "Key Locations > Grand Library of Stonehaven"
+        },
+        {
+          "en": "The Council of Master Crafts has seven professional seats and rotates its leadership every three years.",
+          "zh": "名匠议会有七个行业席位，领导人每三年轮换。",
+          "file": "valdris/Settlements/Stonehaven.md",
+          "section": "Political Situation > Governance"
+        },
+        {
+          "en": "Imports of essential goods are limited to 10 percent of total need.",
+          "zh": "必需品进口限制在所需总量的百分之十以内。",
+          "file": "valdris/Settlements/Stonehaven.md",
+          "section": "Economy and Trade > Trade Relationships"
+        }
+      ],
+      "pending": [
+        "Status: Regions/The Quiet Lands.md calls Stonehaven the region's capital, Player Map.md calls it the unofficial capital of the Quiet Lands, and Settlements/Stonehaven.md calls it the unofficial capital of the Ruin-Shunner Republics.",
+        "Region: Settlements/Stonehaven.md and Player Map.md place it in the Quiet Lands or Western Republics; World Map.md puts the Quiet Lands in the east. Entry follows World Map.md (see overview pending)."
+      ]
+    },
+    {
+      "id": "thymeris-the-golden",
+      "type": "ruin",
+      "name": {
+        "en": "Thymeris the Golden",
+        "zh": "金色瑟梅里斯"
+      },
+      "summary": {
+        "en": "A city-sized clockwork of brass and crystal in the Whispering Valley. It awakened three months ago and is now the most contested Architect site on the continent.",
+        "zh": "位于低语谷的城市大小的黄铜与水晶齿轮机体。三个月前觉醒，如今是大陆上争夺最激烈的建造者遗迹。"
+      },
+      "body": {
+        "en": "### The city\n\nThymeris the Golden is a clockwork city of brass, aged copper and pulsing crystal, spanning nearly two miles. Its towers rise in concentric tiers around the Great Dome, a crystal dome that glows amber for dozens of miles. Scholars count about ninety-seven visible spires, though legend speaks of a hundred. Brass bridges turn and realign on schedules that priests have only partly mapped.\n\n### Awakening\n\nThree months ago the dome blazed up, and the brass gates opened for the first time in centuries. Small clockwork envoys have come out and been seen as far away as Grimhaven. The city now sings at set intervals, and its bridges move daily. The gates seem to open more readily for Tinker-Priests than for soldiers.\n\n### Control\n\nThe Brass Crown Kingdom holds the perimeter and sells exploration permits. The Tinker-Priests claim religious oversight, the Silence-Keepers keep a vigil and want the city left undisturbed, and some Wanderer confederations claim ancestral rights. The arrangement is a tense compromise that grows more strained every day.\n\n### Dangers\n\nHarmonic dissonance can cause memory loss and an obsession with geometry called crystal madness. Time moves differently in some chambers, bridges can strand explorers, and crystals may discharge energy without warning. Rare finds include Temporal Lenses and Memory Tablets.",
+        "zh": "### 城市\n\n金色瑟梅里斯是一座由黄铜、陈旧紫铜与脉动水晶构成的齿轮城市，横跨近两英里。塔楼围绕大穹顶层层升起，那是一座水晶穹顶，在数十英里外都能望见琥珀色的光。学者数得约九十七座可见的尖塔，传说中却有一百座。黄铜桥梁按照祭司们只摸清一部分的时间表转动、重组。\n\n### 觉醒\n\n三个月前，穹顶骤然亮起，黄铜大门在数百年后首次打开。小型齿轮使者已经走出城外，远至格里姆黑文都有人见过。城市现在按固定间隔歌唱，桥梁每天移动。大门似乎更愿意为锡匠祭司打开，而不是为士兵。\n\n### 掌控\n\n黄铜王冠王国把守外围，并出售探险许可。锡匠祭司主张宗教监督，静默守护者则在城外守夜，希望城市不被打扰；一些游民联盟则声称拥有祖传的权利。这一安排是一种紧张的妥协，而且日益吃紧。\n\n### 危险\n\n和谐失调可能导致记忆丧失，并让人沉迷于几何图形，这被称为水晶疯狂。某些房间里时间流速不同，桥梁可能把探险者困在无法抵达的区域，水晶也可能在无预警时释放能量。罕见的发现包括时间透镜与记忆石板。"
+      },
+      "region": "whispering-valley",
+      "related": [
+        "whispering-valley",
+        "kelathon",
+        "millbrook",
+        "singing-spires-of-kelathon",
+        "walking-gardens-of-yssandra"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Architect Ruins/Thymeris the Golden.md"
+        },
+        {
+          "file": "valdris/World Map.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Thymeris is a clockwork city of brass and crystal that dominates the heart of the Whispering Valley.",
+          "zh": "瑟梅里斯是一座黄铜与水晶的齿轮城市，统治着低语谷的心脏地带。",
+          "file": "valdris/Architect Ruins/Thymeris the Golden.md",
+          "section": "Overview and Current Status"
+        },
+        {
+          "en": "The city's Great Dome glows amber and is visible for dozens of miles.",
+          "zh": "大穹顶发出琥珀色的光，在数十英里外可以望见。",
+          "file": "valdris/Architect Ruins/Thymeris the Golden.md",
+          "section": "Physical Description and Layout > The Great Dome"
+        },
+        {
+          "en": "Thymeris awakened three months ago, and its gates opened after centuries of closure.",
+          "zh": "瑟梅里斯三个月前觉醒，其大门在闭锁数百年后打开。",
+          "file": "valdris/Architect Ruins/Thymeris the Golden.md",
+          "section": "Recent Awakening Activity > The Great Illumination"
+        },
+        {
+          "en": "The Brass Crown Kingdom holds the perimeter and charges for exploration permits, with Tinker-Priests and Silence-Keepers as rival claimants.",
+          "zh": "黄铜王冠王国把守外围并收取探险费，锡匠祭司与静默守护者则是竞争的主张者。",
+          "file": "valdris/Architect Ruins/Thymeris the Golden.md",
+          "section": "Political Control and Factions > Primary Claimants"
+        },
+        {
+          "en": "Thymeris is the greatest Architect ruin and lies in the Whispering Valley.",
+          "zh": "瑟梅里斯是最伟大的建造者遗迹，位于低语谷。",
+          "file": "valdris/World Map.md",
+          "section": "The Five Regions of Valdris > The Whispering Valley"
+        }
+      ],
+      "pending": [
+        "Ruler: Regions/The Heartlands.md names Empress Aurelia the Magnificent as ruler of Thymeris. Architect Ruins/Thymeris the Golden.md names the Brass Crown Kingdom and King Aldric Brassheart as the holder of the perimeter.",
+        "Region: Player Map.md calls Thymeris the Eastern Crown in the eastern central region. World Map.md and the Heartlands file place it in the Whispering Valley at the centre. Entry follows World Map.md (see overview pending)."
+      ]
+    },
+    {
+      "id": "singing-spires-of-kelathon",
+      "type": "ruin",
+      "name": {
+        "en": "Singing Spires of Kelathon",
+        "zh": "凯拉松歌唱尖塔"
+      },
+      "summary": {
+        "en": "Seven crystal towers in a heptagon above the Singing Hills. Their songs draw listeners, drive some mad and link them to other Architect ruins.",
+        "zh": "歌唱丘陵之上七座呈七边形排列的水晶塔。它们的歌声吸引听众，也让一些人发疯，并把人们与其他建造者遗迹联系起来。"
+      },
+      "body": {
+        "en": "### The towers\n\nSeven towers stand in a heptagon in the Singing Hills, ranging from about 156 to 347 feet tall. The Tallest Spire at the north produces the deepest tones, the Harmony Twins create complex intervals, and the Silent Seventh on the west has never been heard to sing, though it visibly resonates. At the centre lies a Resonance Chamber about 100 feet across, which amplifies and transforms sound.\n\n### Effects\n\nWhen the spires sing, no bird flies within a mile and horses panic. Wolves sit calmly nearby. People feel overwhelming emotion and may lose their memories, and some develop Song Madness, hearing phantom melodies that never stop. Visitors need buddy systems and time limits, and the Silence-Keepers teach techniques that anchor the mind.\n\n### Music and research\n\nThe scholar Lyra Dawnwhisper claims to have identified 347 musical words and basic grammar. Recent songs include a countdown sequence, a Calling Song that draws people closer, and a Warning Chorus during storms. Expeditions have vanished or ended in tragedy, and rival factions run competing camps.\n\n### Links\n\nThe spires sing before major activity at Thymeris, and they seem to respond to the Walking Gardens. Minor ruins across the continent glow when the spires sing. Theories range from divine music to a continent-spanning network that might prepare the return of the Architects.",
+        "zh": "### 尖塔\n\n七座塔在歌唱丘陵上排成七边形，高度从约156英尺到347英尺不等。北方最高的「最高尖塔」发出最低沉的音，「和声双子」构成复杂的音程，西侧的「沉默第七塔」从未被听到歌唱，尽管它明显地共鸣着。正中央是一座直径约100英尺的共鸣室，能放大并改变声音。\n\n### 影响\n\n尖塔歌唱时，一英里之内没有飞鸟，马匹会惊慌。狼会安静地坐在附近。人会感到强烈的情绪，可能丧失记忆；一些人则患上歌之疯狂，耳中总有挥之不去的幻听。访客需要结伴行动并限定停留时间，静默守护者则教授稳定心神的方法。\n\n### 音乐与研究\n\n学者莱拉·晓语（Lyra Dawnwhisper）声称辨认出347个乐音词汇及基本语法。近期的歌曲包括一段倒计时乐段、一首会把人吸引过去的呼唤之歌，以及风暴中的警示合唱。远征队伍有人失踪，也有人以悲剧收场，对立的派系各自设立营地。\n\n### 联系\n\n尖塔会在瑟梅里斯出现重大活动之前歌唱，似乎也会回应行走花园。大陆各地的小型遗迹会在尖塔歌唱时发出微光。理论从神圣的音乐，一直到可能为建造者归来做准备的、横跨大陆的网络。"
+      },
+      "region": "singing-hills",
+      "related": [
+        "singing-hills",
+        "kelathon",
+        "thymeris-the-golden",
+        "walking-gardens-of-yssandra"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Architect Ruins/Singing Spires of Kelathon.md"
+        },
+        {
+          "file": "valdris/World Map.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The Singing Spires are seven towers arranged in a heptagon in the Singing Hills.",
+          "zh": "歌唱尖塔是位于歌唱丘陵、排成七边形的七座塔。",
+          "file": "valdris/Architect Ruins/Singing Spires of Kelathon.md",
+          "section": "Physical Description and Acoustic Properties > The Seven Towers"
+        },
+        {
+          "en": "No bird will fly within a mile of the spires during active singing, and horses are terrified.",
+          "zh": "尖塔歌唱时，一英里之内没有飞鸟，马匹极度惊恐。",
+          "file": "valdris/Architect Ruins/Singing Spires of Kelathon.md",
+          "section": "Environmental and Psychological Effects > Impact on Wildlife"
+        },
+        {
+          "en": "The Silent Seventh has never been heard to sing, though it resonates visibly.",
+          "zh": "沉默第七塔从未被听到歌唱，尽管它会明显共鸣。",
+          "file": "valdris/Architect Ruins/Singing Spires of Kelathon.md",
+          "section": "Physical Description and Acoustic Properties > The Seven Towers"
+        },
+        {
+          "en": "Lyra Dawnwhisper claims to have identified musical words and grammatical structures in the spires' songs.",
+          "zh": "莱拉·晓语声称辨认出尖塔歌曲中的乐音词汇与语法结构。",
+          "file": "valdris/Architect Ruins/Singing Spires of Kelathon.md",
+          "section": "The Musical Phenomenon > The Forgotten Language"
+        },
+        {
+          "en": "The spires sing in response to Thymeris and other ruins, and minor ruins activate when they sing.",
+          "zh": "尖塔会回应瑟梅里斯与其他遗迹，小型遗迹也会因它们的歌声而活动。",
+          "file": "valdris/Architect Ruins/Singing Spires of Kelathon.md",
+          "section": "Connections to Other Ruins and Broader Mysteries"
+        }
+      ],
+      "pending": [
+        "Awakening date: Architect Ruins/Singing Spires of Kelathon.md and Settlements/Kelathon.md say the Recent Awakening began five years ago (842 AS). Common Knowledge.md and Architect Ruins/Thymeris the Golden.md say it began three months ago.",
+        "Location: Player Map.md places the spires in the Northwestern region. World Map.md places the Singing Hills on the central plains. Entry follows World Map.md.",
+        "Heights: Player Map.md gives the seven towers as each over 200 feet; the spires file gives heights from 156 to 347 feet."
+      ]
+    },
+    {
+      "id": "walking-gardens-of-yssandra",
+      "type": "ruin",
+      "name": {
+        "en": "Walking Gardens of Yss'andra",
+        "zh": "伊桑德拉行走花园"
+      },
+      "summary": {
+        "en": "A mobile Architect structure of five terraced pyramids that walks across the Northern Reaches, carrying impossible gardens and drawing wanderer caretakers after it.",
+        "zh": "一座可移动的建造者装置，由五座阶梯状金字塔组成，在北方荒原上行走，携带着不可思议的花园，并吸引游民守护者跟随。"
+      },
+      "body": {
+        "en": "### The structure\n\nThe Walking Gardens are five stepped pyramids arranged in a pentagon, each with terraces of flowers and fruit that grow in impossible seasons. They walk on mechanical legs hidden in their foundations, and the pyramids hold their formation within a few feet of each other. The Wandering Reaches file describes a structure spanning several miles, while the World Map describes hundreds of legs. The Gardens file gives eight legs per pyramid.\n\n### Movement\n\nThe Gardens move about one mile a year, now about 1.3 miles since the awakening. They follow a Great Circuit that takes roughly 250 to 300 years to complete. Recent route changes have stranded expeditions and upset the wanderers' forecasts, which are reliable only six to twelve months ahead.\n\n### Gardens and people\n\nThe gardens hold botanical marvels, including Memory Moss, Compass Roses that point toward Thymeris, and an Eternal Grove on the central pyramid whose fruit appears once a year. Wanderer confederations watch over the Gardens, and communities across the Reaches celebrate the Passage of Gardens as their most important festival.\n\n### Politics\n\nBecause the Gardens cross borders, nations assign escorts, seek permits for settlement along their path and dispute research rights. The Harvest War of 823 AS and the Seed Theft of 841 AS show how the Gardens draw conflict. Since the awakening, the Gardens have also grown more responsive to nearby ruins.",
+        "zh": "### 结构\n\n行走花园由五座呈五边形排列的阶梯金字塔组成，每座金字塔的台阶上都有花朵与果实，它们生长在不可能的季节里。金字塔靠隐藏在地基中的机械腿行走，五座塔之间始终保持着几英尺之内的队形。《游荡荒原》一文描述它横跨数英里，世界地图则说它有数百条腿；花园一文则说每座金字塔有八条腿。\n\n### 移动\n\n花园每年大约移动一英里，觉醒以后约为每年1.3英里。它沿着大约需要250至300年才能走完的大循环行进。近期的路线变化使远征队伍被困，也打乱了游民的预测；这些预测只有提前六到十二个月才比较可靠。\n\n### 花园与人\n\n花园中有许多植物奇迹，包括记忆苔、永远指向瑟梅里斯的罗盘花，以及中央金字塔顶上的永恒林，那里的果实每年只结一次。游民联盟守护着花园，北方各地的社区都把「花园经过」视为一年中最重要的节日。\n\n### 政治\n\n因为花园会跨越边界，各国会派出护卫，在其路径上申请定居许可，并争夺研究权利。823年的收获战争与841年的种子盗窃事件，显示花园引发冲突的方式。觉醒以来，花园对附近遗迹的反应也越来越灵敏。"
+      },
+      "region": "northern-reaches",
+      "related": [
+        "northern-reaches",
+        "thymeris-the-golden",
+        "singing-spires-of-kelathon",
+        "kelathon",
+        "continent-of-valdris"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Architect Ruins/Walking Gardens of Yss'andra.md"
+        },
+        {
+          "file": "valdris/World Map.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The Walking Gardens are five stepped pyramids that wander the Northern Reaches.",
+          "zh": "行走花园是五座在北方荒原上游荡的阶梯金字塔。",
+          "file": "valdris/Architect Ruins/Walking Gardens of Yss'andra.md",
+          "section": "Overview and the Wonder of Perpetual Motion"
+        },
+        {
+          "en": "The Gardens move about one mile per year, rising to 1.3 miles since the awakening.",
+          "zh": "花园每年移动约一英里，觉醒以后增至每年1.3英里。",
+          "file": "valdris/Architect Ruins/Walking Gardens of Yss'andra.md",
+          "section": "Overview and the Wonder of Perpetual Motion"
+        },
+        {
+          "en": "The Gardens follow a Great Circuit that takes roughly 250 to 300 years to complete.",
+          "zh": "花园沿着一条约需250至300年才能走完的大循环行进。",
+          "file": "valdris/Architect Ruins/Walking Gardens of Yss'andra.md",
+          "section": "Movement Patterns and Territorial Implications > Historical Tracking"
+        },
+        {
+          "en": "Each pyramid walks on eight articulated legs hidden in its foundations.",
+          "zh": "每座金字塔都靠隐藏在地基中的八条关节腿行走。",
+          "file": "valdris/Architect Ruins/Walking Gardens of Yss'andra.md",
+          "section": "Physical Description and Locomotive Mechanics > The Clockwork Spider Legs"
+        },
+        {
+          "en": "The Gardens are the defining Architect presence in the Wandering Reaches.",
+          "zh": "行走花园是游荡荒原最具代表性的建造者存在。",
+          "file": "valdris/Regions/The Wandering Reaches.md",
+          "section": "Relationship to Architect Ruins > The Walking Gardens of Yss'andra"
+        }
+      ],
+      "pending": [
+        "Legs and size: World Map.md says the structure has hundreds of spider-like legs. Architect Ruins/Walking Gardens file gives eight legs per pyramid. Regions/The Wandering Reaches.md says hundreds of legs and a structure spanning several miles. The Gardens file gives 300-foot bases and 200-foot heights; Player Map.md gives pyramids 150 feet tall.",
+        "Wandering Reaches file and World Map.md both place the Gardens in the Northern Reaches. Entry follows them; the Gardens file also places them northeast of Frostholm, which is not in the assigned sources."
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "goldwater-river",
+      "kind": "river",
+      "name": {
+        "en": "Goldwater River",
+        "zh": "金水河"
+      },
+      "region": "whispering-valley",
+      "note": {
+        "en": "The valley's main waterway, carrying trade and feeding its mills and irrigation channels; it is rumored to run over buried Architect machinery.",
+        "zh": "山谷的主要水道，承载贸易，并为磨坊与灌溉渠道供水；传说它流过埋在地下的建造者机械。"
+      },
+      "hint": {
+        "en": "runs through the valley",
+        "zh": "流经山谷"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "goldwater-crossing",
+      "kind": "settlement",
+      "name": {
+        "en": "Goldwater Crossing",
+        "zh": "金水渡口"
+      },
+      "region": "whispering-valley",
+      "note": {
+        "en": "A prosperous river town whose customs houses control the valley's main trade route and which serves as the main entry point to the Heartlands.",
+        "zh": "繁荣的河畔城镇，海关控制山谷的主要商路，是进入心脏地带的主要门户。"
+      },
+      "hint": {
+        "en": "where the ancient Architect road crosses the Goldwater River",
+        "zh": "古老的建造者道路与金水河交汇之处"
+      },
+      "file": "valdris/Regions/The Heartlands.md"
+    },
+    {
+      "id": "silent-sentinel",
+      "kind": "landmark",
+      "name": {
+        "en": "Silent Sentinel",
+        "zh": "静默哨兵"
+      },
+      "region": "whispering-valley",
+      "note": {
+        "en": "A towering clockwork guardian that has stood watch for centuries and protects the village of Millbrook.",
+        "zh": "一座高耸的齿轮守卫，已守望数百年，保护磨坊溪镇。"
+      },
+      "hint": {
+        "en": "overlooking the village of Millbrook",
+        "zh": "俯瞰磨坊溪镇"
+      },
+      "file": "valdris/Regions/The Heartlands.md"
+    },
+    {
+      "id": "gear-grove",
+      "kind": "forest",
+      "name": {
+        "en": "Gear-Grove",
+        "zh": "齿轮林"
+      },
+      "region": "whispering-valley",
+      "note": {
+        "en": "A forest where brass trees grow in precise geometric patterns.",
+        "zh": "一片黄铜树按精确几何图案生长的森林。"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "singing-channels",
+      "kind": "landmark",
+      "name": {
+        "en": "Singing Channels",
+        "zh": "歌唱水渠"
+      },
+      "region": "whispering-valley",
+      "note": {
+        "en": "Architect-built waterways that irrigate the valley and hum with musical tones, possibly changing the natural water flow.",
+        "zh": "建造者建造的水渠，既灌溉山谷，又发出乐音，可能改变了自然水流。"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "golden-fields",
+      "kind": "plain",
+      "name": {
+        "en": "Golden Fields",
+        "zh": "金色田野"
+      },
+      "region": "whispering-valley",
+      "note": {
+        "en": "Fertile farmland on the valley floor, enriched by mineral deposits said to come from Thymeris.",
+        "zh": "谷底的肥沃农田，因来自瑟梅里斯的矿物沉积而更加丰饶。"
+      },
+      "hint": {
+        "en": "on the valley floor",
+        "zh": "位于谷底"
+      },
+      "file": "valdris/Regions/The Heartlands.md"
+    },
+    {
+      "id": "gear-meadows",
+      "kind": "plain",
+      "name": {
+        "en": "Gear Meadows",
+        "zh": "齿轮草甸"
+      },
+      "region": "whispering-valley",
+      "note": {
+        "en": "Grasslands where brass flowers bloom in geometric patterns.",
+        "zh": "黄铜花朵按几何图案绽放的草地。"
+      },
+      "hint": {
+        "en": "on the valley floor",
+        "zh": "位于谷底"
+      },
+      "file": "valdris/Regions/The Heartlands.md"
+    },
+    {
+      "id": "harmony-plains",
+      "kind": "plain",
+      "name": {
+        "en": "Harmony Plains",
+        "zh": "和声平原"
+      },
+      "region": "whispering-valley",
+      "note": {
+        "en": "Open ground on the valley floor where the golden city's music carries most clearly.",
+        "zh": "谷底的开阔地带，金色城市的音乐在此传得最清楚。"
+      },
+      "hint": {
+        "en": "on the valley floor",
+        "zh": "位于谷底"
+      },
+      "file": "valdris/Regions/The Heartlands.md"
+    },
+    {
+      "id": "terraced-slopes",
+      "kind": "landmark",
+      "name": {
+        "en": "Terraced Slopes",
+        "zh": "梯田坡地"
+      },
+      "region": "whispering-valley",
+      "note": {
+        "en": "Ancient agricultural terraces kept watered by Architect irrigation.",
+        "zh": "古老的梯田，依靠建造者灌溉保持水分。"
+      },
+      "hint": {
+        "en": "on the valley floor and its sides",
+        "zh": "位于谷底及其周边坡地"
+      },
+      "file": "valdris/Regions/The Heartlands.md"
+    },
+    {
+      "id": "crown-hills",
+      "kind": "landmark",
+      "name": {
+        "en": "Crown Hills",
+        "zh": "王冠丘陵"
+      },
+      "region": "whispering-valley",
+      "note": {
+        "en": "Raised ground where noble estates overlook the golden city.",
+        "zh": "贵族庄园俯瞰金色城市的高地。"
+      },
+      "hint": {
+        "en": "in the surrounding highlands",
+        "zh": "位于周围高地"
+      },
+      "file": "valdris/Regions/The Heartlands.md"
+    },
+    {
+      "id": "gear-peaks",
+      "kind": "mountains",
+      "name": {
+        "en": "Gear Peaks",
+        "zh": "齿轮山峰"
+      },
+      "region": "whispering-valley",
+      "note": {
+        "en": "Mountains that hold visible Architect machinery.",
+        "zh": "内有可见建造者机械的山峰。"
+      },
+      "hint": {
+        "en": "in the surrounding highlands",
+        "zh": "位于周围高地"
+      },
+      "file": "valdris/Regions/The Heartlands.md"
+    },
+    {
+      "id": "echo-ridges",
+      "kind": "mountains",
+      "name": {
+        "en": "Echo Ridges",
+        "zh": "回声山脊"
+      },
+      "region": "whispering-valley",
+      "note": {
+        "en": "Raised ridges where the golden city's sounds reverberate.",
+        "zh": "金色城市的声音在其间回荡的高脊。"
+      },
+      "hint": {
+        "en": "in the surrounding highlands",
+        "zh": "位于周围高地"
+      },
+      "file": "valdris/Regions/The Heartlands.md"
+    },
+    {
+      "id": "watch-heights",
+      "kind": "landmark",
+      "name": {
+        "en": "Watch Heights",
+        "zh": "瞭望高地"
+      },
+      "region": "whispering-valley",
+      "note": {
+        "en": "Strategic high points that look across the whole valley.",
+        "zh": "可以俯瞰整个山谷的战略高点。"
+      },
+      "hint": {
+        "en": "in the surrounding highlands",
+        "zh": "位于周围高地"
+      },
+      "file": "valdris/Regions/The Heartlands.md"
+    },
+    {
+      "id": "crystal-gardens",
+      "kind": "landmark",
+      "name": {
+        "en": "Crystal Gardens",
+        "zh": "水晶园"
+      },
+      "region": "whispering-valley",
+      "note": {
+        "en": "Areas where Architect technology has produced unusual plant life.",
+        "zh": "建造者技术催生出奇特植物的区域。"
+      },
+      "file": "valdris/Regions/The Heartlands.md"
+    },
+    {
+      "id": "brass-manor",
+      "kind": "landmark",
+      "name": {
+        "en": "Brass Manor",
+        "zh": "黄铜庄园"
+      },
+      "region": "whispering-valley",
+      "note": {
+        "en": "A fortified noble estate that controls access to three minor ruins and their resources.",
+        "zh": "一座设防的贵族庄园，控制着三处小型遗迹及其资源的通道。"
+      },
+      "file": "valdris/Regions/The Heartlands.md"
+    },
+    {
+      "id": "crystal-hall",
+      "kind": "landmark",
+      "name": {
+        "en": "Crystal Hall",
+        "zh": "水晶厅"
+      },
+      "region": "whispering-valley",
+      "note": {
+        "en": "A noble estate that maintains the lighthouse network linking the Heartlands with other regions.",
+        "zh": "一座贵族庄园，负责维护连接心脏地带与其他地区的灯塔网络。"
+      },
+      "file": "valdris/Regions/The Heartlands.md"
+    },
+    {
+      "id": "golden-spire",
+      "kind": "landmark",
+      "name": {
+        "en": "Golden Spire",
+        "zh": "金塔"
+      },
+      "region": "whispering-valley",
+      "note": {
+        "en": "A noble seat held by the hereditary chief adviser to the ruler of Thymeris.",
+        "zh": "由瑟梅里斯统治者的世袭首席顾问所居住的贵族府邸。"
+      },
+      "file": "valdris/Regions/The Heartlands.md"
+    },
+    {
+      "id": "golden-road",
+      "kind": "road",
+      "name": {
+        "en": "Golden Road",
+        "zh": "金路"
+      },
+      "region": "whispering-valley",
+      "note": {
+        "en": "A direct road linking Thymeris with its major trading partners.",
+        "zh": "直接连接瑟梅里斯与主要贸易伙伴的道路。"
+      },
+      "file": "valdris/Regions/The Heartlands.md"
+    },
+    {
+      "id": "ironhold",
+      "kind": "settlement",
+      "name": {
+        "en": "Ironhold",
+        "zh": "铁堡"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "A fortified settlement that guards the southern approaches and serves as a trading post between wanderers and settled peoples.",
+        "zh": "一座设防的聚落，守卫南方的进入路线，也是游民与定居民之间的贸易站。"
+      },
+      "hint": {
+        "en": "southern gateway to the Reaches",
+        "zh": "荒原的南部门户"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "frostwatch",
+      "kind": "settlement",
+      "name": {
+        "en": "Frostwatch",
+        "zh": "霜望镇"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "A hardy frontier town that serves as an early-warning post and base for rescue expeditions.",
+        "zh": "一座坚韧的边境小镇，既是预警哨站，也是救援远征的基地。"
+      },
+      "hint": {
+        "en": "on the edge of the Frozen Marches",
+        "zh": "位于冰封边境的边缘"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "wanderers-rest",
+      "kind": "settlement",
+      "name": {
+        "en": "Wanderer's Rest",
+        "zh": "游民驿站"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "The largest and most permanent settlement in the Reaches, the administrative centre of the Wanderer Confederations and the site of the Great Gathering.",
+        "zh": "荒原上最大、最持久的聚落，是游民联盟的行政与文化中心，也是大集会的举办地。"
+      },
+      "hint": {
+        "en": "in a sheltered valley",
+        "zh": "位于一处有遮蔽的山谷"
+      },
+      "file": "valdris/Regions/The Wandering Reaches.md"
+    },
+    {
+      "id": "frozen-marches",
+      "kind": "plain",
+      "name": {
+        "en": "Frozen Marches",
+        "zh": "冰封边境"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "The harsh northernmost lands, where cold-leaking ruins lie and only experienced wanderers travel.",
+        "zh": "最北端的严酷地带，那里有漏出寒气的遗迹，只有经验丰富的游民敢于穿行。"
+      },
+      "hint": {
+        "en": "far north",
+        "zh": "遥远的北方"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "ironwood-forests",
+      "kind": "forest",
+      "name": {
+        "en": "Ironwood Forests",
+        "zh": "铁木林地"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "Ancient woodlands of timber harder than steel, covering the southern part of the Reaches.",
+        "zh": "古老的林地，木材坚于钢铁，覆盖荒原的南部。"
+      },
+      "hint": {
+        "en": "southern part of the Reaches",
+        "zh": "荒原南部"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "frost-touched-groves",
+      "kind": "forest",
+      "name": {
+        "en": "Frost-Touched Groves",
+        "zh": "霜触林"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "Forests where Architect technology has adapted to the cold, with ice-crystal trees and warm microclimates.",
+        "zh": "建造者技术适应寒冷后形成的林地，有冰晶树与温暖的小气候。"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "architects-road",
+      "kind": "road",
+      "name": {
+        "en": "The Architect's Road",
+        "zh": "建造者之路"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "A perfectly straight, self-maintaining road that cuts through forests and hills.",
+        "zh": "一条笔直、会自我维护的道路，穿过森林与丘陵。"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "wanderers-highway",
+      "kind": "road",
+      "name": {
+        "en": "Wanderer's Highway",
+        "zh": "游民大道"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "Vast grasslands where the main caravan routes cross.",
+        "zh": "大型商队主要路线交汇的广阔草原。"
+      },
+      "file": "valdris/Regions/The Wandering Reaches.md"
+    },
+    {
+      "id": "shifting-meadows",
+      "kind": "plain",
+      "name": {
+        "en": "Shifting Meadows",
+        "zh": "移动草甸"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "Meadows whose shape changes with the seasons as mobile ruins pass through.",
+        "zh": "随季节变化形状的草甸，移动遗迹经过时会改变其形态。"
+      },
+      "file": "valdris/Regions/The Wandering Reaches.md"
+    },
+    {
+      "id": "star-stone-fields",
+      "kind": "plain",
+      "name": {
+        "en": "Star-Stone Fields",
+        "zh": "星石原野"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "Rocky plains dotted with Architect waymarkers and navigation aids.",
+        "zh": "散布着建造者路标与导航装置的岩石平原。"
+      },
+      "file": "valdris/Regions/The Wandering Reaches.md"
+    },
+    {
+      "id": "spiral-valleys",
+      "kind": "landmark",
+      "name": {
+        "en": "Spiral Valleys",
+        "zh": "螺旋谷地"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "Depressions carved by the circular movement of ancient machines.",
+        "zh": "古老机械的环形运动冲刷出的洼地。"
+      },
+      "file": "valdris/Regions/The Wandering Reaches.md"
+    },
+    {
+      "id": "pathfinder-groves",
+      "kind": "landmark",
+      "name": {
+        "en": "Pathfinder Groves",
+        "zh": "探路者林地"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "Sacred groves where wanderer confederation leaders gather.",
+        "zh": "游民联盟领袖聚会的圣林。"
+      },
+      "file": "valdris/Regions/The Wandering Reaches.md"
+    },
+    {
+      "id": "memory-trees",
+      "kind": "forest",
+      "name": {
+        "en": "Memory Trees",
+        "zh": "记忆之树"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "Ancient ironwoods in the south that seem to record the passage of mobile ruins.",
+        "zh": "南部的古老铁木，似乎记录着移动遗迹的经过。"
+      },
+      "file": "valdris/Regions/The Wandering Reaches.md"
+    },
+    {
+      "id": "silent-deeps",
+      "kind": "forest",
+      "name": {
+        "en": "Silent Deeps",
+        "zh": "寂静深林"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "Dense forest that both wanderers and wandering ruins avoid.",
+        "zh": "游民与移动遗迹都避开的密林。"
+      },
+      "file": "valdris/Regions/The Wandering Reaches.md"
+    },
+    {
+      "id": "echo-clearings",
+      "kind": "landmark",
+      "name": {
+        "en": "Echo Clearings",
+        "zh": "回声林间空地"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "Open spaces in the forest where the sounds of distant ruins carry clearly.",
+        "zh": "林间的开阔空地，远处遗迹的声音在此传得很清楚。"
+      },
+      "file": "valdris/Regions/The Wandering Reaches.md"
+    },
+    {
+      "id": "ice-crystal-plains",
+      "kind": "plain",
+      "name": {
+        "en": "Ice-Crystal Plains",
+        "zh": "冰晶平原"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "Frozen wastes where Architect technology has adapted to extreme cold.",
+        "zh": "建造者技术适应极寒后形成的冰原。"
+      },
+      "file": "valdris/Regions/The Wandering Reaches.md"
+    },
+    {
+      "id": "frost-touched-peaks",
+      "kind": "mountains",
+      "name": {
+        "en": "Frost-Touched Peaks",
+        "zh": "霜触山峰"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "Mountains containing ruins that leak deadly cold.",
+        "zh": "内有漏出致命寒气的遗迹的山峰。"
+      },
+      "file": "valdris/Regions/The Wandering Reaches.md"
+    },
+    {
+      "id": "aurora-fields",
+      "kind": "plain",
+      "name": {
+        "en": "Aurora Fields",
+        "zh": "极光原野"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "Areas where Architect energy produces spectacular light displays.",
+        "zh": "建造者能量制造出壮丽光幕的区域。"
+      },
+      "file": "valdris/Regions/The Wandering Reaches.md"
+    },
+    {
+      "id": "final-silence",
+      "kind": "landmark",
+      "name": {
+        "en": "The Final Silence",
+        "zh": "终寂之地"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "A mysterious region where no wanderer returns, which marks the northern boundary.",
+        "zh": "神秘地带，没有游民从这里返回，它标志着北部边界。"
+      },
+      "hint": {
+        "en": "the northern boundary",
+        "zh": "北部边界"
+      },
+      "file": "valdris/Regions/The Wandering Reaches.md"
+    },
+    {
+      "id": "star-stone-path",
+      "kind": "road",
+      "name": {
+        "en": "Star-Stone Path",
+        "zh": "星石小径"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "An ancient self-maintaining route marked by Architect markers, which can block travelers without authorization.",
+        "zh": "一条古老且会自我维护的路线，标有建造者路标，对未经授权的旅人可能封闭。"
+      },
+      "file": "valdris/Regions/The Wandering Reaches.md"
+    },
+    {
+      "id": "great-circle",
+      "kind": "road",
+      "name": {
+        "en": "The Great Circle",
+        "zh": "大圆环道"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "The primary route of the major wanderer groups, marked by ancient stone waypoints and changed with weather and ruin movements.",
+        "zh": "主要游民群体的主要路线，以古老的石制路标作为标记，会随天气与遗迹移动而改变。"
+      },
+      "file": "valdris/Regions/The Wandering Reaches.md"
+    },
+    {
+      "id": "ironwood-trail",
+      "kind": "road",
+      "name": {
+        "en": "The Ironwood Trail",
+        "zh": "铁木小道"
+      },
+      "region": "northern-reaches",
+      "note": {
+        "en": "A southern forest route used when the northern paths are impassable.",
+        "zh": "北部道路无法通行时使用的南部林间路线。"
+      },
+      "file": "valdris/Regions/The Wandering Reaches.md"
+    },
+    {
+      "id": "endless-sea",
+      "kind": "sea",
+      "name": {
+        "en": "Endless Sea",
+        "zh": "无尽之海"
+      },
+      "region": "sea",
+      "note": {
+        "en": "The ocean that the western coast faces, linking Valdris to distant lands.",
+        "zh": "西部海岸面对的大洋，把瓦尔德里斯与遥远的土地连接起来。"
+      },
+      "hint": {
+        "en": "beyond the western edge of the continent",
+        "zh": "大陆西缘之外"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "sirens-depths",
+      "kind": "sea",
+      "name": {
+        "en": "Siren's Depths",
+        "zh": "海妖之渊"
+      },
+      "region": "sea",
+      "note": {
+        "en": "Treacherous deep waters beyond the lighthouse's reach where ships are said to be lured to ruin by false lights and songs.",
+        "zh": "灯塔照顾范围之外的险恶深水，据说船只会被假光与歌声引向毁灭。"
+      },
+      "hint": {
+        "en": "beyond the lighthouse's reliable range",
+        "zh": "超出灯塔可靠照顾范围之外"
+      },
+      "file": "valdris/Regions/Cerulean Coast.md"
+    },
+    {
+      "id": "shallow-banks",
+      "kind": "sea",
+      "name": {
+        "en": "Shallow Banks",
+        "zh": "浅滩"
+      },
+      "region": "sea",
+      "note": {
+        "en": "Extensive fishing grounds off the coast where ordinary catches mix with lighthouse catch.",
+        "zh": "海岸外广阔的渔场，普通鱼获与灯塔鱼获在此混杂。"
+      },
+      "file": "valdris/Regions/Cerulean Coast.md"
+    },
+    {
+      "id": "deep-channels",
+      "kind": "sea",
+      "name": {
+        "en": "Deep Channels",
+        "zh": "深水航道"
+      },
+      "region": "sea",
+      "note": {
+        "en": "Shipping lanes kept clear of reefs and seamounts by the lighthouse's navigation systems.",
+        "zh": "由灯塔导航系统保持畅通、避开礁石与海山的航道。"
+      },
+      "file": "valdris/Regions/Cerulean Coast.md"
+    },
+    {
+      "id": "eternal-lighthouse",
+      "kind": "ruin",
+      "name": {
+        "en": "Eternal Lighthouse",
+        "zh": "永恒灯塔"
+      },
+      "region": "cerulean-coast",
+      "note": {
+        "en": "A massive Architect beacon that has guided ships for centuries; its erratic light has recently caused groundings.",
+        "zh": "一座巨大的建造者信标，已引导船只数百年；它近来不稳定的光芒造成了船只搁浅。"
+      },
+      "hint": {
+        "en": "crowns the Grand Cliffs",
+        "zh": "矗立在大断崖之上"
+      },
+      "file": "valdris/Regions/Cerulean Coast.md"
+    },
+    {
+      "id": "grand-cliffs",
+      "kind": "landmark",
+      "name": {
+        "en": "The Grand Cliffs",
+        "zh": "大断崖"
+      },
+      "region": "cerulean-coast",
+      "note": {
+        "en": "Limestone precipices up to 300 feet high, honeycombed with sea caves, which limit access to the sea.",
+        "zh": "高达300英尺的石灰岩断崖，布满海蚀洞穴，限制了通向大海的通路。"
+      },
+      "file": "valdris/Regions/Cerulean Coast.md"
+    },
+    {
+      "id": "harbor-breaks",
+      "kind": "landmark",
+      "name": {
+        "en": "Harbor Breaks",
+        "zh": "港湾缺口"
+      },
+      "region": "cerulean-coast",
+      "note": {
+        "en": "Gaps where the cliffs give way to lower land, holding natural and built harbors.",
+        "zh": "断崖降低为低地的缺口，其中有天然与人工建成的港口。"
+      },
+      "file": "valdris/Regions/Cerulean Coast.md"
+    },
+    {
+      "id": "saltmarsh-deltas",
+      "kind": "marsh",
+      "name": {
+        "en": "Saltmarsh Deltas",
+        "zh": "盐沼三角洲"
+      },
+      "region": "cerulean-coast",
+      "note": {
+        "en": "Marshes formed by the Silverfish River, rich in marine life and offering sheltered harbors for small craft.",
+        "zh": "由银鱼河形成的沼泽，海洋生物丰富，为小船提供庇护港口。"
+      },
+      "hint": {
+        "en": "south of the main cliffs",
+        "zh": "主要断崖以南"
+      },
+      "file": "valdris/Regions/Cerulean Coast.md"
+    },
+    {
+      "id": "silverfish-river",
+      "kind": "river",
+      "name": {
+        "en": "Silverfish River",
+        "zh": "银鱼河"
+      },
+      "region": "cerulean-coast",
+      "note": {
+        "en": "A river whose mouth forms the saltmarsh deltas and whose waters meet the sea at Tidecrest.",
+        "zh": "一条河，入海口形成盐沼三角洲，河水在潮冠镇汇入大海。"
+      },
+      "file": "valdris/Regions/Cerulean Coast.md"
+    },
+    {
+      "id": "northern-passages",
+      "kind": "landmark",
+      "name": {
+        "en": "Northern Passages",
+        "zh": "北方通道"
+      },
+      "region": "cerulean-coast",
+      "note": {
+        "en": "Rocky headlands and hidden coves stretching north toward the Northern Reaches, a route for smugglers and adventurous traders.",
+        "zh": "向北延伸到北方荒原的岩石岬角与隐秘小湾，是走私者与冒险商人的路线。"
+      },
+      "hint": {
+        "en": "north of the coast, toward the Northern Reaches",
+        "zh": "海岸以北，朝向北方荒原"
+      },
+      "file": "valdris/Regions/Cerulean Coast.md"
+    },
+    {
+      "id": "singing-cliffs",
+      "kind": "landmark",
+      "name": {
+        "en": "The Singing Cliffs",
+        "zh": "歌唱崖"
+      },
+      "region": "cerulean-coast",
+      "note": {
+        "en": "Rock formations that create melodies in the ocean wind; local legends say the sounds are messages from drowned sailors.",
+        "zh": "在海风中发出旋律的岩石构造，当地传说这些声音来自溺亡水手的讯息。"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "merchants-highway",
+      "kind": "road",
+      "name": {
+        "en": "Merchant's Highway",
+        "zh": "商路"
+      },
+      "region": "cerulean-coast",
+      "note": {
+        "en": "The primary trade road connecting the coast with inland regions.",
+        "zh": "连接海岸与内陆地区的主要商路。"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "saltwind",
+      "kind": "settlement",
+      "name": {
+        "en": "Saltwind",
+        "zh": "咸风村"
+      },
+      "region": "cerulean-coast",
+      "note": {
+        "en": "A traditional fishing village that specializes in lighthouse catch.",
+        "zh": "以灯塔鱼获闻名的传统渔村。"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "cliffs-edge",
+      "kind": "settlement",
+      "name": {
+        "en": "Cliff's Edge",
+        "zh": "崖边镇"
+      },
+      "region": "cerulean-coast",
+      "note": {
+        "en": "A fortified town on dramatic headlands that guards the Northern Passages and the northern shipping routes.",
+        "zh": "位于险峻岬角上的设防城镇，守卫北方通道与北方的航线。"
+      },
+      "hint": {
+        "en": "on the headlands above the Northern Passages",
+        "zh": "北方通道之上的岬角"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "tidecrest",
+      "kind": "settlement",
+      "name": {
+        "en": "Tidecrest",
+        "zh": "潮冠镇"
+      },
+      "region": "cerulean-coast",
+      "note": {
+        "en": "A prosperous town controlling access to the saltmarshes and serving as the river trade's meeting point with the sea.",
+        "zh": "繁荣的小镇，控制通往盐沼的通道，是河运与海运的交汇点。"
+      },
+      "hint": {
+        "en": "where the Silverfish River meets the sea",
+        "zh": "银鱼河入海之处"
+      },
+      "file": "valdris/Regions/Cerulean Coast.md"
+    },
+    {
+      "id": "harmony",
+      "kind": "settlement",
+      "name": {
+        "en": "Harmony",
+        "zh": "和鸣镇"
+      },
+      "region": "singing-hills",
+      "note": {
+        "en": "The region's largest settlement, built around a natural amphitheater.",
+        "zh": "本地最大的聚落，建在天然剧场周围。"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "kelathons-rest",
+      "kind": "settlement",
+      "name": {
+        "en": "Kelathon's Rest",
+        "zh": "凯拉松歇脚处"
+      },
+      "region": "singing-hills",
+      "note": {
+        "en": "A pilgrimage site where visitors gather to hear the spires.",
+        "zh": "访客聚集以聆听尖塔歌声的朝圣地。"
+      },
+      "hint": {
+        "en": "near the Singing Spires",
+        "zh": "靠近歌唱尖塔"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "echo-valley",
+      "kind": "settlement",
+      "name": {
+        "en": "Echo Valley",
+        "zh": "回声谷"
+      },
+      "region": "singing-hills",
+      "note": {
+        "en": "A village whose people talk across long distances using the hills' acoustics.",
+        "zh": "村民利用山丘的声学条件进行远距离交谈的村庄。"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "great-amphitheater",
+      "kind": "landmark",
+      "name": {
+        "en": "The Great Amphitheater",
+        "zh": "大露天剧场"
+      },
+      "region": "singing-hills",
+      "note": {
+        "en": "A natural formation that can hold thousands of spectators.",
+        "zh": "一处可容纳数千名观众的天然地形。"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "resonance-groves",
+      "kind": "forest",
+      "name": {
+        "en": "Resonance Groves",
+        "zh": "共鸣林"
+      },
+      "region": "singing-hills",
+      "note": {
+        "en": "Forests where the trees seem to sing.",
+        "zh": "树木仿佛在歌唱的森林。"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "craftsmans-pride",
+      "kind": "settlement",
+      "name": {
+        "en": "Craftsman's Pride",
+        "zh": "工匠之荣"
+      },
+      "region": "quiet-lands",
+      "note": {
+        "en": "A town renowned for master artisans whose metalwork, woodcarving and textiles are sought across the continent.",
+        "zh": "以大师级工匠闻名的城镇，其金属器、木雕与纺织品在大陆各地都有人寻求。"
+      },
+      "file": "valdris/Regions/The Quiet Lands.md"
+    },
+    {
+      "id": "greenhill",
+      "kind": "settlement",
+      "name": {
+        "en": "Greenhill",
+        "zh": "绿丘镇"
+      },
+      "region": "quiet-lands",
+      "note": {
+        "en": "A farming community that supplies much of the region's food and is home to the Master's Fields.",
+        "zh": "一个农业社区，供应本地大部分粮食，大师田也在此。"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "millford",
+      "kind": "settlement",
+      "name": {
+        "en": "Millford",
+        "zh": "米尔福德"
+      },
+      "region": "quiet-lands",
+      "note": {
+        "en": "A town built at the confluence of three rivers, running dozens of water-powered mills.",
+        "zh": "建在三河交汇处的城镇，经营着数十座水磨。"
+      },
+      "file": "valdris/Regions/The Quiet Lands.md"
+    },
+    {
+      "id": "shepherds-rest",
+      "kind": "settlement",
+      "name": {
+        "en": "Shepherd's Rest",
+        "zh": "牧人驿"
+      },
+      "region": "quiet-lands",
+      "note": {
+        "en": "A market town where wool merchants trade fine fleeces, with a view over the surrounding countryside.",
+        "zh": "羊毛商交易优质羊毛的集市小镇，可俯瞰周围乡野。"
+      },
+      "hint": {
+        "en": "gateway to the hills",
+        "zh": "通往丘陵的门户"
+      },
+      "file": "valdris/Regions/The Quiet Lands.md"
+    },
+    {
+      "id": "grand-library",
+      "kind": "landmark",
+      "name": {
+        "en": "Grand Library of Stonehaven",
+        "zh": "石港大图书馆"
+      },
+      "region": "quiet-lands",
+      "note": {
+        "en": "A repository of human knowledge and traditional technique, built entirely by hand.",
+        "zh": "收藏人类知识与传统技艺的图书馆，完全由人手建成。"
+      },
+      "hint": {
+        "en": "in Stonehaven",
+        "zh": "位于石港"
+      },
+      "file": "valdris/Regions/The Quiet Lands.md"
+    },
+    {
+      "id": "masters-fields",
+      "kind": "plain",
+      "name": {
+        "en": "Master's Fields",
+        "zh": "大师田"
+      },
+      "region": "quiet-lands",
+      "note": {
+        "en": "Perfectly cultivated farmland that produces exceptional crops through skill alone.",
+        "zh": "仅靠技艺就能产出优异作物的精心耕作农田。"
+      },
+      "hint": {
+        "en": "around Greenhill",
+        "zh": "绿丘镇周围"
+      },
+      "file": "valdris/Regions/The Quiet Lands.md"
+    },
+    {
+      "id": "eastern-plains",
+      "kind": "plain",
+      "name": {
+        "en": "Eastern Plains",
+        "zh": "东部平原"
+      },
+      "region": "quiet-lands",
+      "note": {
+        "en": "Vast fertile farmland bordered by stone walls, dotted with traditional farmsteads.",
+        "zh": "由石墙围绕的广阔肥沃农田，点缀着传统农庄。"
+      },
+      "hint": {
+        "en": "stretching toward the sunrise",
+        "zh": "向着日出方向延伸"
+      },
+      "file": "valdris/Regions/The Quiet Lands.md"
+    },
+    {
+      "id": "gentle-hills",
+      "kind": "landmark",
+      "name": {
+        "en": "The Gentle Hills",
+        "zh": "缓丘"
+      },
+      "region": "quiet-lands",
+      "note": {
+        "en": "Rolling highlands where sheep graze and windmills turn.",
+        "zh": "绵羊吃草、风车转动的起伏高地。"
+      },
+      "file": "valdris/Regions/The Quiet Lands.md"
+    },
+    {
+      "id": "managed-forests",
+      "kind": "forest",
+      "name": {
+        "en": "Managed Forests",
+        "zh": "经营林地"
+      },
+      "region": "quiet-lands",
+      "note": {
+        "en": "Tended woodlands that supply timber, charcoal and wild game through sustainable cutting.",
+        "zh": "经过精心照管的林地，通过可持续砍伐提供木材、木炭与野味。"
+      },
+      "file": "valdris/Regions/The Quiet Lands.md"
+    }
+  ],
+  "routes": [
+    {
+      "id": "great-circuit",
+      "name": {
+        "en": "The Great Circuit",
+        "zh": "大循环线"
+      },
+      "stops": [
+        "grimhaven",
+        "millbrook",
+        "harmony",
+        "stonehaven",
+        "ironhold",
+        "grimhaven"
+      ],
+      "note": {
+        "en": "The primary route linking all major regions, said to follow old paths the Architects may have laid out. It loops from Grimhaven through Millbrook, Harmony, Stonehaven and Ironhold and back.",
+        "zh": "连接所有主要地区的主干路线，据说沿用了建造者可能规划过的古老道路。它从格里姆黑文出发，经磨坊溪镇、和鸣镇、石港与铁堡，再回到格里姆黑文。"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "northern-trail",
+      "name": {
+        "en": "The Northern Trail",
+        "zh": "北方小道"
+      },
+      "stops": [
+        "northern-reaches"
+      ],
+      "note": {
+        "en": "A dangerous but profitable route through the Northern Reaches, used by wanderers and merchants seeking rare goods. World Map.md names no fixed stops and says it must be adjusted as the Walking Gardens move.",
+        "zh": "穿越北方荒原的危险却有利可图的路线，游民与寻求稀有货物的商人都会使用。世界地图没有列出固定站点，并说明路线必须随行走花园的移动而调整。"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "coastal-road",
+      "name": {
+        "en": "The Coastal Road",
+        "zh": "海岸路"
+      },
+      "stops": [
+        "cerulean-coast"
+      ],
+      "note": {
+        "en": "A road following the Cerulean Coast that connects the port cities and fishing villages; recently made more dangerous by lighthouse malfunctions and storm-wraith activity. World Map.md names no fixed stops.",
+        "zh": "沿蔚蓝海岸行进、连接港口城市与渔村的道路，近来因灯塔故障与风暴怨灵活动而更加危险。世界地图没有列出固定站点。"
+      },
+      "file": "valdris/World Map.md"
+    },
+    {
+      "id": "quiet-path",
+      "name": {
+        "en": "The Quiet Path",
+        "zh": "静谧小径"
+      },
+      "stops": [
+        "quiet-lands"
+      ],
+      "note": {
+        "en": "A safer but longer route through the Quiet Lands, preferred by merchants who avoid Architect-influenced areas, with predictable conditions and traditional hospitality. World Map.md names no fixed stops.",
+        "zh": "穿越静谧之地的较安全但更长的路线，避开建造者影响区域的商人偏爱此路，条件可预期，沿途有传统的款待。世界地图没有列出固定站点。"
+      },
+      "file": "valdris/World Map.md"
+    }
+  ]
+}

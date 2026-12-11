@@ -1,0 +1,79 @@
+{
+  "id": "valdris",
+  "title": {
+    "en": "Valdris",
+    "zh": "瓦尔德里斯"
+  },
+  "tagline": {
+    "en": "A continent of sleeping clockwork ruins that have begun to wake, eight centuries after the Great Silence.",
+    "zh": "大寂静八百年后，沉睡的发条遗迹开始苏醒的大陆。"
+  },
+  "license": {
+    "source": "CC-BY-SA-4.0",
+    "content": "CC-BY-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "attribution": {
+    "en": "Based on Valdris by the Valdris community (github.com/offendingcommit/valdris), CC BY-SA 4.0. Entries are rewritten and condensed, and the map is drawn anew by this site; changes were made. This site's Valdris text and map are shared under CC BY-SA 4.0.",
+    "zh": "基于瓦尔德里斯（Valdris）社区的作品（github.com/offendingcommit/valdris），CC BY-SA 4.0。条目经本站改写与缩写，地图由本站重新绘制，已作修改。本站的瓦尔德里斯文字与地图以 CC BY-SA 4.0 共享。"
+  },
+  "sources": [
+    {
+      "id": "valdris-repo",
+      "title": "Valdris: An Open-Source D&D Campaign World (repository)",
+      "authors": [
+        "The Valdris community"
+      ],
+      "url": "https://github.com/offendingcommit/valdris",
+      "locator": "commit d6f34e37df54aed4c37dd8d251289d7ce3b3139a",
+      "license": "CC-BY-SA-4.0",
+      "accessed": "2026-12-11",
+      "prefix": "valdris/",
+      "fileUrl": "https://github.com/offendingcommit/valdris/blob/d6f34e37df54aed4c37dd8d251289d7ce3b3139a/"
+    }
+  ],
+  "frame": {
+    "id": "valdris-plane",
+    "label": {
+      "en": "Valdris map plane (metres, illustrative)",
+      "zh": "瓦尔德里斯平面图（米，示意）"
+    },
+    "shape": "plane",
+    "unit": "m",
+    "extent": [
+      0,
+      0,
+      1400000,
+      1100000
+    ],
+    "nature": "illustrative"
+  },
+  "time": {
+    "kind": "fictional",
+    "id": "valdris-as",
+    "label": {
+      "en": "After Silence",
+      "zh": "大寂静后纪年"
+    },
+    "era": {
+      "en": "AS",
+      "zh": "AS"
+    },
+    "epochOffset": 1000
+  },
+  "map": {
+    "kind": "plane",
+    "regions": "map/regions.json",
+    "regionsNature": "illustrative",
+    "refine": {
+      "maxSegment": 3000,
+      "roughness": 0.24,
+      "seed": "valdris-1"
+    },
+    "note": {
+      "en": "Drawn by this site from the directions in the vault's World Map.md and the size in Player Map.md (about 800 by 600 miles). The Valdris project publishes no map image; every line and position here is illustrative.",
+      "zh": "本站依据原资料 World Map.md 中的方位与 Player Map.md 中的尺寸（约 800×600 英里）绘制。Valdris 项目未发布地图图像；此处所有界线与位置均为示意。"
+    },
+    "source": "valdris/World Map.md"
+  }
+}

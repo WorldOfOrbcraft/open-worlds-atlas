@@ -1,0 +1,34 @@
+{
+ "golden-gate-bridge": {
+  "at": [
+   -122.4783,
+   37.8199
+  ],
+  "nature": "scientific",
+  "note": "Mid-span of the present-day bridge."
+ },
+ "alcatraz": {
+  "at": [
+   -122.4229,
+   37.8267
+  ],
+  "nature": "scientific",
+  "note": "Present-day Alcatraz Island."
+ },
+ "bay-bridge": {
+  "at": [
+   -122.3662,
+   37.811
+  ],
+  "nature": "scientific",
+  "note": "Yerba Buena Island, where the present-day bridge's two spans meet."
+ },
+ "transamerica-pyramid": {
+  "at": [
+   -122.4028,
+   37.7952
+  ],
+  "nature": "scientific",
+  "note": "Present-day Transamerica Pyramid, Financial District."
+ }
+}

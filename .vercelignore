@@ -1,0 +1,13 @@
+# Deployments upload the working tree: keep only what the build needs.
+node_modules/
+dist/
+public/data/
+.sources/
+.tmp/
+.vercel/
+.env*
+*.log
+content-drafts/
+docs/
+tests/
+scripts/perf/

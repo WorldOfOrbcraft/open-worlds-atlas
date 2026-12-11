@@ -1,0 +1,162 @@
+{
+ "grimhaven": {
+  "at": [
+   92000,
+   522000
+  ],
+  "nature": "illustrative",
+  "note": "West coast harbour (World Map.md: the continent's primary port on the Cerulean Coast)."
+ },
+ "eternal-lighthouse": {
+  "at": [
+   72000,
+   540000
+  ],
+  "nature": "illustrative",
+  "note": "On the headland by Grimhaven's harbour."
+ },
+ "cliffs-edge": {
+  "at": [
+   112000,
+   700000
+  ],
+  "nature": "illustrative",
+  "note": "Headlands above the Northern Passages, toward the Northern Reaches."
+ },
+ "saltmarsh-deltas": {
+  "at": [
+   120000,
+   395000
+  ],
+  "nature": "illustrative",
+  "note": "South of the main cliffs, where the Silverfish River reaches the sea."
+ },
+ "tidecrest": {
+  "at": [
+   98000,
+   405000
+  ],
+  "nature": "illustrative",
+  "note": "Where the Silverfish River meets the sea."
+ },
+ "millbrook": {
+  "at": [
+   420000,
+   530000
+  ],
+  "nature": "illustrative",
+  "note": "Farming village in the Whispering Valley."
+ },
+ "thymeris-the-golden": {
+  "at": [
+   470000,
+   455000
+  ],
+  "nature": "illustrative",
+  "note": "At the heart of the Whispering Valley."
+ },
+ "harmony": {
+  "at": [
+   790000,
+   390000
+  ],
+  "nature": "illustrative",
+  "note": "The Singing Hills' largest settlement."
+ },
+ "kelathon": {
+  "at": [
+   720000,
+   560000
+  ],
+  "nature": "illustrative",
+  "note": "Settlement of the Singing Spires."
+ },
+ "singing-spires-of-kelathon": {
+  "at": [
+   738000,
+   578000
+  ],
+  "nature": "illustrative",
+  "note": "Beside Kelathon."
+ },
+ "kelathons-rest": {
+  "at": [
+   755000,
+   545000
+  ],
+  "nature": "illustrative",
+  "note": "Near the Singing Spires."
+ },
+ "stonehaven": {
+  "at": [
+   1140000,
+   450000
+  ],
+  "nature": "illustrative",
+  "note": "Capital of the Quiet Lands."
+ },
+ "greenhill": {
+  "at": [
+   1100000,
+   300000
+  ],
+  "nature": "illustrative",
+  "note": "Farming community of the Quiet Lands."
+ },
+ "eastern-plains": {
+  "at": [
+   1230000,
+   560000
+  ],
+  "nature": "illustrative",
+  "note": "Farmland stretching toward the sunrise."
+ },
+ "ironhold": {
+  "at": [
+   520000,
+   765000
+  ],
+  "nature": "illustrative",
+  "note": "Southern gateway to the Northern Reaches."
+ },
+ "ironwood-forests": {
+  "at": [
+   330000,
+   800000
+  ],
+  "nature": "illustrative",
+  "note": "Southern part of the Reaches."
+ },
+ "frozen-marches": {
+  "at": [
+   700000,
+   985000
+  ],
+  "nature": "illustrative",
+  "note": "Far north."
+ },
+ "frostwatch": {
+  "at": [
+   720000,
+   905000
+  ],
+  "nature": "illustrative",
+  "note": "On the edge of the Frozen Marches."
+ },
+ "walking-gardens-of-yssandra": {
+  "at": [
+   920000,
+   860000
+  ],
+  "nature": "illustrative",
+  "note": "A mobile ruin that roams the Northern Reaches; this point only marks the region it walks in."
+ },
+ "final-silence": {
+  "at": [
+   640000,
+   1025000
+  ],
+  "nature": "illustrative",
+  "note": "The northern boundary of the Reaches."
+ }
+}
