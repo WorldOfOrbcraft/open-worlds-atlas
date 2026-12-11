@@ -48,7 +48,7 @@ for (const id of WORLD_IDS) {
   const claim = (subject: string, c: { en: string, zh?: string, file: string, section?: string }, nature: Claim['nature'] = 'editorial') => {
     const src = sourceFor(spec, c.file)
     if (!src) throw Error(`${id}: no source for ${c.file}`)
-    const cid = `${subject.split(':').slice(1).join('-') || subject}-${claims.filter(x => x.subject === subject).length + 1}`
+    const cid = `${subject.split(':').slice(1).join('-') || subject.replace(/\//g, '-')}-${claims.filter(x => x.subject === subject).length + 1}`
     claims.push({
       id: `${id}:claim:${cid}`, subject, nature, confidence: 'high',
       statement: { en: c.en, zh: c.zh },
@@ -124,7 +124,8 @@ for (const id of WORLD_IDS) {
         id: f.properties.id, name: f.properties.name, kind: f.properties.kind, geometry: f.geometry,
         ...(seen.has(f.properties.id) ? { ref: refOf(id, f.properties.id) } : {}),
       })),
-      claims: [claim(`${id}-regions`, { en: spec.map.note.en, zh: spec.map.note.zh, file: spec.map.source ?? spec.sources[0].id }, spec.map.regionsNature === 'scientific' ? 'scientific' : 'illustrative')],
+      // A claim about the layer as a whole: its subject is the layer's reference (regionLayers/<id>, Orbcraft 0.16).
+      claims: [claim(`regionLayers/${id}-regions`, { en: spec.map.note.en, zh: spec.map.note.zh, file: spec.map.source ?? spec.sources[0].id }, spec.map.regionsNature === 'scientific' ? 'scientific' : 'illustrative')],
     }
     const problems = checkRegionTopology(layer)
     if (problems.length) { console.error(`${id}: source layer topology`, problems.slice(0, 5)); failed = true }

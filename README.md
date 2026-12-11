@@ -104,4 +104,4 @@ bun run maps         # redraw worlds/*/map/regions.json (Grayshore needs .source
 ## Status
 
 First version, 2026-12-11. What remains is listed in [docs/remaining.md](docs/remaining.md); library requests are
-in [docs/library-requests.md](docs/library-requests.md). The site is not deployed yet.
+in [docs/library-needs.md](docs/library-needs.md); what each Orbcraft release brought and what the site adopted is in [docs/orbcraft-adoption.md](docs/orbcraft-adoption.md). The site is not deployed yet.
