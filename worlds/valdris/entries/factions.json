@@ -1,0 +1,1012 @@
+{
+  "world": "valdris",
+  "entries": [
+    {
+      "id": "academy-of-dual-mysteries",
+      "type": "faction",
+      "name": {
+        "en": "Academy of Dual Mysteries",
+        "zh": "双重奥秘学院"
+      },
+      "summary": {
+        "en": "Valdris's leading school of higher learning, based in Millbrook, which studies magic and Architect technology together while holding to strict political neutrality.",
+        "zh": "瓦尔德里斯（Valdris）首屈一指的高等学府，设在米尔布鲁克（Millbrook），同时研究魔法与建造者技术，并严格保持政治中立。"
+      },
+      "body": {
+        "en": "### Purpose and doctrine\n\nThe Academy of Dual Mysteries was founded about 312 years ago on the belief that magic and Architect technology are two ways of working on the same underlying forces. Its central idea, the Dual Mystery Doctrine, is rejected by some magical traditions and by many Tinker-Priests, who regard it as heresy. The Academy holds that the greatest achievements, from healing spells focused through crystal to Architect cities that answer their residents, come from joining both traditions.\n\nIts Five Pillars of Inquiry ask for experiment-tested claims, the view that magic and technology share one reality, scholarly neutrality, collaborative discovery and ethical restraint.\n\n### Structure and teaching\n\nA Circle of Masters of twelve scholars, elected for seven-year terms, guides academic policy. Three chancellors lead it, one each for magic, mechanical theory and synthesis. Four academic divisions teach Arcane Arts, Mechanical Philosophy, Synthesis Studies and Historical Studies. The main campus in Millbrook has several hundred students and a faculty of more than three hundred. Admission looks for aptitude in magic or technology, an academic reference and an oath of scholarly integrity.\n\n### Neutrality under pressure\n\nThe Academy writes its neutrality into practice. No posts are political appointments, grants come in equal measure from all three political systems, grounds are protected by treaty, and results are published openly. The Recent Awakening has tested this. Some governments want its findings classified as state secrets, every faction wants support for its own reading of events, and students have grown more politically active.\n\n### The Awakening\n\nThe Academy has become the main body studying the magical and technological effects now appearing in ruins. Its teams document new phenomena, write safety standards and offer neutral mediation on technical disputes. It works closely with the Gear-Wright Guilds, keeps cautious ties with the Ruin-Holder Kingdoms, and is opposed by the Silence-Keepers, who see its research as dangerous meddling.",
+        "zh": "### 宗旨与学说\n\n双重奥秘学院（Academy of Dual Mysteries）约在312年前建立，其信念是魔法与建造者技术是作用于同一种底层力量的两种方式。其核心学说「双重奥秘学说」被一些魔法传统和许多修补祭司视为异端，学院则认为，把两种传统结合起来，才能取得最伟大的成就，从借由水晶聚焦的治疗咒语，到能回应居民需要的建造者城市，皆是如此。\n\n学院的「五大探究支柱」要求结论经过实验检验，主张魔法与技术共享同一种现实，坚持学术中立，倡导协作发现，并讲求伦理上的克制。\n\n### 结构与教学\n\n由十二名学者组成的「大师议会」负责制定学术政策，成员任期七年，经选举产生。议会之下有三位院长，分别主管魔法、机械理论和综合研究。四个学术分部分别教授奥术、机械哲学、综合研究和历史研究。设在米尔布鲁克的主校区有数百名学生，教职员逾三百人。招生看重学生在魔法或技术方面的天赋，并要求提供学术推荐，申请人须宣誓恪守学术诚信。\n\n### 中立面临的压力\n\n学院把中立写进实际运作：职位不设政治任命，三大政治体系的资助一律等额，校园经条约保护，研究成果公开发表。近期觉醒对此造成了考验。部分政府希望把学院的发现列为国家机密，各派势力都希望学院支持自己对事件的解读，学生也日益活跃于政治。\n\n### 觉醒\n\n学院已成为研究遗迹中新出现的魔法与技术现象的主要机构。其研究小组记录新现象、制定安全标准，并就技术争端提供中立调停。学院与齿轮匠行会（Gear-Wright Guilds）关系密切，与遗迹守护王国保持谨慎往来，而守默者（Silence-Keepers）则反对学院，认为其研究是危险的干预。"
+      },
+      "region": "whispering-valley",
+      "related": [
+        "millbrook",
+        "gear-wright-guilds",
+        "tinker-priests",
+        "silence-keepers",
+        "council-of-pathfinders",
+        "ruin-holder-kingdoms",
+        "wanderer-confederations",
+        "ruin-shunner-republics",
+        "thymeris-the-golden"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Factions & Organizations/Academy of Dual Mysteries.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The Academy was founded about 312 years ago and is guided by a Circle of Masters of twelve senior scholars.",
+          "zh": "学院约312年前建立，由十二名资深学者组成的大师议会指导其工作。",
+          "file": "valdris/Factions & Organizations/Academy of Dual Mysteries.md",
+          "section": "Academic Governance"
+        },
+        {
+          "en": "The Dual Mystery Doctrine holds that magic and Architect technology are two approaches to the same forces, a view some magical traditions and many Tinker-Priests reject.",
+          "zh": "双重奥秘学说认为魔法与建造者技术是作用于同一种力量的两种途径，一些魔法传统和许多修补祭司反对这一观点。",
+          "file": "valdris/Factions & Organizations/Academy of Dual Mysteries.md",
+          "section": "The Dual Mystery Doctrine"
+        },
+        {
+          "en": "Political neutrality is kept through no political appointments, equal grants from all three political systems and treaty-protected grounds.",
+          "zh": "学院通过不设政治任命、三大政治体系资助等额以及校园受条约保护来维持政治中立。",
+          "file": "valdris/Factions & Organizations/Academy of Dual Mysteries.md",
+          "section": "The Neutrality Doctrine"
+        },
+        {
+          "en": "The Academy has four academic divisions, and its main campus is in Millbrook.",
+          "zh": "学院设有四个学术分部，主校区位于米尔布鲁克。",
+          "file": "valdris/Factions & Organizations/Academy of Dual Mysteries.md",
+          "section": "Academic Divisions"
+        },
+        {
+          "en": "The Recent Awakening has increased pressure to classify findings and to take sides on Architect technology.",
+          "zh": "近期觉醒加大了要求学院将研究成果列为机密、并在建造者技术问题上表态的压力。",
+          "file": "valdris/Factions & Organizations/Academy of Dual Mysteries.md",
+          "section": "Challenges to Neutrality"
+        }
+      ],
+      "pending": [
+        "The Academy file calls Millbrook an independent city; the Ruin-Shunner Republics file calls Millbrook a village. Left to the settlement writer."
+      ]
+    },
+    {
+      "id": "council-of-pathfinders",
+      "type": "faction",
+      "name": {
+        "en": "Council of Pathfinders",
+        "zh": "探路者议会"
+      },
+      "summary": {
+        "en": "The loose, mobile council that coordinates the Wanderer Confederations' trade routes, settles their disputes and speaks for them to settled powers.",
+        "zh": "松散而流动的议会，协调漫游者联邦（Wanderer Confederations）的贸易路线，调解其内部纠纷，并代表漫游者与定居政权打交道。"
+      },
+      "body": {
+        "en": "### Purpose and outlook\n\nThe Council of Pathfinders is the nearest thing the Wanderer Confederations have to a central government. It arranges trade routes, mediates disputes and keeps many independent groups cooperating. Its members travel between communities rather than sitting in a fixed capital. It was founded about 127 years ago, during the Great Route War, when rival wanderer groups fought so hard over trade paths that they nearly destroyed one another.\n\nThe Council treats routes as living things. A path that works today may be closed tomorrow by weather, politics or an awakened ruin, so it values the ability to find new ways over the defence of old ones. Its Seven Paths of Wisdom include freedom of movement, shared route knowledge and peaceful settlement of conflict.\n\n### Structure\n\nAuthority is deliberately fluid. Five senior Pathfinders, the Walking Speakers, coordinate across the regions, and their posts rotate. Route Wardens keep regional knowledge, Trade Voices negotiate with settled communities, Danger Scouts assess ruin hazards, and Memory Keepers preserve oral records. Major decisions need broad consensus, new policies are tested in small areas first, and agreements are reviewed every year. Regional councils cover the north, the west and the east, with a central network and an emergency conclave for crises.\n\n### The Awakening\n\nNewly active ruins have made the Council's knowledge of safe passage more valuable. It records changing ruin behaviour, drafts safety protocols and reroutes caravans around new hazards. Its leaders disagree over how much Architect technology wanderers should adopt, and younger members push for closer integration.\n\n### Relations\n\nThe Council deals with the Ruin-Holder Kingdoms, which value wanderer trade but try to control routes crossing their land. It respects the Ruin-Shunner Republics' wariness of dependence on the ruins. It has commercial ties with the Gear-Wright Guilds, shares information with the Academy, and is cautious with the Tinker-Priests. It works with the Silence-Keepers only on safety matters.",
+        "zh": "### 宗旨与立场\n\n探路者议会（Council of Pathfinders）是漫游者联邦（Wanderer Confederations）最接近中央政府的机构。它安排贸易路线，调解纠纷，并让许多独立群体保持合作。议员在各个社群之间游走，没有固定的首都。议会约在127年前成立，当时正值「大路线战争」，各路漫游者群体为争夺贸易道路殊死相搏，几乎彼此毁灭。\n\n议会把路线视为有生命的东西。今天能通行的道路，明天可能因天气、政治或觉醒的遗迹而封闭，因此议会更重视找到新路的能力，而非死守旧路。其「智慧七道」包括迁徙自由、路线知识共享以及和平解决争端。\n\n### 结构\n\n权力刻意保持流动。五位资深探路者，即「行走发言人」，负责跨区域协调，职位轮换。路线守望者掌握地区知识，贸易代言人与定居社群谈判，危险侦察员评估遗迹风险，记忆守护者则保存口述记录。重大决定需要广泛共识，新政策先在小范围试行，协议每年复核一次。议会在北、西、东三方设有区域议会，另有中央网络，以及应对危机的紧急议会。\n\n### 觉醒\n\n新近活跃的遗迹使议会对安全通行的知识更加宝贵。议会记录遗迹行为的变化，拟定安全规程，并让商队绕开新的危险。领导层对漫游者应采纳多少建造者技术意见不一，年轻成员则主张更深地融入。\n\n### 对外关系\n\n议会与遗迹守护王国打交道，后者看重漫游者的贸易，却想控制穿越其领土的路线。议会尊重拒遗迹共和国对遗迹依赖的警惕。它与齿轮匠行会有商业往来，与学院分享情报，对修补祭司则保持谨慎。与守默者只在安全问题上合作。"
+      },
+      "region": "northern-reaches",
+      "related": [
+        "wanderer-confederations",
+        "gear-wright-guilds",
+        "academy-of-dual-mysteries",
+        "tinker-priests",
+        "silence-keepers",
+        "ruin-holder-kingdoms",
+        "ruin-shunner-republics",
+        "grimhaven",
+        "millbrook",
+        "walking-gardens-of-yssandra",
+        "zara-windstrider"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Factions & Organizations/Council of Pathfinders.md"
+        },
+        {
+          "file": "valdris/World Map.md"
+        },
+        {
+          "file": "valdris/Political Systems/Wanderer Confederations.md"
+        },
+        {
+          "file": "valdris/NPCs/Pathfinder Zara Windstrider.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The Council was founded about 127 years ago after the Great Route War, when wanderer groups fought over trade paths.",
+          "zh": "议会约127年前在「大路线战争」后建立，当时各漫游者群体为贸易道路而争斗。",
+          "file": "valdris/Factions & Organizations/Council of Pathfinders.md",
+          "section": "Overview"
+        },
+        {
+          "en": "Its leadership is fluid, with five Walking Speakers coordinating across regions on rotating posts.",
+          "zh": "其领导层保持流动，五位行走发言人在各区域协调工作，职位轮换。",
+          "file": "valdris/Factions & Organizations/Council of Pathfinders.md",
+          "section": "Fluid Hierarchy"
+        },
+        {
+          "en": "Major decisions need broad consensus; new policies are tested in limited areas and agreements are reviewed each year.",
+          "zh": "重大决定需要广泛共识；新政策先在有限区域试行，协议每年复核。",
+          "file": "valdris/Factions & Organizations/Council of Pathfinders.md",
+          "section": "Decision-Making Process"
+        },
+        {
+          "en": "The world map says the Council of Pathfinders leads the wanderer groups of the Northern Reaches.",
+          "zh": "世界地图称，探路者议会领导北方荒原的漫游者群体。",
+          "file": "valdris/World Map.md",
+          "section": "The Northern Reaches"
+        },
+        {
+          "en": "The Council works with Ruin-Holder Kingdoms through trade and route disputes, and is cautious with the Tinker-Priests.",
+          "zh": "议会因贸易与路线争议而与遗迹守护王国打交道，并对修补祭司保持谨慎。",
+          "file": "valdris/Factions & Organizations/Council of Pathfinders.md",
+          "section": "Political System Relations"
+        }
+      ],
+      "pending": [
+        "The Council file names First Walker Kess Brightroad as coordinator of the Northern Routes; the Wanderer Confederations file names Pathfinder Kesh Iron-Route, of similar age, as leader of the eastern Iron Road Federation. The sources do not reconcile these names or regions.",
+        "The Council file describes a standing circle of five Walking Speakers. The Wanderer Confederations file describes a Grand Council that meets every three years at a moving Convergence of Paths. The governance descriptions differ.",
+        "Zara Windstrider's file names Master Pathfinder Elena Starwatcher as the Council's eldest member. The Council file does not list her."
+      ]
+    },
+    {
+      "id": "gear-wright-guilds",
+      "type": "faction",
+      "name": {
+        "en": "Gear-Wright Guilds",
+        "zh": "齿轮匠行会"
+      },
+      "summary": {
+        "en": "A confederation of five craft guilds that keeps working Architect devices running, improves on them where it can, and carries real political and economic weight across Valdris.",
+        "zh": "由五个手工业行会组成的联合体，负责维护仍在运作的建造者装置，并尽力加以改进，在整个瓦尔德里斯（Valdris）具有实际的政治与经济分量。"
+      },
+      "body": {
+        "en": "### Origins and outlook\n\nThe Gear-Wright Guilds began as small survival groups in the years after the Great Silence, when someone had to keep the scattered Architect devices working. Over about eight centuries they grew into a federation of trade bodies with real political and economic power. Their members see the Architects as master craftsmen whose work can be studied, copied and improved, not as divine beings. They distinguish three levels of craft: traditional, enhanced with Architect tools or materials, and fusion, which blends human invention with Architect principles. They hold that craft crosses political borders.\n\n### Organisation\n\nFive primary guilds, each led by a Grandmaster, cover mechanisms and motion, metals and alloys, crystals and light, textiles and fibres, and wood and stone. The High Assembly meets twice a year in Grimhaven, and cross-guild committees handle standards, innovation, trade relations and the Awakening response. Members rise from apprentice to master through practical tests, an oath of quality and a required contribution of at least one new technique. Each guild keeps chapters in major settlements.\n\n### The Awakening\n\nDemand for guild work now far exceeds the guilds' numbers, and the Awakening has split them. Accelerationists want rapid experiments, traditionalists want careful testing, integrationists seek a middle course, and a small isolationist group wants to step away from Architect technology altogether. Some ruin materials now behave oddly, including a metal that seems to adapt its properties.\n\n### Relations\n\nThe guilds work with the Tinker-Priests, supply engineering skill to cities such as Grimhaven and Millbrook, and rely on Ruin-Holder patrons who give them access to ruins and commissions, although those patrons' demands sometimes clash with guild principles. Ruin-Shunner Republics value their craft but dislike Architect enhancement. The guilds disagree with the Silence-Keepers over how to handle the technology. Their rules forbid members from using guild posts for political advantage.",
+        "zh": "### 起源与立场\n\n齿轮匠行会（Gear-Wright Guilds）起源于大寂静（Great Silence）之后的几年，当时必须有人维持散落各处的建造者装置运转，于是出现了一些小规模的互助群体。大约八个世纪之后，它们发展成拥有实际政治与经济力量的贸易联合体。成员把建造者视为技艺高超的工匠，其作品可以被研究、仿制和改进，而非神明。行会区分三种工艺：传统工艺、借助建造者工具或材料加以强化的工艺，以及把人类创新与建造者原理融合起来的「融合工艺」。他们认为，工艺超越政治边界。\n\n### 组织\n\n五个主要行会各由一位总会长领导，分别负责机构与动力、金属与合金、水晶与光、纺织与纤维、木材与石材。「大会」每年在格里姆黑文（Grimhaven）召开两次，跨行会委员会负责标准、创新、贸易关系与觉醒应对等事务。会员从学徒晋升为大师，需通过实操考核、宣誓恪守品质，并至少贡献一项新技术。各行会在主要城镇设有分会。\n\n### 觉醒\n\n如今对行会工作的需求远超其人手，觉醒更使行会内部分裂。加速派主张快速试验，保守派坚持审慎测试，折中派寻求中间路线，还有一小群孤立派希望彻底远离建造者技术。部分遗迹材料出现了异常表现，其中一种金属似乎能自行调整性质。\n\n### 对外关系\n\n行会与修补祭司合作，为格里姆黑文和米尔布鲁克（Millbrook）等城市提供工程技术，并依赖遗迹守护王国提供遗迹通行权与订单，尽管这些赞助者的要求时常与行会原则相冲突。拒遗迹共和国珍视行会的手艺，却反对建造者式的强化。行会与守默者在如何处理这项技术上存在分歧。行会规章禁止会员利用会职谋取政治好处。"
+      },
+      "related": [
+        "grimhaven",
+        "millbrook",
+        "stonehaven",
+        "tinker-priests",
+        "academy-of-dual-mysteries",
+        "council-of-pathfinders",
+        "silence-keepers",
+        "ruin-holder-kingdoms",
+        "ruin-shunner-republics",
+        "wanderer-confederations",
+        "aldric-ironhand"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Factions & Organizations/Gear-Wright Guilds.md"
+        },
+        {
+          "file": "valdris/NPCs/Master Craft-Wright Aldric Ironhand.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The guilds grew from survival groups after the Great Silence and span about eight centuries of development.",
+          "zh": "行会由大寂静之后的互助群体发展而来，历经约八个世纪的发展。",
+          "file": "valdris/Factions & Organizations/Gear-Wright Guilds.md",
+          "section": "Overview"
+        },
+        {
+          "en": "Five primary guilds each have a Grandmaster, and a High Assembly meets twice a year in Grimhaven.",
+          "zh": "五个主要行会各有一位总会长，「大会」每年在格里姆黑文召开两次。",
+          "file": "valdris/Factions & Organizations/Gear-Wright Guilds.md",
+          "section": "The Guild Council"
+        },
+        {
+          "en": "Members advance from apprentice to master through practical tests, an oath of quality and an innovation requirement.",
+          "zh": "会员通过实操考核、品质誓约和创新要求，从学徒晋升为大师。",
+          "file": "valdris/Factions & Organizations/Gear-Wright Guilds.md",
+          "section": "Membership Requirements"
+        },
+        {
+          "en": "The Awakening has divided guild members into accelerationists, traditionalists, integrationists and isolationists.",
+          "zh": "觉醒使行会成员分化为加速派、保守派、折中派和孤立派。",
+          "file": "valdris/Factions & Organizations/Gear-Wright Guilds.md",
+          "section": "Philosophical Divisions"
+        },
+        {
+          "en": "Guild members may not use guild positions for political advantage, and guilds keep relations with all three political systems.",
+          "zh": "会员不得利用会职谋取政治利益，行会与三大政治体系都保持往来。",
+          "file": "valdris/Factions & Organizations/Gear-Wright Guilds.md",
+          "section": "Complicated Relationships"
+        }
+      ],
+      "pending": [
+        "The Aldric Ironhand file calls him leader of the Gear-Wright Guild. The Gear-Wright Guilds file lists five Grandmasters, none of them Aldric.",
+        "The Aldric Ironhand file mentions a Stone-Wright Guild led by Vera Steadyhammer. The Gear-Wright Guilds file names no such guild."
+      ]
+    },
+    {
+      "id": "order-of-the-brass-tower",
+      "type": "faction",
+      "name": {
+        "en": "Order of the Brass Tower",
+        "zh": "黄铜塔修会"
+      },
+      "summary": {
+        "en": "A military-religious order founded to protect the people of Valdris from the dangers of Architect ruins, while keeping itself apolitical and trusted by all three political systems.",
+        "zh": "为保护瓦尔德里斯（Valdris）民众免受建造者遗迹危害而建立的军事宗教修会，同时保持超然于政治之外，并获得三大政治体系的信任。"
+      },
+      "body": {
+        "en": "### Founding and mission\n\nThe Order of the Brass Tower is Valdris's main military-religious body. It was founded about 234 years ago, after political interference with Architect systems during the Thymeris the Golden Incident caused 847 deaths and months of instability. Officers, clergy and technical experts came together to form a disciplined force that would stay out of politics and handle Architect-related crises. Its fortress-monastery, the Brass Tower, stands at the centre of Valdris on neutral ground in the Convergence Plains.\n\n### Beliefs\n\nThe Order's Seven Pillars combine protective service, balanced wisdom, disciplined power, spiritual faith, technical competence, political neutrality and sacrifice. Its central idea is the Threshold, the line between the useful and the dangerous use of Architect technology. The Order rejects both total refusal and unchecked use. It holds that divine providence placed the ruins in the world as both a gift and a test, and that vigilance is a sacred duty passed down from one generation of guardians to the next.\n\n### Organisation\n\nThe Tower Commander is elected for life by the Circle of Lieutenants, and five lieutenants oversee defence, response, investigation, training and external relations. Four specialist divisions handle direct military response, investigation, evacuation and spiritual care. Members serve terms of at least ten years, meet physical and psychological standards, and swear to renounce partisan politics while serving.\n\n### The Awakening\n\nThe Awakening has made the Order central to the continent's stability. It stations members at major awakening sites, runs observation posts, coordinates evacuations and mediates between rival factions. Recruitment has grown fast, and the Order's growing reliance on Architect systems brings new vulnerabilities.\n\n### Relations\n\nThe Ruin-Holder Kingdoms hire the Order to guard territories with dangerous ruins and consult it on policy, though tensions arise when kingdom interests clash with its protective mission. Wanderers share intelligence and join it on patrols. The Ruin-Shunner Republics accept its help only in real emergencies. The Order works closely with the Academy and the Gear-Wright Guilds, and it is wary of the Tinker-Priests' aggressive exploration.",
+        "zh": "### 建立与使命\n\n黄铜塔修会（Order of the Brass Tower）是瓦尔德里斯（Valdris）的主要军事宗教团体。约234年前，金色的瑟米里斯（Thymeris the Golden）事件爆发，其间政治势力干预建造者系统，造成847人死亡，并引发数月动荡。此后，军官、神职人员与技术专家共同组建了一支纪律严明、不涉政治的力量，专门应对与建造者有关的危机。其要塞修道院「黄铜塔」位于瓦尔德里斯的中心，建在位于汇聚平原（Convergence Plains）的中立地带上。\n\n### 信条\n\n修会的「七大支柱」结合了守护职责、平衡的智慧、节制的力量、精神信仰、技术能力、政治中立与牺牲精神。其核心理念是「门槛」，即合理使用与危险滥用建造者技术之间的界线。修会既反对一概拒绝，也反对毫无节制的使用。它相信神意将遗迹置于世上，既是恩赐，也是考验，而警觉是一代代守卫者传承下来的神圣职责。\n\n### 组织\n\n「塔主」由「副官会」终身选出，五名副官分管防御、应急、调查、训练与对外联络。四个专责部门分别负责直接军事行动、调查、疏散以及精神关怀。成员服役至少十年，需达到身体与心理标准，并在服役期间宣誓放弃党派政治活动。\n\n### 觉醒\n\n觉醒使黄铜塔修会成为大陆稳定的核心力量。修会在主要的觉醒地点派驻成员，设立瞭望哨，协调疏散，并在敌对派别之间调停。其招募迅速扩大，而修会日益依赖建造者系统，也带来了新的脆弱之处。\n\n### 对外关系\n\n遗迹守护王国雇用修会守卫存有危险遗迹的领土，并就政策征询其意见，但当王国利益与修会的守护使命相冲突时，双方时有摩擦。漫游者与修会分享情报，并参加其巡逻。拒遗迹共和国只在真正的紧急情况下接受其援助。修会与学院及齿轮匠行会合作密切，对修补祭司激进的探索则心存戒备。"
+      },
+      "related": [
+        "tinker-priests",
+        "silence-keepers",
+        "academy-of-dual-mysteries",
+        "gear-wright-guilds",
+        "thymeris-the-golden",
+        "ruin-holder-kingdoms",
+        "wanderer-confederations",
+        "ruin-shunner-republics"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Factions & Organizations/Order of the Brass Tower.md"
+        },
+        {
+          "file": "valdris/Factions & Organizations/Silence-Keepers.md"
+        },
+        {
+          "file": "valdris/Factions & Organizations/Tinker-Priests.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The Order was founded about 234 years ago after the Thymeris the Golden Incident, which caused 847 deaths.",
+          "zh": "修会约234年前在金色的瑟米里斯事件之后建立，该事件造成847人死亡。",
+          "file": "valdris/Factions & Organizations/Order of the Brass Tower.md",
+          "section": "Overview"
+        },
+        {
+          "en": "Its central idea is the Threshold, the line between useful and dangerous use of Architect technology.",
+          "zh": "其核心理念是「门槛」，即合理使用与危险使用建造者技术之间的界线。",
+          "file": "valdris/Factions & Organizations/Order of the Brass Tower.md",
+          "section": "The Threshold Philosophy"
+        },
+        {
+          "en": "A Tower Commander is elected for life by a Circle of Lieutenants of five senior officers.",
+          "zh": "塔主由五名资深军官组成的副官会终身选出。",
+          "file": "valdris/Factions & Organizations/Order of the Brass Tower.md",
+          "section": "Military Hierarchy"
+        },
+        {
+          "en": "Members serve terms of at least ten years and renounce partisan political activity during service.",
+          "zh": "成员服役至少十年，并在服役期间放弃党派政治活动。",
+          "file": "valdris/Factions & Organizations/Order of the Brass Tower.md",
+          "section": "Membership Requirements"
+        },
+        {
+          "en": "The Order file says it shares with the Silence-Keepers a commitment to restraint over Architect technology, though the Order takes a more active approach to protection.",
+          "zh": "修会的资料称，它与守默者都主张对建造者技术保持克制，但修会在守护方面更为积极。",
+          "file": "valdris/Factions & Organizations/Order of the Brass Tower.md",
+          "section": "Allied Organizations"
+        }
+      ],
+      "pending": [
+        "The Silence-Keepers file mentions a 'Brass Guard' that officially opposes it and secretly consults it. The sources do not say whether this is the Order of the Brass Tower.",
+        "This file dates the Order's founding about 234 years ago, after the Thymeris incident. The Tinker-Priests file dates a Brass Schism at Thymeris to 234 AS, and the Silence-Keepers file dates a War of Texts to 234 AS. The sources use different calendars and do not reconcile these events."
+      ]
+    },
+    {
+      "id": "silence-keepers",
+      "type": "faction",
+      "name": {
+        "en": "Silence-Keepers",
+        "zh": "守默者"
+      },
+      "summary": {
+        "en": "An ancient order that tries to keep Architect ruins sealed and their secrets hidden, and that now sees the Recent Awakening as the fulfilment of its warnings.",
+        "zh": "一个古老的修会，致力于让建造者遗迹保持封闭、其秘密不为人知，如今则认为近期觉醒应验了它的警告。"
+      },
+      "body": {
+        "en": "### Origins\n\nThe Silence-Keepers formed in the chaos after the Great Silence. Surviving scholars led by the mathematician Erasmus the Vigilant found warnings hidden in the final transmissions from Thymeris the Golden. They swore three oaths: to preserve all knowledge of the Architects' last days, to stop sealed ruins from reopening, and to prepare humanity for a possible return. In 23 AS a dispute with the early Tinker-Priests, over whether the Architects had fallen or imprisoned themselves, split the movement and began a long rivalry.\n\n### Doctrine\n\nThe order believes the Architects' disappearance was a deliberate sacrifice, and a final warning. Its evidence includes musical seals on ruins such as the Singing Spires of Kelathon, which seem built to keep something in, and crystal warning stones marked with a closed eye wreathed in gears. Its teaching rests on three prophetic warnings. The first says what slept in brass will wake in blood. The third says the golden gates will open three times, and the order holds that the first opening has already happened.\n\n### Structure and practice\n\nMembers move through concentric circles, from Watchers who monitor ruins to Keepers who know the full truth. Hidden archives include the Vault of First Silence, the Whispering Library, the Brass Sepulcher beneath Grimhaven and a training monastery on a border. Its rituals include daily laments, quarterly sealing rites and monthly silent fasts. Its field work involves watching ruins, placing agents among the Tinker-Priests and expeditions, and quietly preventing dangerous exploration.\n\n### The Awakening\n\nThe Awakening seemed to confirm the order's warnings. It called members to regional sanctuaries and copied its key warnings for wider distribution. It also prepared a ritual to 'restore the Silence' that only the Inner Circle knows about. Its efforts to block the opening of Thymeris and to warn settlements near the Singing Spires were largely ignored.\n\n### Relations\n\nThe order's strongest support lies among the Ruin-Shunner Republics, many of whose settlements shelter its sanctuaries. It shares oral traditions and route information with the Wanderers, and some guides report to it. Its relations with the Ruin-Holder Kingdoms are strained, with secret cells opposing ruin exploitation. Its long feud with the Tinker-Priests includes violence, sabotage and infiltration on both sides.",
+        "zh": "### 起源\n\n守默者（Silence-Keepers）在大寂静（Great Silence）之后的混乱中形成。以数学家「警觉的伊拉斯谟」（Erasmus the Vigilant）为首的幸存学者，在金色的瑟米里斯（Thymeris the Golden）的最后通讯中发现了隐藏的警告。他们立誓三件事：保存关于建造者最后时日的一切知识，阻止已封闭的遗迹重新开启，并为人类可能的建造者归来做好准备。23 AS年间，与早期修补祭司之争爆发：建造者究竟是衰亡，还是自我囚禁？这一分歧使运动分裂，两派此后长期对立。\n\n### 学说\n\n守默者相信，建造者的消失是一种刻意的牺牲，也是最后的警告。其证据包括歌唱尖塔（Singing Spires of Kelathon）等遗迹上的音乐封印，这些封印似乎是为了把什么东西关在里面而造的；还有刻着「闭合之眼被齿轮环绕」图案的水晶警示石。其教义建立在三重预言之上：第一条说，沉睡于黄铜之中的，将在鲜血中醒来；第三条说，金色之门将开启三次，修会认为第一次开启已经发生。\n\n### 组织与实践\n\n成员依同心圆层级晋升，从监视遗迹的「守望者」，到掌握全部真相的「守护者」。其隐秘档案馆包括「最初寂静之库」、「低语图书馆」、格里姆黑文（Grimhaven）地下的「黄铜陵墓」，以及边境上的一座修道院。其仪式包括每日哀悼、每季封印礼和每月的静默斋戒。其外勤工作包括监视遗迹、把人安插在修补祭司和考察队之中，并悄悄阻止危险的探索。\n\n### 觉醒\n\n觉醒似乎印证了修会的警告。修会召集成员前往各地的圣所，并抄录其关键警示以便广泛传播。它还筹备了一项旨在「恢复寂静」的仪式，只有内圈知晓其细节。其阻止金色之城瑟米里斯开启、并警告歌唱尖塔附近定居点的努力，大多遭到忽视。\n\n### 对外关系\n\n修会最大的支持来自拒遗迹共和国，许多定居点都为其圣所提供庇护。它与漫游者分享口述传统与路线情报，部分向导也向其报告。它与遗迹守护王国的关系紧张，其秘密小组反对开发遗迹。它与修补祭司的长期宿怨，包括双方的暴力冲突、破坏与渗透。"
+      },
+      "related": [
+        "tinker-priests",
+        "thymeris-the-golden",
+        "singing-spires-of-kelathon",
+        "walking-gardens-of-yssandra",
+        "grimhaven",
+        "ruin-shunner-republics",
+        "ruin-holder-kingdoms",
+        "wanderer-confederations",
+        "order-of-the-brass-tower",
+        "academy-of-dual-mysteries",
+        "gear-wright-guilds",
+        "theron-millwright",
+        "harmony-brightbell"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Factions & Organizations/Silence-Keepers.md"
+        },
+        {
+          "file": "valdris/NPCs/Archivist Theron Millwright.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The order formed among scholars who found warnings in the last transmissions from Thymeris the Golden, led by Erasmus the Vigilant.",
+          "zh": "该修会由在金色的瑟米里斯最后通讯中发现警告的学者组成，以警觉的伊拉斯谟为首。",
+          "file": "valdris/Factions & Organizations/Silence-Keepers.md",
+          "section": "The First Silence"
+        },
+        {
+          "en": "The order reads the Architects' disappearance as deliberate self-imprisonment, supported by harmonic locks and warning stones.",
+          "zh": "修会将建造者的消失解读为刻意的自我囚禁，并以和声封印与警示石为证。",
+          "file": "valdris/Factions & Organizations/Silence-Keepers.md",
+          "section": "The Doctrine of Necessary Silence"
+        },
+        {
+          "en": "Members advance through concentric Circles of Vigilance, from outer Watchers to inner Keepers.",
+          "zh": "成员依同心的「警戒圈」层层晋升，从外圈守望者到内圈守护者。",
+          "file": "valdris/Factions & Organizations/Silence-Keepers.md",
+          "section": "The Circles of Vigilance"
+        },
+        {
+          "en": "The order's strongest support is among Ruin-Shunner settlements, many of which host hidden sanctuaries.",
+          "zh": "修会最大的支持来自拒遗迹共和国的定居点，其中许多设有隐秘的圣所。",
+          "file": "valdris/Factions & Organizations/Silence-Keepers.md",
+          "section": "Ruin-Shunner Settlements"
+        },
+        {
+          "en": "Its rivalry with the Tinker-Priests dates from the Schism of Understanding and includes violent clashes and infiltration.",
+          "zh": "它与修补祭司的对立始于「理解之裂」，其间包括暴力冲突与相互渗透。",
+          "file": "valdris/Factions & Organizations/Silence-Keepers.md",
+          "section": "Conflicts with Tinker-Priests"
+        }
+      ],
+      "pending": [
+        "The founding account in the Silence-Keepers file (scholars of the Great Silence led by Erasmus) differs from the Theron Millwright file, which says the original Silence-Keepers were an earlier civilisation of Watchers.",
+        "The sources date the split from the Tinker-Priests differently: a Schism of Understanding in 23 AS here, a Thymeris Incident in 456 AS and a War of Texts in 234 AS in this file, and a Brass Schism at Thymeris in 234 AS in the Tinker-Priests file.",
+        "The Tower of Quietude is placed on the border of a 'Quiet Valley Republic'. Other files use Quiet Lands for the republics. The sources do not reconcile these names.",
+        "The Theron Millwright file names Elder Master Cornelius Graveheart as a senior Silence-Keeper. This file names High Vigil Morteus as the current leader and does not mention Graveheart."
+      ]
+    },
+    {
+      "id": "tinker-priests",
+      "type": "faction",
+      "name": {
+        "en": "Tinker-Priests",
+        "zh": "修补祭司"
+      },
+      "summary": {
+        "en": "A techno-religious order that treats Architect ruins as sacred scripture, to be maintained, studied and one day understood.",
+        "zh": "一个技术与宗教相结合的修会，视建造者遗迹为神圣经典，主张对其加以维护、研究，并期待终有一日读懂它们。"
+      },
+      "body": {
+        "en": "### Founding and belief\n\nThe Tinker-Priests were founded about 47 AS by scholars, craftsmen and mystics who believed the Architect ruins were more than machines. In their view they were sacred texts written in brass and crystal. Their five Brass Doctrines hold that every device is a prayer, that understanding takes generations, that all Architect technology forms one continental mechanism, that humanity can earn its ascension, and that harming ruin technology is the worst blasphemy. Their theology calls the whole network the Divine Machine, which works on physical, harmonic and spiritual levels.\n\n### Prophecy and study\n\nThe order studies gear ratios, harmonic frequencies, crystal geometry and temporal calculations as sacred mathematics. Its prophecies include the Prophecy of Seven Keys, which says seven ruins must be brought into alignment before the Architects' greatest gift can be unlocked; the Harmonic Convergence, when all ruins sing together; and the Warning of Silent Brass. Its archive holds more than ten thousand device diagrams, transcriptions of spire songs and codices for about three thousand symbols. It also runs a controversial project to store the experience of masters in crystal.\n\n### Organisation\n\nLeadership sits with the Brass Circle, headed by the High Mechanist Korvan Brasshand and including five Cardinals and regional Archimandrite Engineers. Sub-orders include Harmonic Resonance, the Turning Gear, Crystal Light, Sacred Preservation and the Opened Eye. Training runs through a seven-year apprenticeship, a pilgrimage to major ruins, a comprehensive examination and a supervised first repair. Chapter houses range from the Brass Cathedral near Thymeris to a walking monastery that follows the Walking Gardens.\n\n### The Awakening\n\nThe Awakening seemed to vindicate the order's beliefs, and its High Mechanist called it the beginning of the Harmonic Convergence. Within the order, though, the Awakening has raised new arguments: whether the Architects are returning, whether this is a test of worthiness, or a warning. Splinter groups are forming around rival readings.\n\n### Relations\n\nThe Ruin-Holder Kingdoms depend on Tinker-Priest expertise and grant the order access to ruins, though the kingdoms press it to develop weapons. Wanderers trade route information for technical help. The Ruin-Shunner Republics see the order as dangerous and often ban it. Grimhaven welcomes its shipyard and lighthouse work. The Silence-Keepers are its main ideological opponents, and the rivalry has produced deadly clashes.",
+        "zh": "### 创立与信条\n\n修补祭司（Tinker-Priests）约47 AS年间由学者、工匠与神秘主义者创立，他们认为建造者遗迹不仅仅是机器，而是以黄铜与水晶书写的神圣经典。其「五项黄铜教义」主张：每件装置都是一种祈祷；理解需要数代人的积累；所有建造者技术构成一台横跨大陆的机械；人类可以凭借理解赢得升华；而损毁遗迹技术是最严重的亵渎。其神学称整个网络为「神圣机器」，它在物质、和声与精神三个层面上运作。\n\n### 预言与研究\n\n修会把齿轮比例、和声频率、水晶几何与时间计算当作神圣的数学来研究。其预言包括「七把钥匙」预言，认为须使七处遗迹同步，才能开启建造者的最大恩赐；「和声汇聚」，指所有遗迹同声歌唱的时刻；以及「沉默黄铜的警告」。其档案馆收藏逾一万张装置图样、歌唱尖塔旋律的转写，以及约三千个符号的译码。修会还推行一项颇具争议的计划，试图把大师的经验储存在水晶之中。\n\n### 组织\n\n领导层为「黄铜议会」，由高级技师科尔万·黄铜手（Korvan Brasshand）领导，成员包括五位「枢机」和各地区的「大修道院工程师」。下属分支有「和声共鸣会」、「转动齿轮会」、「水晶之光会」、「神圣保存会」和「睁开之眼会」。培训包括七年学徒期、朝圣主要遗迹、综合考核以及在指导下完成首次修复。分会从金色的瑟米里斯（Thymeris the Golden）附近的「黄铜大教堂」，到跟随行走花园（Walking Gardens of Yss'andra）移动的流动修道院，各式俱全。\n\n### 觉醒\n\n觉醒似乎印证了修会的信念，其高级技师称之为「和声汇聚」的开端。然而在修会内部，觉醒也引发了新的争论：建造者是否将归来？这是否是对人类是否配得上的考验，还是一种警告？各种对立解读正催生分支团体。\n\n### 对外关系\n\n遗迹守护王国依赖修补祭司的专业知识，并允许修会进入遗迹，但王国也施压要其发展武器。漫游者以路线情报换取技术援助。拒遗迹共和国视修会为危险，常加以禁止。格里姆黑文欢迎其在船坞与灯塔上的工作。守默者是修会最主要的意识形态对手，双方的对立已酿成致命冲突。"
+      },
+      "related": [
+        "silence-keepers",
+        "academy-of-dual-mysteries",
+        "gear-wright-guilds",
+        "order-of-the-brass-tower",
+        "thymeris-the-golden",
+        "singing-spires-of-kelathon",
+        "walking-gardens-of-yssandra",
+        "grimhaven",
+        "ruin-holder-kingdoms",
+        "ruin-shunner-republics",
+        "wanderer-confederations",
+        "aurelia-brass-heart"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Factions & Organizations/Tinker-Priests.md"
+        },
+        {
+          "file": "valdris/Factions & Organizations/Silence-Keepers.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The order was founded about 47 AS and teaches that the ruins are sacred texts forming one Divine Machine.",
+          "zh": "修会约47 AS年间创立，教导说遗迹是构成单一「神圣机器」的神圣经典。",
+          "file": "valdris/Factions & Organizations/Tinker-Priests.md",
+          "section": "Overview and Founding Philosophy"
+        },
+        {
+          "en": "The five Brass Doctrines cover sacred mechanism, patient understanding, harmonic unity, earned ascension and the preservation of ruin technology.",
+          "zh": "五项黄铜教义涵盖神圣机制、耐心理解、和声统一、凭借理解得以升华，以及保存遗迹技术。",
+          "file": "valdris/Factions & Organizations/Tinker-Priests.md",
+          "section": "Core Tenets"
+        },
+        {
+          "en": "Training includes a seven-year apprenticeship, a pilgrimage to at least three major ruins and a supervised first repair.",
+          "zh": "培训包括七年学徒期、至少朝圣三处主要遗迹，以及在指导下完成首次修复。",
+          "file": "valdris/Factions & Organizations/Tinker-Priests.md",
+          "section": "Initiation and Training"
+        },
+        {
+          "en": "Leadership is the Brass Circle, headed by High Mechanist Korvan Brasshand with five Cardinals.",
+          "zh": "领导层为黄铜议会，由高级技师科尔万·黄铜手领导，另有五位枢机。",
+          "file": "valdris/Factions & Organizations/Tinker-Priests.md",
+          "section": "The Brass Circle (Leadership)"
+        },
+        {
+          "en": "Ruin-Shunner Republics see the order as dangerous, often ban it, and the two have a record of violent clashes with the Silence-Keepers.",
+          "zh": "拒遗迹共和国视修会为危险，常予以禁止；修会与守默者之间则有暴力冲突的历史。",
+          "file": "valdris/Factions & Organizations/Tinker-Priests.md",
+          "section": "Ruin-Shunner Republics"
+        }
+      ],
+      "pending": [
+        "This file dates the order's founding to 47 AS. The Silence-Keepers file dates the Schism of Understanding, the split from the Tinker-Priests, to 23 AS. The sources do not reconcile these dates.",
+        "This file and the Silence-Keepers file call the Thymeris kingdom the Brass Crown Kingdom. The Ruin-Holder Kingdoms file calls it the Golden Throne of Thymeris.",
+        "This file dates a Brass Schism at Thymeris to 234 AS with 47 deaths. The Silence-Keepers file dates a War of Texts to 234 AS. The Order of the Brass Tower file dates its own founding to about 234 years ago."
+      ]
+    },
+    {
+      "id": "ruin-holder-kingdoms",
+      "type": "polity",
+      "name": {
+        "en": "Ruin-Holder Kingdoms",
+        "zh": "遗迹守护王国"
+      },
+      "summary": {
+        "en": "Monarchies that claim Architect ruins as the basis of their authority, ruled by Gear-Crowned monarchs whose headpieces interface with the ruins' machinery.",
+        "zh": "将建造者遗迹视为权威根基的君主制国家，由「齿冠君主」统治，其头冠与遗迹机械相连。"
+      },
+      "body": {
+        "en": "### Ideology\n\nThe Ruin-Holder Kingdoms are Valdris's most traditional answer to the Architect legacy: claim the ruins, control them and rule through them. Their theologians preach the Doctrine of Intended Succession, which holds that the Architects left their works as tests and that those who can activate and guard the sites have earned the right to rule. Nobles speak of the Burden of Brass, the duty to keep dangerous sites from destroying the regions around them.\n\n### Government\n\nAt the top sits a Gear-Crowned Monarch, whose Crown-Gear is a ceremonial headpiece with working Architect parts. The more elaborate the Crown-Gear, the higher the rank. Below the monarch are Ruin-Lords who hold major sites, Gear-Knights who serve as warriors and technicians, Merchant-Mechanists whose wealth bought them titles, and Clock-Wardens who run the infrastructure. Major decisions go to the Council of Resonance. Prospective rulers must pass the Trial of Resonance, retrieving a working component from the kingdom's main ruin.\n\n### Economy and military\n\nThe Brass Laws make all functioning Architect technology the Crown's property and treat unauthorised salvage as high treason. Artifacts may be leased to licensed operators. Kingdoms also run licensed mechanism workshops, control access to harmonic farmland and sell guided tours of 'safe' ruin sections. Each kingdom keeps elite Brass Legions with awakened armour and resonance weapons, and its fortified ruins give it its main military advantage.\n\n### Notable kingdoms and the Awakening\n\nThe Golden Throne of Thymeris is the most powerful kingdom, ruled from the Amber Throne in the city's central spire. The Resonant Principality of Kelathon is built around the Singing Spires. The Wandering Throne claims the Walking Gardens and moves with them across the Northern Reaches. The Awakening has toppled some kingdoms: the kingdom of Lesser Thymeris collapsed when its controlled ruin began to sing at frequencies that shattered stone. Other kingdoms have gained ground. The kingdoms are rivals of the Wanderers and of the Ruin-Shunner Republics, and they have fought one another too.",
+        "zh": "### 意识形态\n\n遗迹守护王国（Ruin-Holder Kingdoms）是瓦尔德里斯（Valdris）对建造者遗产最传统的回应：占有遗迹，控制遗迹，并借遗迹进行统治。其神学家宣扬「预定继承」之说，认为建造者留下遗迹是为了考验后人，能启动并守护遗迹者即有权统治。贵族们谈论「黄铜之责」，即防止危险遗迹毁坏周边地区的义务。\n\n### 政体\n\n最高统治者为「齿冠君主」，其「齿冠」是一顶装有运作中建造者部件的礼冠，冠饰越复杂，地位越高。君主之下是掌管重要遗迹的「遗迹领主」、兼任武士与技师的「齿轮骑士」、靠财富获得爵位的「商人机械师」，以及管理基础设施的「钟表守卫」。重大决定须交由「共鸣议会」。有意继位者须通过「共鸣试炼」，从王国的主要遗迹中取回一件可用的部件。\n\n### 经济与军事\n\n「黄铜法典」规定，所有能运作的建造者技术归王室所有，擅自取用视为叛国大罪。遗物可以出租给持照经营者。各王国还经营持照的机械作坊，控制和声农田的使用，并出售「安全」遗迹区段的导览游览。每个王国都保有精锐的「黄铜军团」，配备觉醒后的铠甲与共鸣武器，而其设防的遗迹是其主要的军事优势。\n\n### 主要王国与觉醒\n\n金色瑟米里斯王座（The Golden Throne of Thymeris）是最强大的王国，统治中心为瑟米里斯中央尖塔内的琥珀王座。凯拉颂公国（The Resonant Principality of Kelathon）以歌唱尖塔（Singing Spires）为中心。漫游王座（The Wandering Throne）声称拥有行走花园（Walking Gardens），并随之穿越北方荒原（Northern Reaches）移动。觉醒已推翻了一些王国：小瑟米里斯王国因其受控的遗迹开始以能震碎岩石的频率歌唱而崩溃。其他王国则趁机扩张。遗迹守护王国与漫游者、拒遗迹共和国相互对立，彼此之间也曾交战。"
+      },
+      "region": "whispering-valley",
+      "related": [
+        "thymeris-the-golden",
+        "singing-spires-of-kelathon",
+        "walking-gardens-of-yssandra",
+        "ruin-shunner-republics",
+        "wanderer-confederations",
+        "tinker-priests",
+        "gear-wright-guilds",
+        "silence-keepers",
+        "aurelia-brass-heart",
+        "order-of-the-brass-tower",
+        "council-of-pathfinders"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Political Systems/Ruin-Holder Kingdoms.md"
+        },
+        {
+          "file": "valdris/World Map.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Ruin-Holder theologians teach the Doctrine of Intended Succession: the right to rule comes from activating and guarding ruins.",
+          "zh": "遗迹守护王国的神学家宣扬「预定继承」：统治的权利来自启动与守护遗迹。",
+          "file": "valdris/Political Systems/Ruin-Holder Kingdoms.md",
+          "section": "The Philosophy of Inheritance"
+        },
+        {
+          "en": "Under the Brass Laws, all functioning Architect technology belongs to the Crown, and unauthorised salvage is treason.",
+          "zh": "依据「黄铜法典」，所有能运作的建造者技术归王室所有，擅自打捞属叛国罪。",
+          "file": "valdris/Political Systems/Ruin-Holder Kingdoms.md",
+          "section": "The Artifact Monopoly"
+        },
+        {
+          "en": "A Gear-Crowned Monarch heads a hierarchy of Ruin-Lords, Gear-Knights, Merchant-Mechanists and Clock-Wardens, and succession requires the Trial of Resonance.",
+          "zh": "齿冠君主统领遗迹领主、齿轮骑士、商人机械师与钟表守卫组成的等级体系，继承需通过共鸣试炼。",
+          "file": "valdris/Political Systems/Ruin-Holder Kingdoms.md",
+          "section": "Governance Structure"
+        },
+        {
+          "en": "The kingdom of Lesser Thymeris collapsed after its controlled ruin began singing at frequencies that shattered stone.",
+          "zh": "小瑟米里斯王国在其受控遗迹以能震碎岩石的频率歌唱后崩溃。",
+          "file": "valdris/Political Systems/Ruin-Holder Kingdoms.md",
+          "section": "The Brass Panic"
+        },
+        {
+          "en": "The world map places Ruin-Holder Kingdoms mainly in the Whispering Valley and on the Cerulean Coast.",
+          "zh": "世界地图称，遗迹守护王国主要分布在低语谷与蔚蓝海岸。",
+          "file": "valdris/World Map.md",
+          "section": "Political Boundaries and Governance Models"
+        }
+      ],
+      "pending": [
+        "The world map places the Ruin-Holder Kingdoms in both the Whispering Valley and the Cerulean Coast. This entry gives the Whispering Valley as its single region, because Thymeris is there.",
+        "This file calls the Thymeris kingdom the Golden Throne of Thymeris. The Tinker-Priests and Silence-Keepers files call it the Brass Crown Kingdom.",
+        "The world map says Lady Aurelia Brass-Heart is the Gear-Crowned ruler of Grimhaven on the Cerulean Coast. Her own file places her main residence in Thymeris and says she travels between kingdoms."
+      ]
+    },
+    {
+      "id": "ruin-shunner-republics",
+      "type": "polity",
+      "name": {
+        "en": "Ruin-Shunner Republics",
+        "zh": "拒遗迹共和国"
+      },
+      "summary": {
+        "en": "Democratic republics that reject dependence on Architect technology and build governance around craft mastery, most of them in the Quiet Lands.",
+        "zh": "民主共和国，拒绝依赖建造者技术，以工艺精通为基础建立治理制度，多数位于寂静之地（Quiet Lands）。"
+      },
+      "body": {
+        "en": "### Ideology\n\nThe Ruin-Shunner Republics are Valdris's most radical rejection of the Architect legacy. Their democracies, mostly in the Quiet Lands, hold that dependence on Architect technology wears away human skill and judgment. Their Charter of Common Craft, issued in 290 AS during the Shunner Revolts, sets out the dignity of labour, the democracy of skill, the danger of dependence and the principle that humanity's future must be human-made. Apprentices recite the Maker's Creed when they achieve mastery.\n\n### Governance\n\nLocal Craft Councils, made up of masters of essential crafts such as farming, smithing, healing, building, teaching, trade and defence, form the base. Their delegates meet quarterly in regional assemblies. The Grand Assembly of Craft-Masters meets yearly in Stonehaven and elects a Speaker for a three-year term, a post with more coordinating than executive power. Voting rights depend on proven craft mastery after about five years of apprenticeship. No one may hold the same elected post for more than two terms in a row, meetings are open to citizens, and a third of the relevant Craft Masters can suspend a decision.\n\n### Economy and defence\n\nThe economy prizes traditionally made goods, rotation-based farming and gift networks in which surplus is shared. Trade is limited. No community may import more than a tenth of its essential goods, and Architect items may be studied but not integrated. Defence rests on a citizen militia, professional Master Guards, traditional fortifications and knowledge of terrain. Specialist units are trained to disable ruin machinery.\n\n### Settlements and the Awakening\n\nThe Quiet Lands Federation contains Stonehaven, the unofficial capital, along with Craftsman's Pride and Greenhill. Smaller republics include Millbrook, Haven's Rest and Forgeholm. The Awakening has caused a youth exodus toward ruin-hunting, sharper competition from Architect-enhanced producers, and fears about better-equipped enemies. Republics have answered with youth councils, livelier apprenticeships and a 'Pure-Craft' label for handmade goods.",
+        "zh": "### 意识形态\n\n拒遗迹共和国（Ruin-Shunner Republics）是瓦尔德里斯（Valdris）对建造者遗产最激进的拒绝。这些民主国家大多位于寂静之地（Quiet Lands），它们认为，依赖建造者技术会侵蚀人类的技艺与判断力。其《共同工艺宪章》颁布于「拒遗迹者起义」期间的290 AS，阐明劳动的尊严、技艺的民主、依赖的危险，以及人类的未来必须由人类亲手创造的原则。学徒达到精通后要背诵「工匠誓言」。\n\n### 治理\n\n以「地方工匠议会」为基层单位，成员为农耕、锻造、医疗、营造、教育、贸易与防卫等基本行业的大师。其代表每季在地区议会集会。「工匠大师大会」每年在斯通黑文（Stonehaven）召开，选出任期三年的议长，该职位更多是协调而非执行的角色。投票权须以经证明的工艺精通为前提，学徒期约为五年。任何人不得连续两届担任同一民选职位，会议向公民开放，相关工匠大师中三分之一可暂停一项决定。\n\n### 经济与防卫\n\n经济重视传统手工制品、轮作式农业，以及共享剩余产品的互惠网络。贸易受到严格限制：任何社群进口的基本物资不得超过所需的十分之一，建造者物品可以研究，但不得融入生活。防卫依靠公民民兵、职业的「大守卫」、传统防御工事与地形知识，并设有专门训练来瘫痪遗迹机械的部队。\n\n### 定居点与觉醒\n\n寂静之地联邦包括非正式首府斯通黑文、「工匠之傲」（Craftsman's Pride）与「绿丘」（Greenhill）。较小的共和国包括米尔布鲁克（Millbrook）、「避风港」（Haven's Rest）与「锻炉镇」（Forgeholm）。觉醒造成了年轻人外流去猎取遗迹的现象，也使受建造者强化的生产者带来更激烈的竞争，人们还担心敌人装备更为精良。共和国的应对包括设立青年议会、改革更具活力的学徒制，并为手工产品推出「纯工艺」标签。"
+      },
+      "region": "quiet-lands",
+      "related": [
+        "stonehaven",
+        "millbrook",
+        "ruin-holder-kingdoms",
+        "wanderer-confederations",
+        "silence-keepers",
+        "gear-wright-guilds",
+        "tinker-priests",
+        "aldric-ironhand",
+        "theron-millwright"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Political Systems/Ruin-Shunner Republics.md"
+        },
+        {
+          "file": "valdris/World Map.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The Charter of Common Craft, issued in 290 AS, sets out the dignity of labour, democracy of skill and danger of dependence.",
+          "zh": "《共同工艺宪章》颁布于290 AS，阐明劳动尊严、技艺民主与依赖之危险。",
+          "file": "valdris/Political Systems/Ruin-Shunner Republics.md",
+          "section": "The Doctrine of Human Sufficiency"
+        },
+        {
+          "en": "Local Craft Councils form the base of government, and a Grand Assembly of Craft-Masters meets in Stonehaven and elects a Speaker.",
+          "zh": "地方工匠议会构成治理的基层，工匠大师大会在斯通黑文召开并选出议长。",
+          "file": "valdris/Political Systems/Ruin-Shunner Republics.md",
+          "section": "The Assembly System"
+        },
+        {
+          "en": "Voting requires proven craft mastery after about five years of apprenticeship, and officials may serve at most two consecutive terms.",
+          "zh": "投票须以经证明的工艺精通为前提，学徒期约五年；官员连任不得超过两届。",
+          "file": "valdris/Political Systems/Ruin-Shunner Republics.md",
+          "section": "Electoral Principles"
+        },
+        {
+          "en": "No community may import more than a tenth of its essential goods, and Architect technology may be studied but not integrated.",
+          "zh": "任何社群进口的基本物资不得超过十分之一，建造者技术可以研究但不得融入。",
+          "file": "valdris/Political Systems/Ruin-Shunner Republics.md",
+          "section": "Trade Protocols"
+        },
+        {
+          "en": "The Quiet Lands are the largest concentration of Shunner republics, with Stonehaven as their unofficial capital.",
+          "zh": "寂静之地是拒遗迹共和国最集中的地区，斯通黑文为其非正式首府。",
+          "file": "valdris/Political Systems/Ruin-Shunner Republics.md",
+          "section": "The Quiet Lands Federation"
+        }
+      ],
+      "pending": [
+        "This file calls Millbrook a village. The Academy of Dual Mysteries file calls it an independent city.",
+        "The world map says the Quiet Lands are governed by an Assembly of Craft-Masters as the regional government. This file names the Grand Assembly of Craft-Masters, which meets in Stonehaven. The two accounts agree in part and do not fully define the same body.",
+        "The Silence-Keepers file places a Tower of Quietude on the border of a 'Quiet Valley Republic'. This file does not name that republic."
+      ]
+    },
+    {
+      "id": "wanderer-confederations",
+      "type": "polity",
+      "name": {
+        "en": "Wanderer Confederations",
+        "zh": "漫游者联邦"
+      },
+      "summary": {
+        "en": "Loose networks of nomadic tribes, caravans and mobile cities that move between Architect ruins and build their freedom on routes, memory and song.",
+        "zh": "由游牧部落、商队与移动城市组成的松散网络，穿梭于建造者遗迹之间，以路线、记忆与歌谣构建其自由。"
+      },
+      "body": {
+        "en": "### Ideology\n\nThe Wanderer Confederations have built their civilisation around movement. Their Doctrine of the Open Path holds that the Architects meant their ruins as waypoints, not destinations, and that wanderers should never claim fixed ground. Their core beliefs are that motion is life, knowledge is portable, the path provides and borders are illusions. Their song The Endless Road sums up this outlook.\n\n### Governance\n\nLeadership is earned through knowledge of routes and successful journeys, not through inheritance. Each caravan has a Caravan Master. Regional groups meet at seasonal Crossroad Councils. The Grand Council of Pathfinders meets every three years at a Convergence of Paths that moves with the Walking Gardens. Ranks run from Trail-Singers to Route-Wardens, Path-Masters and Pathfinders, and only Pathfinders may speak at the Grand Council. Laws, territories and agreements are stored in Song-Maps, which also serve for navigation and identity.\n\n### Economy and military\n\nWanderers control inter-ruin trade and charge premium prices for carrying goods between Ruin-Holder territories. They scavenge ruins under laws that favour the confederation which first mapped a site, recycle Architect parts and run portable workshops. The largest groups are Caravan Cities, such as Wheel-Wind with more than ten thousand residents. Military doctrine favours hit-and-run raids, route denial and embargoes. Each confederation keeps scouts and Ruin-Dancers who use ruins against enemies.\n\n### Notable groups and the Awakening\n\nThe Iron Road Federation controls the eastern routes between Thymeris and the northern ports and is the wealthiest group. The Garden-Followers track the Walking Gardens and hold the right to harvest certain plants. The Storm Dancers work the Western Reaches. The Twilight Confederation explores newly awakened ruins. The Awakening has shifted passages, quickened the Gardens, revealed many new ruins and disrupted Song-Map navigation. Wanderers now send ambassadors, carry Architect specialists and argue over whether to write their maps down.\n\n### Relations\n\nRuin-Holder Kingdoms see wanderers as trespassers who plunder their ruins, yet depend on their trade networks. Ruin-Shunner Republics disapprove of wanderer contact with Architect technology but rely on them as their main commercial link, and the two sometimes ally against Ruin-Holder expansion.",
+        "zh": "### 意识形态\n\n漫游者联邦（Wanderer Confederations）以迁徙为根基构建其文明。其「开放之路」学说认为，建造者把遗迹视为路标而非终点，漫游者因此不应主张占有固定的土地。其核心信念是：运动即生命，知识可以随身携带，道路自会提供，边界不过是幻象。其歌曲《无尽之路》（The Endless Road）概括了这种立场。\n\n### 治理\n\n领导权靠对路线的掌握与成功的旅程赢得，而非继承。每支商队设有「商队长」。地区群体在季节性的「十字路口议会」集会。「大探路者议会」每三年在随行花园（Walking Gardens）迁移的「路径汇聚地」召开。等级从「行路歌手」、「路线守望者」、「路径大师」到「探路者」，只有探路者才能在大议会发言。法律、领地与协议都保存在「歌谱地图」中，它也用于导航与认同。\n\n### 经济与军事\n\n漫游者掌握遗迹之间的贸易，在遗迹守护王国的领土之间运送货物时收取高额费用。他们依法律从遗迹中搜集物资，法律偏向最先测绘某处遗迹的联邦；他们回收建造者零件，并经营便携式作坊，还培育良马。最大的群体是「商队城」，如拥有逾万居民的「轮风城」（Wheel-Wind）。军事原则偏好突袭后撤、阻断路线与禁运。每个联邦都有侦察骑兵，以及利用遗迹对付敌人的「遗迹舞者」。\n\n### 主要群体与觉醒\n\n「铁路联邦」（Iron Road Federation）控制瑟米里斯与北方港口之间的东部路线，是最富裕的群体。「花园追随者」（Garden-Followers）追踪行走花园，并拥有采集某些植物的权利。「风暴舞者」（Storm Dancers）活动于西部荒原。「暮光联邦」（Twilight Confederation）探索新近觉醒的遗迹。觉醒改变了通道，加快了花园的移动，揭示了大量新遗迹，并扰乱了歌谱导航。漫游者如今开始派遣使节，随行携带建造者专家，并就是否把地图写下来争论不休。\n\n### 对外关系\n\n遗迹守护王国视漫游者为劫掠其遗迹的闯入者，却又依赖其贸易网络。拒遗迹共和国不赞成漫游者接触建造者技术，却依靠他们作为主要商业纽带，双方有时也会联手抵抗遗迹守护王国的扩张。"
+      },
+      "region": "northern-reaches",
+      "related": [
+        "council-of-pathfinders",
+        "walking-gardens-of-yssandra",
+        "thymeris-the-golden",
+        "ruin-holder-kingdoms",
+        "ruin-shunner-republics",
+        "tinker-priests",
+        "silence-keepers",
+        "zara-windstrider",
+        "grimhaven",
+        "millbrook"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Political Systems/Wanderer Confederations.md"
+        },
+        {
+          "file": "valdris/World Map.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The Confederations treat ruins as waypoints and reject permanent ownership, in the Doctrine of the Open Path.",
+          "zh": "漫游者联邦依「开放之路」学说把遗迹视为路标，拒绝永久占有。",
+          "file": "valdris/Political Systems/Wanderer Confederations.md",
+          "section": "The Doctrine of the Open Path"
+        },
+        {
+          "en": "The Grand Council of Pathfinders meets every three years at a Convergence of Paths that moves with the Walking Gardens, and only Pathfinders may speak there.",
+          "zh": "大探路者议会每三年在随行花园迁移的路径汇聚地召开，只有探路者才能在会上发言。",
+          "file": "valdris/Political Systems/Wanderer Confederations.md",
+          "section": "Governance: The Council of Pathfinders"
+        },
+        {
+          "en": "Laws, territories and routes are encoded in Song-Maps, which also serve navigation and identity.",
+          "zh": "法律、领地与路线以歌谱地图编码，歌谱同时用于导航与身份辨认。",
+          "file": "valdris/Political Systems/Wanderer Confederations.md",
+          "section": "The Song-Map Tradition"
+        },
+        {
+          "en": "Wanderers charge premium prices to carry goods between Ruin-Holder territories.",
+          "zh": "漫游者在遗迹守护王国的领土之间运送货物，收取高额费用。",
+          "file": "valdris/Political Systems/Wanderer Confederations.md",
+          "section": "Trade Route Monopolies"
+        },
+        {
+          "en": "The world map says the Wanderer Confederations dominate the Northern Reaches.",
+          "zh": "世界地图称，漫游者联邦在北方荒原占主导地位。",
+          "file": "valdris/World Map.md",
+          "section": "Political Boundaries and Governance Models"
+        }
+      ],
+      "pending": [
+        "The Wanderer Confederations file names Pathfinder Kesh Iron-Route as leader of the eastern Iron Road Federation. The Council of Pathfinders file names First Walker Kess Brightroad as the Northern Routes coordinator. The two accounts do not reconcile.",
+        "The file says the Storm Dancers work the Western Reaches. The world map does not describe a Western Reaches region."
+      ]
+    },
+    {
+      "id": "theron-millwright",
+      "type": "person",
+      "name": {
+        "en": "Theron Millwright",
+        "zh": "西奥伦·米尔赖特"
+      },
+      "summary": {
+        "en": "The head librarian of Stonehaven's Grand Library, who keeps a public face of neutral scholarship while secretly guarding Silence-Keeper knowledge.",
+        "zh": "斯通黑文（Stonehaven）大图书馆的馆长，公开以中立学者的面目示人，暗中却守护着守默者的知识。"
+      },
+      "body": {
+        "en": "### Public life\n\nTheron Millwright is the head librarian of the Grand Library of Stonehaven and a respected authority on the history of Valdris. Colleagues find him absent-minded but brilliant. His public lectures on the period before the Great Silence are careful and well documented. He keeps the library politically neutral, so that scholars from every faction can use it. He joined the library at sixteen and is known for finding almost any record in its collections.\n\n### Secret life\n\nBeneath this role Theron is a secret Silence-Keeper. His research into pre-Silence records turned up references to 'The Watchers' and 'The Final Warning' across several cultures. A visitor who recognised a paper he had published on anomalous gaps in those records drew him into the order, after several years of vetting. He hides documents behind false catalogue entries and meets other members through coded arrangements.\n\n### Beliefs and worries\n\nHe believes the Great Silence was not the Architects' departure but their imprisonment, and that the Recent Awakening may be the start of an escape. Since the Awakening began, his workload has tripled as he tracks every reported anomaly. He is torn between a scholar's instinct to share knowledge and his fear that some knowledge could doom civilisation.\n\n### Relations and needs\n\nHe is a rival of the Tinker-Priest leader Korvan Brasshand, and of Lady Aurelia Brass-Heart, whose integration with Architect technology is the thing the Silence-Keepers fear most. He values the counsel of Master Elena Truthhammer, the Speaker of the Grand Assembly, but she would be dismayed to learn his real allegiance. He needs trustworthy agents to investigate dangerous sites, to recover a pre-Silence manuscript said to hold the order's founding documents and to verify historical sites named in ancient warnings. In return he offers historical information and access to rare documents.",
+        "zh": "### 公开身份\n\n西奥伦·米尔赖特（Theron Millwright）是斯通黑文（Stonehaven）大图书馆的馆长，也是瓦尔德里斯（Valdris）历史的受人敬重的权威。同事觉得他心不在焉却才华横溢。他面向公众的关于大寂静（Great Silence）之前时期的讲座严谨而有据可查。他维持图书馆的政治中立，使各派学者都能使用其馆藏。他十六岁进入图书馆，以能找到馆藏中几乎任何记录而闻名。\n\n### 隐秘身份\n\n在这一身份之下，西奥伦是一名隐秘的守默者。他对大寂静之前的记录进行研究，发现多种文化中都提到「守望者」与「最后的警告」。一位访客认出他曾发表过一篇关于这些记录中反常空缺的论文，经过数年的审查，把他引入了修会。他把文件藏在虚假的目录条目之后，并通过暗语安排与其他成员会面。\n\n### 信念与忧虑\n\n他相信，大寂静并非建造者的离去，而是他们被囚禁，而近期觉醒可能是逃脱的开端。觉醒开始以来，他的工作量增至三倍，他追踪每一件被报告的异常。他在学者分享知识的本能与「有些知识可能毁灭文明」的恐惧之间摇摆不定。\n\n### 关系与诉求\n\n他与修补祭司的领袖科尔万·黄铜手（Korvan Brasshand）以及奥蕾莉娅·黄铜之心（Aurelia Brass-Heart）是对手。后者与建造者技术的结合，正是守默者最忌惮的事。他看重大议长伊莱娜·真锤（Elena Truthhammer）的建议，但她若得知他的真实立场，必定大为震惊。他需要可靠的特工去调查危险地点，寻回一份据说记载着修会创立文件的大寂静前手稿，并核实古老警告中提到的历史地点。作为交换，他提供历史资料与稀有文献的查阅权。"
+      },
+      "region": "quiet-lands",
+      "related": [
+        "silence-keepers",
+        "stonehaven",
+        "singing-spires-of-kelathon",
+        "tinker-priests",
+        "aurelia-brass-heart",
+        "ruin-shunner-republics"
+      ],
+      "sources": [
+        {
+          "file": "valdris/NPCs/Archivist Theron Millwright.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Theron is head librarian of the Grand Library of Stonehaven and presents a public face of neutral scholarship.",
+          "zh": "西奥伦是斯通黑文大图书馆的馆长，公开以中立学者的面目示人。",
+          "file": "valdris/NPCs/Archivist Theron Millwright.md",
+          "section": "Public Persona"
+        },
+        {
+          "en": "He was drawn into the Silence-Keepers after publishing on anomalous gaps in pre-Silence records.",
+          "zh": "他在发表了关于大寂静之前记录中反常空缺的论文后，被引入守默者。",
+          "file": "valdris/NPCs/Archivist Theron Millwright.md",
+          "section": "History"
+        },
+        {
+          "en": "He believes the Great Silence was the Architects' imprisonment, and that the Recent Awakening may begin an escape.",
+          "zh": "他相信大寂静是建造者被囚禁，而近期觉醒可能开启逃脱。",
+          "file": "valdris/NPCs/Archivist Theron Millwright.md",
+          "section": "The Hidden Truth"
+        },
+        {
+          "en": "He trades historical information for field reports and the recovery of historical artifacts.",
+          "zh": "他以历史资料换取实地报告，并换取对历史文物的寻回。",
+          "file": "valdris/NPCs/Archivist Theron Millwright.md",
+          "section": "Motivation"
+        },
+        {
+          "en": "He is a rival of Tinker-Priest High Mechanist Korvan Brasshand.",
+          "zh": "他是修补祭司高级技师科尔万·黄铜手的对手。",
+          "file": "valdris/NPCs/Archivist Theron Millwright.md",
+          "section": "Rivals"
+        }
+      ],
+      "pending": [
+        "This file names Elder Master Cornelius Graveheart as Theron's mentor and senior Silence-Keeper. The Silence-Keepers file names High Vigil Morteus as the current leader and does not mention Graveheart.",
+        "This file says the original Silence-Keepers were an earlier civilisation of Watchers. The Silence-Keepers file says the order was founded by scholars after the Great Silence, led by Erasmus the Vigilant."
+      ]
+    },
+    {
+      "id": "aurelia-brass-heart",
+      "type": "person",
+      "name": {
+        "en": "Aurelia Brass-Heart",
+        "zh": "奥蕾莉娅·黄铜之心"
+      },
+      "summary": {
+        "en": "A young Ruin-Holder noble whose prosthetic arm, built from Architect parts, links her to the ruins and makes her an influential figure at court and among Tinker-Priests.",
+        "zh": "一位年轻的遗迹守护王国贵族，她以建造者部件制成的义肢与遗迹相连，使她成为宫廷与修补祭司中颇具影响力的人物。"
+      },
+      "body": {
+        "en": "### Background\n\nAurelia Brass-Heart belongs to House Brass-Heart, one of the most prominent Ruin-Holder families, and grew up in Thymeris the Golden. At eight she fell into an active Architect mechanism during a tour of the city's deep chambers. The device spared her life but took her left arm. The High Mechanist Korvan Brasshand later made a prosthetic for her from components salvaged from that same mechanism. Successful integration of the arm, which was unprecedented, made her something of a legend among nobles and Tinker-Priests.\n\n### Public role\n\nShe is one of the youngest high-ranking nobles with demonstrated Architect skill, and she acts as an unofficial ambassador between noble houses. Her salons in Thymeris bring nobles, Tinker-Priests and carefully chosen scholars together. She funds expeditions that combine noble wealth with Tinker-Priest expertise and is a patron of Tinker-Priest researchers. Her public speeches argue that the ruins are gifts to be mastered, and she urges the Ruin-Holder kingdoms to unite.\n\n### Private experience\n\nSince the Recent Awakening she spends hours meditating in Thymeris's harmonic chambers, listening to the changing patterns of the city. She reports 'brass dreams' of vast clockwork and impossible geometry, which seem at times to show events before they happen. She confides in only a few trusted allies, fearing that others would call these experiences madness or heresy. Her prosthetic seems to respond to distant ruins, and few beyond Korvan Brasshand are said to suspect how far its integration goes.\n\n### Relations and needs\n\nShe is a distant cousin of King Aldric III and works with Princess Melodia VII of Kelathon despite their rivalry. Duke Marcus Irongrasp resents her advantages, and the Tinker-Priest Archimandrite Elena Stoneheart regards her integration as a dangerous precedent. She seeks investigators who can visit ruins at precise moments, survey awakened chambers and report on distant sites. She pays in gold, in favours or with research help.",
+        "zh": "### 背景\n\n奥蕾莉娅·黄铜之心（Aurelia Brass-Heart）出身于遗迹守护王国中最显赫的家族之一「黄铜之心家族」（House Brass-Heart），在金色的瑟米里斯（Thymeris the Golden）长大。八岁时，她在参观城市深处的密室时坠入一台活跃的建造者机械。装置保住了她的性命，却夺走了她的左臂。之后，高级技师科尔万·黄铜手（Korvan Brasshand）用从同一台机械中回收的部件为她制作了义肢。这一结合取得成功，在当时是前所未有的，使她在贵族与修补祭司之中近乎成为传奇。\n\n### 公共角色\n\n她是为数不多的、已证明具备建造者技术能力的年轻高阶贵族之一，并以非正式大使的身份在贵族家族之间斡旋。她在瑟米里斯举办的沙龙汇集了贵族、修补祭司与精心挑选的学者。她资助将贵族财力与修补祭司专长结合起来的考察，也是修补祭司研究者的赞助人。她在公开演说中主张，遗迹是有待掌握的馈赠，并敦促遗迹守护王国团结起来。\n\n### 私人体验\n\n觉醒开始以来，她每天花数小时在瑟米里斯的和声厅中冥想，聆听城市不断变化的节奏。她描述过「黄铜之梦」，梦中是庞大的发条机械与不可能的几何图形，有时似乎能预先显示即将发生的事。她只向少数可信的盟友透露这些经历，担心他人会将其视为疯狂或异端。她的义肢似乎会对远方的遗迹产生反应，据说除科尔万·黄铜手之外，几乎无人怀疑其融合已深入到何种程度。\n\n### 关系与诉求\n\n她是国王奥尔德里克三世（King Aldric III）的远房表亲，尽管与凯拉颂的梅洛迪娅七世公主（Princess Melodia VII）有竞争，仍与之合作。马库斯·铁抓公爵（Duke Marcus Irongrasp）嫉妒她的优势，修补祭司的大修道院长伊莱娜·石心（Archimandrite Elena Stoneheart）则认为她的融合是危险的先例。她需要能在特定时刻前往遗迹、勘察觉醒的密室并报告远方地点的调查人员。报酬可以是金钱、人情或研究上的协助。"
+      },
+      "region": "whispering-valley",
+      "related": [
+        "thymeris-the-golden",
+        "ruin-holder-kingdoms",
+        "tinker-priests",
+        "silence-keepers",
+        "kelathon",
+        "grimhaven",
+        "theron-millwright",
+        "aldric-ironhand",
+        "singing-spires-of-kelathon"
+      ],
+      "sources": [
+        {
+          "file": "valdris/NPCs/Lady Aurelia Brass-Heart.md"
+        },
+        {
+          "file": "valdris/World Map.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Aurelia lost her left arm as a child in Thymeris, and Korvan Brasshand built her prosthetic from parts of the same mechanism.",
+          "zh": "奥蕾莉娅幼时在瑟米里斯失去左臂，科尔万·黄铜手用同一台机械的部件为她制作了义肢。",
+          "file": "valdris/NPCs/Lady Aurelia Brass-Heart.md",
+          "section": "History"
+        },
+        {
+          "en": "She acts as an unofficial ambassador between noble houses and as a patron of Tinker-Priest researchers.",
+          "zh": "她以非正式大使的身份在贵族家族间斡旋，并担任修补祭司研究者的赞助人。",
+          "file": "valdris/NPCs/Lady Aurelia Brass-Heart.md",
+          "section": "Current Situation"
+        },
+        {
+          "en": "Since the Recent Awakening she reports 'brass dreams' and meditates in Thymeris's harmonic chambers.",
+          "zh": "近期觉醒以来，她报告「黄铜之梦」，并在瑟米里斯的和声厅中冥想。",
+          "file": "valdris/NPCs/Lady Aurelia Brass-Heart.md",
+          "section": "True Nature"
+        },
+        {
+          "en": "Duke Marcus Irongrasp and the Tinker-Priest Archimandrite Elena Stoneheart oppose her.",
+          "zh": "马库斯·铁抓公爵与修补祭司的大修道院长伊莱娜·石心都反对她。",
+          "file": "valdris/NPCs/Lady Aurelia Brass-Heart.md",
+          "section": "Rivals"
+        },
+        {
+          "en": "The world map calls her the Gear-Crowned ruler of Grimhaven on the Cerulean Coast.",
+          "zh": "世界地图称她是蔚蓝海岸格里姆黑文的齿冠统治者。",
+          "file": "valdris/World Map.md",
+          "section": "The Cerulean Coast"
+        }
+      ],
+      "pending": [
+        "The world map says Aurelia rules Grimhaven as Gear-Crowned ruler. Her NPC file places her main residence in Thymeris the Golden and says she travels between kingdoms. This entry follows her NPC file, and the Grimhaven claim is left to the settlement writer.",
+        "Her NPC file says her arm was a childhood accident in Thymeris. The NPC file is the only source for that origin."
+      ]
+    },
+    {
+      "id": "aldric-ironhand",
+      "type": "person",
+      "name": {
+        "en": "Aldric Ironhand",
+        "zh": "艾尔德里克·铁手"
+      },
+      "summary": {
+        "en": "A master craftsman and guild leader in Stonehaven who argues that human skill must not be replaced by Architect technology, and who secretly studies works that seem to exceed it.",
+        "zh": "斯通黑文的大工匠与行会领袖，主张人类技艺不应被建造者技术取代，并暗中研究似乎超越建造者技术的作品。"
+      },
+      "body": {
+        "en": "### Background\n\nAldric Ironhand grew up in a family of clockmakers in Stonehaven and learned early that real mastery means understanding every part of a mechanism. He was an apprentice under Master Gorvek Ironwright, finished his training quickly and reached journeyman rank young. Instead of pressing on to master rank, he spent five years travelling to learn from craftsmen across Valdris. In the Ruin-Holder kingdoms he saw workers operating Architect tools they did not understand, and in independent towns he saw communities unable to maintain the devices they depended on. Those experiences shaped his views.\n\n### Public position\n\nAs leader of the Gear-Wright Guild in Stonehaven, he runs a workshop that trains apprentices and serves as a political base. He speaks for the Ruin-Shunner Republics, arguing for the dignity of human craft and against dependence on technologies no one fully understands. He presents his stance as positive progress rather than fear. His speeches draw young craftsmen who struggle to compete with Architect-enhanced production.\n\n### Private doubts\n\nHe is uneasy about where Valdris is heading. He has watched traditional workshops close, apprentices leave for quick Architect training, and communities become helpless when devices fail. He suspects the Recent Awakening is preparing humanity for something that may not serve it. He is also quietly studying 'transcendent works', pieces made by traditional methods that sometimes exceed what Architect technology can do, and he is training a few chosen apprentices in those methods. Only his most trusted senior guild members know.\n\n### Relations and needs\n\nHe is a rival of the Tinker-Priest leader Korvan Brasshand, of Lady Aurelia Brass-Heart and of the Tinker-Priest craftsman Tobias Gearwright, whose hybrid methods compete with the guild's. He works with Master Elena Truthhammer on traditional industries. He needs investigators to uncover sabotage of traditional workshops, to recover lost techniques from dangerous sites and to protect traditional communities. In return he offers equipment, guild connections and help with guild problems.",
+        "zh": "### 背景\n\n艾尔德里克·铁手（Aldric Ironhand）在斯通黑文（Stonehaven）一个钟表匠家庭中长大，很早就懂得真正的精通意味着理解机械的每一个部件。他曾在大师戈沃克·铁匠（Gorvek Ironwright）门下学徒，很快完成训练，年轻时便成为熟练工。他没有急于晋升大师，而是花了五年时间游历瓦尔德里斯（Valdris），向各地工匠求教。他在遗迹守护王国见过工人操作自己并不理解的建造者工具，在独立城镇见过社群无力维护自己所依赖的装置。这些经历塑造了他的观点。\n\n### 公开立场\n\n作为斯通黑文齿轮匠行会的领袖，他经营一间既培训学徒又是政治据点的作坊。他代表拒遗迹共和国发言，主张人类手工的尊严，反对依赖无人能充分理解的技术。他把自己的立场说成是积极的进步，而非出于恐惧。他的演说吸引了许多在建造者强化生产的竞争中挣扎的年轻工匠。\n\n### 私下的疑虑\n\n他对瓦尔德里斯的走向感到不安。他亲眼看到传统作坊倒闭，学徒为了速成的建造者训练而离去，装置一旦故障，社群便束手无策。他怀疑近期觉醒正在为人类准备某种未必有利于人类的东西。他还在暗中研究「超越之作」，即以传统方法制成、有时超过建造者技术能力的作品，并在挑选出的少数学徒中传授这些方法。只有他最信任的几位资深行会成员知晓此事。\n\n### 关系与诉求\n\n他与修补祭司的领袖科尔万·黄铜手（Korvan Brasshand）、奥蕾莉娅·黄铜之心（Aurelia Brass-Heart），以及修补祭司的工匠托拜厄斯·齿轮（Tobias Gearwright）为对手，后者的混合工艺与行会的方法相竞争。他与大议长伊莱娜·真锤（Elena Truthhammer）就传统产业展开合作。他需要调查员去查明针对传统作坊的破坏，从危险地点找回失传的技艺，并保护传统社群。作为回报，他提供器材、行会人脉以及对行会事务的协助。"
+      },
+      "region": "quiet-lands",
+      "related": [
+        "stonehaven",
+        "gear-wright-guilds",
+        "ruin-shunner-republics",
+        "tinker-priests",
+        "aurelia-brass-heart"
+      ],
+      "sources": [
+        {
+          "file": "valdris/NPCs/Master Craft-Wright Aldric Ironhand.md"
+        },
+        {
+          "file": "valdris/Factions & Organizations/Gear-Wright Guilds.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Aldric grew up in a clockmaking family in Stonehaven, trained under Gorvek Ironwright, then travelled for five years to learn from craftsmen.",
+          "zh": "艾尔德里克在斯通黑文一个钟表匠家庭中长大，曾在戈沃克·铁匠门下学徒，之后游历五年，向各地工匠求教。",
+          "file": "valdris/NPCs/Master Craft-Wright Aldric Ironhand.md",
+          "section": "History"
+        },
+        {
+          "en": "He runs the Gear-Wright Guild's workshop in Stonehaven and speaks for Ruin-Shunner interests.",
+          "zh": "他经营斯通黑文齿轮匠行会的作坊，并代表拒遗迹共和国的利益发言。",
+          "file": "valdris/NPCs/Master Craft-Wright Aldric Ironhand.md",
+          "section": "Current Situation"
+        },
+        {
+          "en": "He secretly studies 'transcendent works' that sometimes exceed Architect capabilities and trains select apprentices in them.",
+          "zh": "他暗中研究有时超过建造者能力的「超越之作」，并在选定的学徒中传授相关技法。",
+          "file": "valdris/NPCs/Master Craft-Wright Aldric Ironhand.md",
+          "section": "The Hidden Truth"
+        },
+        {
+          "en": "His rivals include Korvan Brasshand, Lady Aurelia Brass-Heart and the Tinker-Priest craftsman Tobias Gearwright.",
+          "zh": "他的对手包括科尔万·黄铜手、奥蕾莉娅·黄铜之心，以及修补祭司工匠托拜厄斯·齿轮。",
+          "file": "valdris/NPCs/Master Craft-Wright Aldric Ironhand.md",
+          "section": "Rivals"
+        },
+        {
+          "en": "Gear-Wright Guild members may not use guild positions for political advantage.",
+          "zh": "齿轮匠行会的会员不得利用会职谋取政治利益。",
+          "file": "valdris/Factions & Organizations/Gear-Wright Guilds.md",
+          "section": "Membership Requirements"
+        }
+      ],
+      "pending": [
+        "This file calls Aldric the leader of the Gear-Wright Guild. The Gear-Wright Guilds file lists five Grandmasters, none of them Aldric.",
+        "This file mentions a Stone-Wright Guild led by Vera Steadyhammer. No such guild appears in the Gear-Wright Guilds file.",
+        "Aldric is listed as an advocate for the Ruin-Shunner Republics while leading a guild whose rules bar using guild posts for politics. His file does not address this."
+      ]
+    },
+    {
+      "id": "zara-windstrider",
+      "type": "person",
+      "name": {
+        "en": "Zara Windstrider",
+        "zh": "扎拉·风行者"
+      },
+      "summary": {
+        "en": "A senior member of the Council of Pathfinders who maps routes through awakening ruins, mediates between factions and quietly tracks a pattern she fears is larger than anyone knows.",
+        "zh": "探路者议会的资深成员，负责测绘穿越觉醒遗迹的路线，在各派之间调停，并暗中追踪一种她担心远超任何人所知的规律。"
+      },
+      "body": {
+        "en": "### Background\n\nZara Windstrider was born to a Wanderer mother and an elven father in a caravan on the Northern Trade Routes. She grew up learning terrain, weather and people from childhood. She began pathfinder training at twelve under the route-mapper Gareth Stormwind and earned full Pathfinder status by twenty-five. She joined the Council of Pathfinders at forty-two, after mapping the Spiral Routes around several awakening ruins.\n\n### Role\n\nShe is one of the Council's senior members and coordinates route planning across the wanderer network. She travels in circuits of about two weeks between major settlements and keeps detailed journals. She is now the Confederation's leading authority on the hazards of the Awakening, and a sought-after mediator in disputes between settlements. She favours adaptation over domination and wants wanderers to trade with every faction without being controlled by any of them.\n\n### The Awakening\n\nShe has seen more awakening ruins than almost anyone, and she believes the factions are reacting to symptoms rather than grasping the full scope of change. She has an instinctive sense of the direction of major ruins, which her file calls compass syndrome, and it grows stronger when they behave unusually. She privately maps patterns that she thinks point to a coordinated sequence leading toward a continental convergence. Only her mentor, the Council's eldest, knows of this work.\n\n### Relations\n\nShe is allied with Captain Marcus Riverstone and the diplomat Sienna Bridgewalker. Border officers of the Ruin-Holder kingdoms restrict wanderer access to traditional routes, and General Sarah Stormwind of the Ruin-Shunner Republics regards wanderers as a security threat. She works with the Tinker-Priest leader Korvan Brasshand, whose information is valuable though his research sometimes clashes with wanderer interests. She trades intelligence with those who share it in return, and asks for help protecting wanderer interests.",
+        "zh": "### 背景\n\n扎拉·风行者（Zara Windstrider）出生于北方商路上的一支商队，母亲是漫游者，父亲是精灵。她从小便学习辨认地形、天气与人。十二岁起，她在路线测绘师加雷思·风暴（Gareth Stormwind）门下接受探路者训练，二十五岁取得正式探路者身份。在测绘数处觉醒遗迹周边的「螺旋路线」之后，她四十二岁时加入探路者议会。\n\n### 职责\n\n她是议会的资深成员，负责协调整个漫游者网络的路线规划。她大约每两周在主要定居点之间巡回一次，并保存详细的旅行日志。她如今是联邦在觉醒危险方面的主要权威，也是定居点之间纠纷中炙手可热的调停人。她主张适应而非支配，希望漫游者能与各派贸易，又不受任何一派控制。\n\n### 觉醒\n\n她见过的觉醒遗迹比几乎任何人都多，她相信各派都在应对表象，而未能把握变化的全貌。她对主要遗迹的方向有一种本能的感知，档案称之为「罗盘综合征」，遗迹行为反常时，这种感知便会加强。她私下绘制出一些规律，她认为这些规律指向一个通往大陆性「汇聚」的协同序列。只有她的导师，即议会中资历最老的成员，知道这项工作。\n\n### 关系\n\n她与商队领袖马库斯·河石（Marcus Riverstone）以及外交官希耶娜·桥行者（Sienna Bridgewalker）结盟。遗迹守护王国的边境军官限制漫游者使用传统路线，拒遗迹共和国的萨拉·风暴将军（General Sarah Stormwind）则把漫游者视为安全威胁。她与修补祭司的领袖科尔万·黄铜手（Korvan Brasshand）合作，后者的情报很有价值，尽管其研究有时与漫游者的利益相冲突。她与愿意交换情报的人交易，并请求协助保护漫游者的利益。"
+      },
+      "related": [
+        "council-of-pathfinders",
+        "wanderer-confederations",
+        "ruin-holder-kingdoms",
+        "ruin-shunner-republics",
+        "tinker-priests",
+        "walking-gardens-of-yssandra"
+      ],
+      "sources": [
+        {
+          "file": "valdris/NPCs/Pathfinder Zara Windstrider.md"
+        },
+        {
+          "file": "valdris/Factions & Organizations/Council of Pathfinders.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Zara was born in a caravan on the Northern Trade Routes and began pathfinder training at twelve.",
+          "zh": "扎拉出生于北方商路上的一支商队，十二岁开始接受探路者训练。",
+          "file": "valdris/NPCs/Pathfinder Zara Windstrider.md",
+          "section": "History"
+        },
+        {
+          "en": "She joined the Council of Pathfinders at forty-two after mapping routes around awakening ruins.",
+          "zh": "她在测绘觉醒遗迹周边路线之后，四十二岁加入探路者议会。",
+          "file": "valdris/NPCs/Pathfinder Zara Windstrider.md",
+          "section": "History"
+        },
+        {
+          "en": "She coordinates route planning across the wanderer network on circuits of about two weeks.",
+          "zh": "她以约两周一次的巡回，协调漫游者网络的路线规划。",
+          "file": "valdris/NPCs/Pathfinder Zara Windstrider.md",
+          "section": "Current Situation"
+        },
+        {
+          "en": "She privately maps a possible coordinated sequence of awakening, known only to her mentor.",
+          "zh": "她私下绘制一种可能协同的觉醒序列，只有她的导师知道。",
+          "file": "valdris/NPCs/Pathfinder Zara Windstrider.md",
+          "section": "The Hidden Truth"
+        },
+        {
+          "en": "Ruin-Holder border officers and Ruin-Shunner military leaders are rivals who restrict or view wanderers as a threat.",
+          "zh": "遗迹守护王国的边境军官与拒遗迹共和国的军事领袖是对手，他们限制漫游者或视其为威胁。",
+          "file": "valdris/NPCs/Pathfinder Zara Windstrider.md",
+          "section": "Rivals"
+        }
+      ],
+      "pending": [
+        "This file names Master Pathfinder Elena Starwatcher as the Council's eldest member and Zara's mentor. The Council of Pathfinders file does not list her.",
+        "This file says Zara joined the Council at forty-two. The Council of Pathfinders file describes the Council's membership in general terms and does not give an age for joining."
+      ]
+    },
+    {
+      "id": "harmony-brightbell",
+      "type": "person",
+      "name": {
+        "en": "Harmony Brightbell",
+        "zh": "哈默尼·亮铃"
+      },
+      "summary": {
+        "en": "A mobile healer and founder of the Order of the Sacred Balance, who treats people of every faction and preaches cooperation as the Recent Awakening unfolds.",
+        "zh": "一位流动的治疗者，神圣平衡修会（Order of the Sacred Balance）的创立者，在近期觉醒展开之际为各派民众治疗，并宣扬合作。"
+      },
+      "body": {
+        "en": "### Background\n\nHarmony Brightbell grew up in a small farming community on the border between the Ruin-Holder kingdoms and the Ruin-Shunner Republics. Repeated raids from both sides, which left her village caught between rival claims, shaped her commitment to peace. Local healers noticed her sensitivity and her gift for treating others. At eighteen, after a vision during meditation near ruins older than the Architects themselves, she founded the Order of the Sacred Balance, which seeks a world in which different peoples work together.\n\n### Ministry\n\nShe runs a mobile ministry that moves between settlements of every faction, offering medical care, spiritual counsel and conflict mediation. Her healing is open to anyone, whatever their allegiance or ability to pay. She is known for 'harmony services' at which Tinker-Priests, Ruin-Shunners and wanderers worship together. Since the Awakening, the ministry has added counselling for people struggling with its psychological and spiritual effects.\n\n### Beliefs\n\nShe sees the Awakening as a test of spiritual maturity: whether people can respond with cooperation rather than fear and rivalry. She describes hearing a 'great song' that seems to come from all the ruins at once, and she is unsure whether it calls for transformation, judgment or something beyond present understanding. Her healing has grown stronger, and she sometimes has visions while treating people. Her closest follower, Brother Marcus Gentleheart, has noticed that her healing works best near ruins, a link her file suggests may reflect a connection with whatever drives the awakening.\n\n### Relations\n\nHer allies include Mother Superior Agnes Kindwind, who gives her theological standing, and the physician Doctor Elena Mender. Her rivals include High Priest Cornelius Stormwind, who sees her cross-faction approach as compromise, and Inquisitor Sarah Truthseeker of the Silence-Keepers, who suspects her abilities are Architect contamination. Bishop Marcus Goldenheart of the Ruin-Holder kingdoms opposes her influence in noble territories. The Tinker-Priest leader Korvan Brasshand respects her humanitarian work but questions her theological independence. She asks for escorts to reach isolated communities and for protection on pilgrimages.",
+        "zh": "### 背景\n\n哈默尼·亮铃（Harmony Brightbell）在遗迹守护王国与拒遗迹共和国交界处的一个小农业社群中长大。两边反复的劫掠，使她的村庄夹在对立的主张之间，塑造了她对和平的坚持。当地的治疗者注意到她的敏感与治疗天赋。十八岁时，她在一处比建造者更古老的遗迹附近冥想，得到一个异象，于是创立了神圣平衡修会（Order of the Sacred Balance），致力于让不同民族共同生活在一个世界中。\n\n### 事工\n\n她经营一个流动的事工团体，在各派的定居点之间往返，提供医疗、心灵辅导与冲突调解。她的治疗对任何人开放，不论其立场或支付能力。她以「和谐礼拜」闻名，修补祭司、拒遗迹者与漫游者可以在礼拜中一同敬拜。觉醒以来，事工又增添了为饱受其心理与精神影响者提供的辅导。\n\n### 信念\n\n她把觉醒视为对精神成熟度的考验：人们能否以合作而非恐惧与敌对作出回应。她描述听到一种「大歌」，似乎同时来自所有遗迹，她不确定这是呼唤转变、审判，还是某种超出当下理解的东西。她的治疗能力日益增强，有时在为人治疗时会出现异象。她最亲近的追随者，弟兄马库斯·温心（Marcus Gentleheart），注意到她在遗迹附近治疗效果最好；档案认为，这一关联可能反映了她与驱动觉醒之物的某种联系。\n\n### 关系\n\n她的盟友包括赋予她神学地位的大修女院长艾格尼丝·启风（Mother Superior Agnes Kindwind），以及医生伊莱娜·门德尔（Doctor Elena Mender）。她的对手包括认为她的跨派主张是妥协的大祭司科尼利厄斯·风暴（High Priest Cornelius Stormwind），以及怀疑她的能力是建造者污染的守默者调查官萨拉·真探（Inquisitor Sarah Truthseeker）。遗迹守护王国的主教马库斯·金心（Bishop Marcus Goldenheart）反对她在贵族领地的影响力。修补祭司的领袖科尔万·黄铜手（Korvan Brasshand）尊重她的人道工作，却质疑她的神学独立性。她请求护送者带她前往偏远社群，并请求在朝圣途中获得保护。"
+      },
+      "related": [
+        "tinker-priests",
+        "silence-keepers",
+        "ruin-holder-kingdoms",
+        "ruin-shunner-republics",
+        "wanderer-confederations",
+        "millbrook"
+      ],
+      "sources": [
+        {
+          "file": "valdris/NPCs/Sister Harmony Brightbell.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Harmony was raised on the border between the Ruin-Holder kingdoms and the Ruin-Shunner Republics, where repeated raids shaped her commitment to peace.",
+          "zh": "哈默尼在遗迹守护王国与拒遗迹共和国的边界长大，那里反复的劫掠塑造了她对和平的坚持。",
+          "file": "valdris/NPCs/Sister Harmony Brightbell.md",
+          "section": "Background"
+        },
+        {
+          "en": "At eighteen she founded the Order of the Sacred Balance after a vision during meditation near ancient ruins.",
+          "zh": "十八岁时，她在古老遗迹附近冥想并得到异象后，创立了神圣平衡修会。",
+          "file": "valdris/NPCs/Sister Harmony Brightbell.md",
+          "section": "History"
+        },
+        {
+          "en": "Her ministry offers care regardless of faction or means and holds cross-faction harmony services.",
+          "zh": "她的事工不论派别与经济条件都提供照护，并举办跨派的和谐礼拜。",
+          "file": "valdris/NPCs/Sister Harmony Brightbell.md",
+          "section": "Public Persona"
+        },
+        {
+          "en": "She reads the Awakening as a test of spiritual maturity and reports hearing a 'great song' from the ruins.",
+          "zh": "她把觉醒解读为对精神成熟度的考验，并报告听到来自遗迹的「大歌」。",
+          "file": "valdris/NPCs/Sister Harmony Brightbell.md",
+          "section": "True Nature"
+        },
+        {
+          "en": "Silence-Keeper Inquisitor Sarah Truthseeker suspects her abilities are Architect contamination.",
+          "zh": "守默者调查官萨拉·真探怀疑她的能力是建造者污染。",
+          "file": "valdris/NPCs/Sister Harmony Brightbell.md",
+          "section": "Rivals"
+        }
+      ],
+      "pending": [
+        "The Order of the Sacred Balance appears only in this file. No other source mentions it."
+      ]
+    }
+  ]
+}

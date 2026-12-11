@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-11T08:00:53.484Z",
+ "preset": "mobile (default)",
+ "results": [
+  {
+   "page": "/",
+   "score": 1,
+   "lcpMs": 751,
+   "fcpMs": 751,
+   "tbtMs": 0,
+   "cls": 0,
+   "bytes": 69613
+  },
+  {
+   "page": "/valdris",
+   "score": 1,
+   "lcpMs": 1501,
+   "fcpMs": 751,
+   "tbtMs": 0,
+   "cls": 0,
+   "bytes": 98579
+  },
+  {
+   "page": "/valdris/map",
+   "score": 1,
+   "lcpMs": 751,
+   "fcpMs": 751,
+   "tbtMs": 54,
+   "cls": 0,
+   "bytes": 158058
+  },
+  {
+   "page": "/grayshore/map",
+   "score": 0.99,
+   "lcpMs": 1956,
+   "fcpMs": 751,
+   "tbtMs": 42,
+   "cls": 0,
+   "bytes": 117856
+  },
+  {
+   "page": "/valdris/entries/grimhaven",
+   "score": 0.99,
+   "lcpMs": 2105,
+   "fcpMs": 751,
+   "tbtMs": 0,
+   "cls": 0,
+   "bytes": 124350
+  },
+  {
+   "page": "/elegor/timeline",
+   "score": 1,
+   "lcpMs": 1802,
+   "fcpMs": 751,
+   "tbtMs": 0,
+   "cls": 0,
+   "bytes": 86754
+  }
+ ]
+}

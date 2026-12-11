@@ -1,0 +1,2048 @@
+{
+  "world": "valdris",
+  "entries": [
+    {
+      "id": "architects",
+      "type": "lore",
+      "name": {
+        "en": "The Architects",
+        "zh": "建造者"
+      },
+      "summary": {
+        "en": "The Architects were an ancient civilization whose machines, cities and crystal networks still shape Valdris. Their disappearance 847 years ago began the calendar people use today.",
+        "zh": "建造者是一个古老的文明，他们的机械、城市与晶体网络至今仍塑造着瓦尔德里斯。他们在847年前的消失，开启了人们如今使用的纪年。"
+      },
+      "body": {
+        "en": "### Who they were\n\nThe Architects were an ancient civilization whose technical and artistic work is still unmatched in Valdris. They built clockwork cities, crystal communication networks and devices that seem to blur the line between machine and mind. Many of their works keep running for centuries after they were left, which scholars still find hard to explain.\n\n### What remains\n\nTheir legacy includes Architect Ruins across the continent, technology woven into everyday life, and the largest open question in the recorded history of the land. Sources describe their engineering as resting on three ideas: harmonic resonance, perpetual motion, and a living integration of mind and matter. Their structures show strong geometric order, and their environments were managed and enriched rather than exploited.\n\n### The vanishing\n\nIn Year 0 After Silence every Architect disappeared at once, leaving no bodies or remains. Explanations range from a transcendence into their own technology, to a threat that drove them away, to a displacement in time, to a sacrifice that powers their machines. A more recent view holds that the Silence was a planned retreat, timed for a later return.\n\n### The open question\n\nThe Recent Awakening has made the old question urgent. Whether the Architects will return in bodily form, live on as consciousness inside their works, or never come back at all remains unanswered.",
+        "zh": "### 他们是谁\n\n建造者（Architects）是一个古老的文明，他们在技术与艺术上的成就，至今在瓦尔德里斯无人能及。他们建造了发条城市、水晶通信网络，以及那些仿佛模糊了机器与心智界限的装置。许多作品在他们离去之后仍能运转数百年，学者至今无法完全解释。\n\n### 留存之物\n\n他们的遗产包括遍布大陆的建造者遗迹、融入日常生活的技术，以及这片土地有记载历史中最大的未解之谜。史料把他们的工程归结为三个原则：谐振共鸣、永动运转，以及心智与物质的活态融合。他们的结构显示出严密的几何秩序，他们的环境是被管理与滋养的，而不是被掠夺。\n\n### 消失\n\n在寂静之后纪元的第0年，所有建造者在同一时刻消失，没有留下任何尸骸。解释五花八门：有人认为他们升华进了自己的技术，有人认为某种威胁迫使他们离去，有人认为他们在时间中迁移，也有人认为他们以自身献祭，为机器提供动力。较新的看法则认为，这场寂静是有计划的撤退，时机是为日后的回归而定的。\n\n### 未解之问\n\n近期觉醒让这个古老的问题变得迫切。建造者会以实体归来，还是以意识存在于他们的作品之中，抑或根本不再回来，至今没有答案。"
+      },
+      "related": [
+        "the-great-silence",
+        "architect-technology",
+        "the-recent-awakening",
+        "calendar-of-valdris"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Lore/Architect.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The Architects vanished from every location at the same moment 847 years ago, leaving no physical remains.",
+          "zh": "847年前，建造者在同一时刻从各地消失，没有留下任何实体遗骸。",
+          "file": "valdris/Lore/Architect.md",
+          "section": "The Great Silence: Their Mysterious Departure"
+        },
+        {
+          "en": "Scholars offer several competing theories, including transcendence, threat response, temporal exile, sacrifice and planned preparation.",
+          "zh": "学者提出了多种相互竞争的理论，包括升华、应对威胁、时间流放、献祭与计划性准备。",
+          "file": "valdris/Lore/Architect.md",
+          "section": "Theories About Their Departure"
+        },
+        {
+          "en": "The Architects are described as having built on three principles: harmonic resonance, perpetual motion and living integration.",
+          "zh": "据记载，建造者依循三项原则：谐振共鸣、永动运转与活态融合。",
+          "file": "valdris/Lore/Architect.md",
+          "section": "The Three Pillars of Architect Engineering"
+        },
+        {
+          "en": "The Recent Awakening is read either as a return of the Architects or as the next phase of an ancient plan.",
+          "zh": "近期觉醒被解读为建造者的回归，或是某项古老计划的下一阶段。",
+          "file": "valdris/Lore/Architect.md",
+          "section": "The Recent Awakening: Signs of Return"
+        }
+      ],
+      "pending": [
+        "Architect.md says the awakening began three months ago; the Timeline places the start of the awakening around 840 AS. See the-recent-awakening."
+      ]
+    },
+    {
+      "id": "the-great-silence",
+      "type": "lore",
+      "name": {
+        "en": "The Great Silence",
+        "zh": "大寂静"
+      },
+      "summary": {
+        "en": "The Great Silence was the simultaneous disappearance of the entire Architect civilization, and it is the starting point of Valdris's calendar. Eight centuries later no single explanation has been accepted.",
+        "zh": "大寂静是整个建造者文明的同时消失，也是瓦尔德里斯纪年的起点。八个世纪过去了，仍没有一种解释获得普遍接受。"
+      },
+      "body": {
+        "en": "### The event\n\nThe Great Silence is the most consequential and least explained event in the recorded history of Valdris. In Year 0 After Silence every Architect vanished at the same instant. Sites show abandonment at exactly the same moment across distant places, half-finished meals and construction left as they were, and no structural failure. Emergency and safety systems engaged on their own.\n\n### Immediate aftermath\n\nThe weather control and food systems stopped, and the first winter killed most of the survivors who had lived under Architect protection. Survivors learned to scavenge ruins, and early attempts to switch on devices caused many deaths. Three survival strategies emerged, and they later shaped the three political systems: the Ruin-Dwellers, the Ruin-Runners and the Ruin-Fearers.\n\n### Competing explanations\n\nNo accepted explanation exists. Tinker-Priests favour a transcendence in which the Architects merged with their technology. Silence-Keepers believe they left to face a threat and left their works as protection. Some scholars argue for a displacement in time, some mystics for a sacrifice that powers the machines, and a recent school for a planned retreat meant to end in return.\n\n### Legacy\n\nThe event created the three-system political structure, the artifact trade, and the pilgrimage economy around ruins. Its songs and rituals are still performed at commemorations.",
+        "zh": "### 事件本身\n\n大寂静是瓦尔德里斯有记载历史中影响最大、却最少被解释的事件。在寂静之后纪元的第0年，所有建造者在同一瞬间消失。各地遗址在同一时刻显示出被遗弃的痕迹，吃到一半的饭食、未完成的建造都保持原状，结构却没有任何损毁。应急与安全系统自行启动。\n\n### 直接的余波\n\n气候控制与食物系统停止运转，第一个冬天便让大多依赖建造者庇护的幸存者丧命。幸存者学会了在遗迹中拾荒，而早期尝试启动装置的行为造成了许多死亡。三种生存策略因此出现，日后又塑造了三种政治体系：遗迹居住者、遗迹奔走者与遗迹畏惧者。\n\n### 相互竞争的解释\n\n目前没有被普遍接受的解释。修补祭司（Tinker-Priests）偏向升华说，认为建造者与自己的技术融为一体；守寂者（Silence-Keepers）认为他们是为了应对威胁而离去，并把作品留下作为守护。部分学者主张时间迁移，部分神秘传统主张以自身献祭为机器供能，而较新的学派则认为这是一次有计划的撤退，预定会回归。\n\n### 遗产\n\n这一事件造就了三体系的政治结构、造物交易市场，以及围绕遗迹兴起的朝圣经济。相关的歌谣与仪式至今仍在纪念活动中演唱。"
+      },
+      "related": [
+        "architects",
+        "the-recent-awakening",
+        "architect-technology",
+        "dual-economy",
+        "social-hierarchy",
+        "calendar-of-valdris"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Lore/The Great Silence.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Every Architect vanished at the same instant in Year 0 After Silence, with no structural collapse at their sites.",
+          "zh": "在寂静之后纪元的第0年，所有建造者在同一瞬间消失，遗址没有出现结构崩塌。",
+          "file": "valdris/Lore/The Great Silence.md",
+          "section": "Overview: The Defining Moment of History"
+        },
+        {
+          "en": "Survivors split into three strategies, the Ruin-Dwellers, Ruin-Runners and Ruin-Fearers, which became the ancestors of the three political systems.",
+          "zh": "幸存者分化出三种策略，即遗迹居住者、遗迹奔走者与遗迹畏惧者，他们分别成为三种政治体系的祖先。",
+          "file": "valdris/Lore/The Great Silence.md",
+          "section": "The Birth of Specialization"
+        },
+        {
+          "en": "Tinker-Priests favour a transcendence explanation, while Silence-Keepers favour a threat-response explanation.",
+          "zh": "修补祭司倾向升华说，守寂者倾向应对威胁说。",
+          "file": "valdris/Lore/The Great Silence.md",
+          "section": "Theories About the Cause"
+        },
+        {
+          "en": "The Long Winter of 31-50 AS ended with a three-day awakening of Thymeris the Golden.",
+          "zh": "31至50 AS的漫长寒冬以金色的泰默里斯三天的短暂觉醒告终。",
+          "file": "valdris/Lore/The Great Silence.md",
+          "section": "The Long Winter Crisis (31-50 AS)"
+        }
+      ],
+      "pending": [
+        "The Great Silence.md says Thymeris the Golden sealed itself for 847 years, while the Timeline says it briefly activated its defenses in 261 AS and occasionally illuminated dark sectors in 601-700 AS.",
+        "The Great Silence.md dates the Silence to 847 years ago and calls the awakening three months old; the Timeline gives the awakening's start as 840 AS."
+      ]
+    },
+    {
+      "id": "the-recent-awakening",
+      "type": "lore",
+      "name": {
+        "en": "The Recent Awakening",
+        "zh": "近期觉醒"
+      },
+      "summary": {
+        "en": "The Recent Awakening is the reactivation of Architect ruins across Valdris, beginning with Thymeris the Golden in 847 AS. It is the first real change in Architect behaviour since the Great Silence.",
+        "zh": "近期觉醒是瓦尔德里斯各地建造者遗迹的重新启动，始于847 AS年的金色的泰默里斯。这是大寂静以来建造者行为的第一次真正改变。"
+      },
+      "body": {
+        "en": "### What began\n\nThe Recent Awakening started on the first day of the harvest in 847 AS, when Thymeris the Golden reactivated at dawn after eight centuries of sealed gates. Over the following weeks its secondary systems came online in order, the Singing Spires began to resonate with it, and minor ruins across the kingdoms started to glow and hum.\n\n### How it spread\n\nThe Walking Gardens of Yss'andra picked up speed and began steering for the first time in recorded history. Minor ruins then started to act in coordinated patterns, forming communication chains across the continent. Small clockwork constructs, roughly the size of house cats, began leaving the ruins to gather information. Environmental effects followed, with changed weather near active sites and new mineral formations.\n\n### Why it matters\n\nScholars describe the awakening as directed rather than random. Systems prioritise, establish communication, then bring secondary sites online. They adapt to local needs and to the politics that have grown up since the Silence. Some read it as a planned sequence, others as a malfunction or an external control.\n\n### Political effects\n\nEach political system has responded differently. Ruin-Holder Kingdoms scramble to secure sites, Wanderer Confederations read it as the sign of a great journey, and Ruin-Shunner Republics fear it and debate whether to flee or to shut the ruins down.",
+        "zh": "### 开始的时刻\n\n近期觉醒始于847 AS年收获之日的第一天。在八个世纪的封闭之后，金色的泰默里斯在黎明时分重新启动，大门依次开启。随后的几周里，它的次级系统按顺序上线，歌唱尖塔开始与它共振，各王国境内的小型遗迹也开始发光、发出嗡鸣。\n\n### 如何蔓延\n\n伊桑德拉行走花园（Walking Gardens of Yss'andra）加快了移动速度，并有史以来第一次主动调整方向。随后，小型遗迹开始以协调的方式行动，在大陆各地形成通信链路。与房猫差不多大小的小型发条造物开始离开遗迹，四处搜集信息。随之而来的是环境变化：活跃遗址附近的天气改变，矿物也出现了新的结构。\n\n### 为何重要\n\n学者认为这场觉醒是有指向的，而非随机发生。系统会先排定优先顺序、建立通信，再逐步启动次级遗址；它们会适应当地的需要，也会适应寂静之后形成的政治格局。有人把它看作既定的程序，有人认为这是故障，也有人怀疑是外部在操控。\n\n### 政治影响\n\n三种政治体系的反应各不相同。遗迹持有者王国忙于争夺新启动的遗址；漫游者联盟将其视为伟大旅程的征兆；避遗迹共和国则心怀恐惧，争论应当迁离、藏匿，还是彻底关闭遗迹。"
+      },
+      "related": [
+        "architects",
+        "the-great-silence",
+        "architect-technology",
+        "architect-technology-overview",
+        "navigation-and-lighthouses",
+        "mechanical-constructs",
+        "dual-economy"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Lore/The Recent Awakening.md"
+        },
+        {
+          "file": "valdris/Timeline.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The awakening began on the First Day of Harvest, 847 AS, when Thymeris the Golden reactivated at dawn.",
+          "zh": "觉醒始于847 AS年收获之日的第一天，金色的泰默里斯在黎明时重新启动。",
+          "file": "valdris/Lore/The Recent Awakening.md",
+          "section": "Timeline of the Awakening"
+        },
+        {
+          "en": "Walking Gardens of Yss'andra began making course corrections for the first time in recorded history during the second month.",
+          "zh": "在第二个月，伊桑德拉行走花园首次有史以来开始主动修正航向。",
+          "file": "valdris/Lore/The Recent Awakening.md",
+          "section": "Month Two: The Spreading Song"
+        },
+        {
+          "en": "Wanderer Constructs, roughly cat-sized, began leaving ruins to gather information.",
+          "zh": "约猫咪大小的漫游者造物开始离开遗迹，搜集信息。",
+          "file": "valdris/Lore/The Recent Awakening.md",
+          "section": "Construct Emergence"
+        },
+        {
+          "en": "The awakening is described as following a pre-planned protocol rather than random malfunction.",
+          "zh": "觉醒被描述为遵循预先规划的程序，而非随机故障。",
+          "file": "valdris/Lore/The Recent Awakening.md",
+          "section": "The Unprecedented Nature"
+        }
+      ],
+      "pending": [
+        "The Recent Awakening.md dates the start to the First Day of Harvest, 847 AS, and says it began three months ago. The Timeline dates the start to around 840 AS, with the Night of Amber Dreams in 842 AS.",
+        "The Timeline says Thymeris 'occasionally illuminates' dark sectors in 601-700 AS and was activated at the Battle of Amber Light in 261 AS, while the Great Silence file says it was sealed for 847 years."
+      ]
+    },
+    {
+      "id": "magic-in-valdris",
+      "type": "lore",
+      "name": {
+        "en": "Magic in Valdris",
+        "zh": "瓦尔德里斯的魔法"
+      },
+      "summary": {
+        "en": "Magic in Valdris has traditional arcane and divine forms, and it behaves differently near Architect sites. Schools disagree about whether magic came before the Architects or grew out of their technology.",
+        "zh": "瓦尔德里斯的魔法既有传统的奥术与神术，在建造者遗址附近又会表现出不同的行为。各学派对魔法是先于建造者存在，还是源自其技术，看法并不一致。"
+      },
+      "body": {
+        "en": "### Two mysteries\n\nIn Valdris the manipulation of reality takes two forms. One is traditional arcane and divine magic, known long before the Architects. The other is the technology of the Architects. Local thinkers do not treat these as separate things. They see the same underlying forces expressed in different ways.\n\n### Magic near ruins\n\nTinker-Priests call the most striking effect Resonance. Spells near active Architect sites can pulse with nearby machines or snap into geometric shapes, and some casters report precision at the cost of flexibility. Some chambers amplify spells, while Dampening Corridors make spellcasting almost impossible. Where magic and technology mix, results become unpredictable.\n\n### Faiths and ruins\n\nFaiths disagree about the Architects. One sees divine magic as the gods' own technology, another sees it as a living force that the Architects tried to cage, and a third holds that the gods gave both magic and machinery to mortals at different times. Certain temples and springs keep a deliberate distance from Architect influence.\n\n### Recent changes\n\nSince the awakening, practitioners speak of a general rise in magical potency, and new fruits from the Walking Gardens are said to grant brief abilities. Some common people have discovered Bridge-Worker talents in the awakening, and researchers are documenting who gains them and why.",
+        "zh": "### 两种奥秘\n\n在瓦尔德里斯，对现实的操控有两种形式。一种是传统的奥术与神术，早在建造者出现之前就已存在；另一种是建造者的技术。当地的思想者不把它们当作两种不相干的东西，而是认为同一种底层力量以不同方式显现。\n\n### 遗迹附近的魔法\n\n修补祭司把最显著的现象称为共鸣（Resonance）。在活跃的建造者遗址附近，法术可能随着附近机械的节奏跳动，或凝结成几何图形；一些施法者报告说，法术变得更精确，却也更缺乏弹性。某些厅室会放大法术，而抑制走廊几乎让施法变得不可能。魔法与技术相互交融之处，结果难以预料。\n\n### 信仰与遗迹\n\n各派信仰对建造者的看法不一。一派把神术看作神明自己的技术，另一派认为神术是建造者试图囚禁的活力，第三派认为神明在不同时期把魔法与机械都赐给了凡人。某些神殿和泉水刻意与建造者的影响保持距离。\n\n### 近期变化\n\n觉醒以来，施法者普遍说魔法的效力有所提升；据说伊桑德拉行走花园结出的新果实能带来短暂的能力。一些没有受过训练的普通人在觉醒中发现了桥接者的天赋，研究者正在记录谁会获得这种能力，以及原因。"
+      },
+      "related": [
+        "architect-technology",
+        "architects",
+        "the-recent-awakening",
+        "social-hierarchy",
+        "architect-technology-overview"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Lore/Magic in Valdris.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Tinker-Priests describe a Resonance effect in which traditional spells behave differently near active Architect sites.",
+          "zh": "修补祭司描述了一种共鸣效应，即在活跃的建造者遗址附近，传统法术的表现会不同。",
+          "file": "valdris/Lore/Magic in Valdris.md",
+          "section": "The Resonance Effect"
+        },
+        {
+          "en": "Mages report that spells can become more precise but less flexible near Architect sites.",
+          "zh": "法师报告说，在建造者遗址附近，法术可能变得更精确，但也更缺乏弹性。",
+          "file": "valdris/Lore/Magic in Valdris.md",
+          "section": "The Resonance Effect"
+        },
+        {
+          "en": "Bridge-Workers are spellcasters who learned to interface directly with Architect technology.",
+          "zh": "桥接者是学会直接与建造者技术对接的施法者。",
+          "file": "valdris/Lore/Magic in Valdris.md",
+          "section": "The Bridge-Workers"
+        },
+        {
+          "en": "Faiths differ on whether divine magic is a gods' technology, a living force, or a mix granted to mortals.",
+          "zh": "各信仰对神术的看法不同：有的视其为神明的技术，有的视其为活力，有的视其为神明赐予的混合之物。",
+          "file": "valdris/Lore/Magic in Valdris.md",
+          "section": "Divine Magic and Religious Traditions"
+        }
+      ],
+      "pending": []
+    },
+    {
+      "id": "architect-technology",
+      "type": "lore",
+      "name": {
+        "en": "Architect Technology",
+        "zh": "建造者技术"
+      },
+      "summary": {
+        "en": "Architect technology is a mix of mechanism, resonance and something that seems to think, and it is found in almost every part of daily life. Its workings are only partly understood.",
+        "zh": "建造者技术是机械、共鸣与某种似乎会思考的东西的混合体，几乎渗透日常生活的每个角落。人们对其运作方式只有部分理解。"
+      },
+      "body": {
+        "en": "### What is known\n\nScholars have catalogued thousands of Architect devices, and understanding remains partial. Tinker-Priests use a five-tier scheme: passive mechanisms, responsive systems, interactive constructs, autonomous entities and transcendent mechanisms. The top tier includes the Great Silence itself, which is theorised to be a technology.\n\n### Common artifacts\n\nHarmonic crystals are the most common artifacts. They store and transmit energy, resonate at set frequencies, link into networks, and cannot be made, only salvaged. Clockwork mechanisms keep running with no visible power source, and living metal can repair itself, adapt its form and sometimes seem to remember earlier shapes.\n\n### Daily uses\n\nIn farming, harvest guardians protect crops and harmonic frequencies are said to promote growth. In harbour towns, the lighthouses and never-rust hull alloys support shipping. In cities, self-maintaining water systems and fuel-free lamps are common. Healing chambers and diagnostic crystals exist but are rare and sometimes dangerous.\n\n### Forbidden and dangerous technology\n\nDevices that act on the mind are considered Forbidden Technology, and possession can mean exile or death. Reality anchors and weapons are mostly destroyed or sealed. Since the awakening many older restrictions are hard to enforce, because ruins now activate systems without any human input.\n\n### Schools of thought\n\nMechanists look for physical laws, Harmonists study resonance, Catastrophists warn against full activation, and Synthesists seek a unified view. The core questions remain the power source, whether the ruins are aware, and whether the Architects will return.",
+        "zh": "### 已知的部分\n\n学者已经编目了数千件建造者装置，但认识仍然有限。修补祭司采用五级分类：被动机械、响应系统、交互式造物、自主实体以及超越性机制。最高一级包括大寂静本身，理论上被视为一种技术。\n\n### 常见器物\n\n谐振晶体是最常见的器物。它能储存与传递能量，在固定频率上共振，可以相互连接成网络，而且无法人工制造，只能回收再利用。发条机构在看不到动力来源的情况下持续运转；活金属能够自我修复、改变形状，有时似乎还会记住先前的形态。\n\n### 日常用途\n\n在农业中，收获守卫保护庄稼，据说和谐频率能促进作物生长。在港口城镇，灯塔与永不生锈的船体合金支撑着航运。在城市里，自我维护的供水系统和无需燃料的灯具很常见。治疗舱与诊断晶体也存在，但稀少，而且有时危险。\n\n### 禁忌与危险的技术\n\n作用于心智的装置被视为禁忌技术，持有者可能被流放或处死。力场锚与武器大多已被毁坏或封存。觉醒之后，许多旧有的限制难以执行，因为遗迹现在无需任何人的输入便会启动系统。\n\n### 学派\n\n机械派寻找物理定律，共鸣派研究谐振，警示派反对完全激活，综合派则寻求统一的理解。核心问题依然是：动力从何而来，遗迹是否有意识，建造者是否会回归。"
+      },
+      "related": [
+        "architects",
+        "architect-technology-overview",
+        "architect-materials",
+        "mechanical-constructs",
+        "navigation-and-lighthouses",
+        "gear-wright-profession",
+        "the-recent-awakening"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Lore/Architect Technology.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Tinker-Priests classify Architect devices into five tiers, from passive mechanisms to transcendent mechanisms.",
+          "zh": "修补祭司把建造者装置分为五个等级，从被动机械直到超越性机制。",
+          "file": "valdris/Lore/Architect Technology.md",
+          "section": "Classification Systems"
+        },
+        {
+          "en": "Harmonic crystals cannot be crafted and can only be salvaged and repurposed.",
+          "zh": "谐振晶体无法人工制造，只能回收再利用。",
+          "file": "valdris/Lore/Architect Technology.md",
+          "section": "Harmonic Crystals"
+        },
+        {
+          "en": "Devices that interface with consciousness are declared Forbidden Technology by the Tinker-Priests.",
+          "zh": "修补祭司把作用于意识的装置宣布为禁忌技术。",
+          "file": "valdris/Lore/Architect Technology.md",
+          "section": "The Consciousness Machines"
+        },
+        {
+          "en": "Since the awakening, ruins activate systems without human input, so many restrictions are hard to enforce.",
+          "zh": "觉醒以来，遗迹无需人工输入即可启动系统，因此许多限制难以执行。",
+          "file": "valdris/Lore/Architect Technology.md",
+          "section": "Recent Awakening Changes"
+        }
+      ],
+      "pending": [
+        "This entry uses the five-tier scheme in Lore/Architect Technology.md. Lore/Architect.md uses a four-tier scheme (I-IV) with different examples, and Technology/Architect Technology Overview.md has another five-tier scheme with different examples."
+      ]
+    },
+    {
+      "id": "social-hierarchy",
+      "type": "lore",
+      "name": {
+        "en": "Social Hierarchy",
+        "zh": "社会等级"
+      },
+      "summary": {
+        "en": "Social standing in Valdris depends on the political system, but the ability to understand and use Architect technology crosses every system as a mark of worth.",
+        "zh": "瓦尔德里斯的社会地位因政治体系而异，但理解并使用建造者技术的能力，则是跨越各体系的通用身份标志。"
+      },
+      "body": {
+        "en": "### A shared measure of worth\n\nEach Valdris society has its own ladder of rank, but they share a common measure: the ability to understand, activate and control Architect technology. A peasant who can wake an ancient device can earn more respect than a noble who cannot. Proximity to ruins also confers status, while distance from them often goes with hardship.\n\n### Ruin-Holder Kingdoms\n\nThe kingdoms have the most rigid order. Gear-Crowned monarchs rule through their Crown-Gears, Ruin-Lords control sites, Gear-Knights form a military aristocracy, and Clock-Wardens manage daily operations. Below them are mechanism workers, ruin-adjacent peasants and distant commoners. Merchant-Mechanists buy titles with artifacts and are often scorned by hereditary nobles.\n\n### Wanderer Confederations\n\nThe confederations order their society around movement and knowledge. Route-Singers keep the musical maps and hold the highest status, Caravan Masters lead trade expeditions, and Ruin-Whisperers who can awaken dormant systems are highly valued. Common Wanderers form the bulk of the population.\n\n### Ruin-Shunner Republics\n\nThe republics rank people by skill and contribution. Elected councillors serve limited terms, master crafters hold status through excellence, and guild members organise by trade. Free citizens vote, and provisional residents work toward citizenship.\n\n### Cross-system life\n\nPeople move between systems, though each move has costs. Tinker-Priests and Silence-Keepers command respect across all three, and independent mechanics sell their skills to any employer. Since the awakening, sudden affinity has allowed commoners to challenge established families.",
+        "zh": "### 共同的价值尺度\n\n瓦尔德里斯的每个社会都有自己的一套等级阶梯，但它们共享同一种衡量标准：理解、启动并掌控建造者技术的能力。一名能唤醒古老装置的农夫，可能比一名做不到这一点的贵族更受尊重。靠近遗迹本身也意味着地位，而远离遗迹往往伴随着艰辛。\n\n### 遗迹持有者王国\n\n各王国的等级最为严格。冠齿轮君主凭借冠齿轮统治，遗迹领主掌控遗址，齿轮骑士组成军事贵族，时钟守卫负责日常运作。在他们之下是机械工人、依附遗迹的农民以及远方的平民。商人型机械主（Merchant-Mechanists）用造物购买爵位，常被世袭贵族所鄙视。\n\n### 漫游者联盟\n\n联盟围绕迁移与知识组织社会。歌谣路人（Route-Singers）保存音乐地图，地位最高；商队首领负责组织贸易远行；能唤醒休眠系统的遗迹低语者也备受重视。普通漫游者构成了人口的大部分。\n\n### 避遗迹共和国\n\n共和国按技能与贡献排定人的高低。经选举产生的议员任期有限，资深工匠凭卓越技艺获得地位，行会成员按行业组织起来。自由公民享有投票权，临时居民则努力争取公民身份。\n\n### 跨体系的生活\n\n人们可以在体系之间迁移，但每次迁移都有代价。修补祭司与守寂者在三个体系中都受到尊重，独立机械师则把技能卖给任何雇主。觉醒以来，突然觉醒的天赋让平民有机会挑战既有的世家。"
+      },
+      "related": [
+        "architect-technology",
+        "the-recent-awakening",
+        "cultural-interactions",
+        "legal-and-justice-systems",
+        "dual-economy",
+        "education-and-knowledge"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Lore/Social Hierarchy.md"
+        },
+        {
+          "file": "valdris/Social Systems/Social Hierarchy Overview.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Architect affinity, the intuitive ability to work with Architect mechanisms, is treated as a status marker across all Valdris societies.",
+          "zh": "建造者亲和力，即直观操作建造者机械的能力，在瓦尔德里斯所有社会中都被视为一种身份标志。",
+          "file": "valdris/Lore/Social Hierarchy.md",
+          "section": "Universal Principles"
+        },
+        {
+          "en": "Ruin-Holder Kingdoms rank Gear-Crowned monarchs, Ruin-Lords and Gear-Knights above Clock-Wardens and common workers.",
+          "zh": "遗迹持有者王国把冠齿轮君主、遗迹领主与齿轮骑士排在时钟守卫与普通工人之上。",
+          "file": "valdris/Lore/Social Hierarchy.md",
+          "section": "Ruin-Holder Kingdoms: The Brass Hierarchy"
+        },
+        {
+          "en": "Wanderer Confederations give Route-Singers the highest status, because they preserve the musical maps for safe passage.",
+          "zh": "漫游者联盟把歌谣路人置于最高地位，因为他们保存着安全通行的音乐地图。",
+          "file": "valdris/Lore/Social Hierarchy.md",
+          "section": "The Navigation Elite"
+        },
+        {
+          "en": "Ruin-Shunner Republics organise status by elected office, master craft and guild membership rather than inherited rank.",
+          "zh": "避遗迹共和国以选举产生的职务、师傅级技艺与行会身份来排定地位，而非世袭等级。",
+          "file": "valdris/Lore/Social Hierarchy.md",
+          "section": "Ruin-Shunner Republics: The Merit Collective"
+        }
+      ],
+      "pending": [
+        "Social Systems/Social Hierarchy Overview.md is written as game mechanics with dice checks and bonuses; those rules are left out and only the in-world status descriptions are used here.",
+        "Social Hierarchy Overview.md is a mechanics document and repeats the Lore file's categories; the entry merges the two and keeps only the in-world descriptions."
+      ]
+    },
+    {
+      "id": "calendar-of-valdris",
+      "type": "lore",
+      "name": {
+        "en": "Calendar of Valdris",
+        "zh": "瓦尔德里斯的纪年"
+      },
+      "summary": {
+        "en": "Valdris counts its years After Silence, with Year 0 at the Great Silence. Scholars dispute whether earlier silences in the Architect ruins affect the count.",
+        "zh": "瓦尔德里斯以寂静之后（After Silence）计年，第0年即大寂静之时。学者对建造者遗迹中是否存在更早的寂静、进而是否影响纪年，仍有争论。"
+      },
+      "body": {
+        "en": "### The abbreviation\n\nYears are written with the abbreviation AS, which stands for After Silence. The sources use it in the same way throughout: the Great Silence is Year 0 After Silence, written 0 AS, and each later year is counted from it. Local speech also uses the phrase Silence-years for the standard calendar.\n\n### Year zero\n\nYear zero is the Great Silence, the moment when every Architect vanished. The Great Silence file says this made the modern calendar begin. Counting from that point, the present year is 847 AS, which means the Great Silence was 847 years earlier.\n\n### Dates as written\n\nThe Timeline writes dates in several forms. A single date appears as 127 AS, a span as 78-82 AS or Years 1-15 AS, a point within a span as By Year 150 AS, and seasons as Spring 847 AS or Summer 847 AS. The Recent Awakening file also gives a day and season, the First Day of Harvest in 847 AS.\n\n### Disputes\n\nSome scholars argue that Architect ruins contain evidence of several silences, so the current awakening might not be unique. Other sources give different dates for the same events, and the Thymeris Accord is dated in a different form, 4:173, which the sources do not explain.",
+        "zh": "### 缩写\n\n纪年写作AS，代表寂静之后（After Silence）。各份资料始终如一地使用它：大寂静是寂静之后的第0年，写作0 AS，之后的每一年都从这里开始计算。当地口语也把标准纪年称为寂静纪年（Silence-years）。\n\n### 第零年\n\n第零年就是大寂静，即所有建造者消失的那一刻。大寂静的资料称，现代纪年由此开始。从那一刻计算，如今是847 AS，也就是说大寂静发生在847年以前。\n\n### 日期的写法\n\n编年史的日期有多种写法。单一年份写作127 AS，跨度写作78-82 AS或Years 1-15 AS，跨度中的某一点写作By Year 150 AS，季节写作Spring 847 AS或Summer 847 AS。近期觉醒的资料还给出了日子与季节，即847 AS年收获之日的第一天。\n\n### 争议\n\n一些学者认为，建造者遗迹中有多次寂静的证据，因此当前的觉醒未必是独一无二的。另有资料对同一事件给出不同日期，而且瓦尔德里斯协定（Thymeris Accord）使用的是另一种写法，即4:173，资料并未解释。"
+      },
+      "related": [
+        "the-great-silence",
+        "architects",
+        "the-recent-awakening",
+        "languages-of-valdris"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Lore/The Great Silence.md"
+        },
+        {
+          "file": "valdris/Timeline.md"
+        },
+        {
+          "file": "valdris/Player Resources/Languages of Valdris.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The Great Silence file gives Year 0 After Silence (0 AS) as the starting point of the modern calendar.",
+          "zh": "大寂静资料把寂静之后的第0年（0 AS）作为现代纪年的起点。",
+          "file": "valdris/Lore/The Great Silence.md",
+          "section": "Overview: The Defining Moment of History"
+        },
+        {
+          "en": "The Languages file calls the standard calendar Silence-years, counted from the Great Silence.",
+          "zh": "语言资料把标准纪年称为寂静纪年，从大寂静开始计算。",
+          "file": "valdris/Player Resources/Languages of Valdris.md",
+          "section": "Time and Measurement"
+        },
+        {
+          "en": "The Timeline dates the present to Year 847 AS and gives the Recent Awakening as starting in 840 AS.",
+          "zh": "编年史把当前时间定为847 AS，并把近期觉醒的开始定为840 AS。",
+          "file": "valdris/Timeline.md",
+          "section": "The Recent Awakening (Years 840-847 AS)"
+        },
+        {
+          "en": "Scholars note a calendar problem: ruins may contain evidence of several silences, not just one.",
+          "zh": "学者指出纪年存在问题：遗迹中或许有多次寂静的证据，而不止一次。",
+          "file": "valdris/Timeline.md",
+          "section": "Scholarly Notes and Controversies"
+        }
+      ],
+      "pending": [
+        "Lore/Dual Economy.md dates the Thymeris Accord '4:173' in a form the source does not explain, so it is not converted to AS.",
+        "The Timeline and the Lore files give different start years for the awakening (840 AS against three months before 847 AS)."
+      ]
+    },
+    {
+      "id": "dual-economy",
+      "type": "economy",
+      "name": {
+        "en": "The Dual Economy",
+        "zh": "双重经济"
+      },
+      "summary": {
+        "en": "Valdris runs two economies side by side: a traditional system of precious-metal coins for everyday goods, and a market for Architect artifacts that is priced by function, rarity and authenticity.",
+        "zh": "瓦尔德里斯并行着两套经济：一套是用贵金属货币完成日常交易的传统体系，另一套是按功能、稀有度与真伪定价的建造者造物市场。"
+      },
+      "body": {
+        "en": "### Two economies\n\nThe traditional economy handles food, cloth, tools and livestock with precious-metal coins and barter. Alongside it runs the Architect economy, which trades relics from the vanished civilisation that can light cities, keep food fresh, or make hard work easy. Traditional merchants understand seasonal prices, but a harmonic crystal can leave them as lost as anyone.\n\n### Artifact grading\n\nAn Architect Exchange, established in major cities, grades artifacts so that trade can be ordered. Lower grades cover simple enchantments and sustained effects, higher grades cover strength amplifiers, healing accelerators and shield generators, and the rarest are site-specific keys and reality-altering devices. Valuation councils test function, rarity, condition, demand and risk before setting a price.\n\n### Trade and risk\n\nRoutes now include artifact corridors, mapped between ruins where construct activity is predictable. The Golden Circuit, the Singing Road, the Garden Path and the Wanderer's Web each carry different goods. Authentication is a constant concern, because forgers now produce convincing copies.\n\n### Power centres\n\nThe Thymeris Syndicate controls access to the richest source of relics. The Bridge-Worker Consortium sells repair and modification services. The Wanderer Trade Federation moves most artifacts between regions. Grimhaven hosts a gray market in which dangerous items change hands.\n\n### The awakening\n\nSince the awakening, salvage has become more dangerous, demand for defensive artifacts has risen sharply, and prices move quickly. The economy is shifting toward military-style salvage, and settlements are investing in Architect-based defences.",
+        "zh": "### 两种经济\n\n传统经济以贵金属货币与以物易物处理食物、布料、工具与牲畜。与之并行的是建造者经济，它交易那个消失文明留下的遗物，有的能照亮城市，有的能让食物长久保鲜，有的能让辛苦的劳作变得轻松。传统商人熟悉季节性的价格波动，但一块谐振晶体足以让他们像其他人一样迷失。\n\n### 造物分级\n\n在各大城市设立的建造者交易所，为造物制定了分级标准，使交易有章可循。低等级包括简单的附魔与持续效果，较高等级包括力量增幅器、治疗加速器与护盾发生器，最稀有的则是针对特定遗址的钥匙与能改变现实的装置。估价委员会在定价前，会检验其功能、稀有度、状态、需求与风险。\n\n### 贸易与风险\n\n如今的贸易路线中，有专门标注的造物走廊，它们连接着可预测建造者活动的遗迹之间。金色环线、歌唱之路、花园之路与漫游者网络各自运送不同的货物。鉴定始终是一个难题，因为伪造者已能制作出以假乱真的复制品。\n\n### 权力中心\n\n泰默里斯辛迪加（Thymeris Syndicate）掌控着最富裕造物来源的通道。桥接者联合会（Bridge-Worker Consortium）经营修理与改装服务。漫游者贸易联盟（Wanderer Trade Federation）运送了大部分跨地区的造物。格里姆黑文则有一个灰色市场，危险的物件在那里易手。\n\n### 觉醒的影响\n\n觉醒以来，寻宝变得更加危险，对防御型造物的需求急剧上升，价格波动也很快。经济正在转向类似军事行动的搜寻，各定居点则在投资基于建造者技术的防御设施。"
+      },
+      "related": [
+        "currency-and-banking",
+        "guild-economics",
+        "resource-distribution",
+        "trade-routes-and-networks",
+        "architect-technology",
+        "social-hierarchy",
+        "the-recent-awakening"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Lore/Dual Economy.md"
+        },
+        {
+          "file": "valdris/Economics & Trade/Dual Economy Overview.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The traditional economy uses precious-metal coins for everyday goods, while Architect artifacts form a parallel market.",
+          "zh": "传统经济以贵金属货币进行日常交易，建造者造物则构成一个并行的市场。",
+          "file": "valdris/Lore/Dual Economy.md",
+          "section": "The Traditional Economy"
+        },
+        {
+          "en": "The Architect Exchange grades artifacts for trade and the Valuation Council tests each item's function, rarity, condition, demand and risk.",
+          "zh": "建造者交易所为造物分级，估价委员会则检验每件物品的功能、稀有度、状态、需求与风险。",
+          "file": "valdris/Lore/Dual Economy.md",
+          "section": "Artifact Classification System"
+        },
+        {
+          "en": "The Dual Economy Overview describes a two-tier system with separate currency standards by region.",
+          "zh": "双重经济概述描述了一个双层体系，各地区使用各自的货币标准。",
+          "file": "valdris/Economics & Trade/Dual Economy Overview.md",
+          "section": "The Two-Tier System"
+        },
+        {
+          "en": "The awakening has raised demand for defensive artifacts and made authentication harder.",
+          "zh": "觉醒提高了对防御型造物的需求，也让鉴定变得更加困难。",
+          "file": "valdris/Economics & Trade/Dual Economy Overview.md",
+          "section": "The Awakening's Economic Impact"
+        }
+      ],
+      "pending": [
+        "Lore/Dual Economy.md grades artifacts I to X with 'Grade X' legendary items, while Economics & Trade/Dual Economy Overview.md and Currency & Banking.md use Grades I to V; the price ranges given for each grade also disagree.",
+        "Lore/Dual Economy.md lists copper penny, silver crown, gold sovereign and platinum royal, while the Overview and Currency & Banking give regional coins such as copper wheels, copper clips and gold lighthouses.",
+        "The Golden Circuit is described as starting at Thymeris the Golden in Lore/Dual Economy.md and the Overview, but as running Grimhaven, Thymeris, Heartland and back to Grimhaven in Trade Routes & Networks.md."
+      ]
+    },
+    {
+      "id": "currency-and-banking",
+      "type": "economy",
+      "name": {
+        "en": "Currency & Banking",
+        "zh": "货币与银行"
+      },
+      "summary": {
+        "en": "Each region of Valdris mints its own coins and sets its own exchange rates, and banks handle artifact-backed credit that changes with the awakening.",
+        "zh": "瓦尔德里斯各地区都铸造自己的货币并设定自己的汇率，银行则处理以造物为抵押的信贷，其价值随觉醒而变动。"
+      },
+      "body": {
+        "en": "### Regional coinage\n\nEach region mints its own coins. Grimhaven uses copper wheels, silver anchors, gold lighthouses and platinum beacons. The Heartland Crown uses copper clips, silver shields and gold crowns. The Wanderer Confederations use a trade script of copper paths, silver bridges and gold horizons, and the Ruin-Shunner Republics use copper hands, silver hammers and gold anvils. Exchange rates move with politics, route security and metal purity.\n\n### Anti-counterfeiting\n\nEach mint protects its coins differently. Grimhaven mixes harbour salt into the metal to leave a unique patina. The Heartland uses micro-engravings that need special tools, and the Wanderers keep their alloy recipes secret. The republics rely on democratic oversight of quality.\n\n### Banks\n\nTraditional banks include a maritime house in Grimhaven that handles currency exchange, trade financing and cargo insurance; an agricultural trust that lends against harvests; and a Wanderer-allied collective offering mobile banking. Specialist artifact banks authenticate relics, finance excavations and run research-only loans, sometimes using vaults inside Architect ruins.\n\n### Valuation\n\nArtifacts are valued on how well they work, how rare they are, how well they are understood, how much power they give and how well they fit with other devices. Authentication costs can reach a large share of an item's value. Contracts may include awakening clauses that adjust payment if an artifact's behaviour changes after sale.\n\n### Instability\n\nSince the awakening, the value of many artifacts has fallen or risen sharply, and banks have increased reserves, added awakening clauses and begun offering variable-rate loans.",
+        "zh": "### 地区货币\n\n各地区铸造自己的货币。格里姆黑文使用铜轮、银锚、金灯塔与白金信标。心脏地带王冠使用铜夹、银盾与金冠。漫游者联盟使用一套贸易钱文：铜路、银桥与金地平线。避遗迹共和国则使用铜手、银锤与金砧。汇率随政治局势、贸易路线安全与金属纯度而变动。\n\n### 防伪\n\n各铸币厂保护货币的方式各不相同。格里姆黑文在金属中掺入港口的盐，形成独特的锈色。心脏地带使用需要专门工具才能看清的微雕。漫游者则对合金配方严格保密。共和国依靠民主监督来确保质量一致。\n\n### 银行\n\n传统银行包括：格里姆黑文的一家海事商行，经营货币兑换、贸易融资与货物保险；一家农业信托，以收成作抵押放贷；以及一个与漫游者结盟的合作社，提供流动银行服务。专门经营造物的银行负责鉴定遗物、为发掘提供资金，并开办仅限研究用途的贷款，有时还使用建造者遗迹内部的金库。\n\n### 估值\n\n造物的估值取决于其运作的好坏、稀有程度、理解程度、所能提供的力量，以及与其他装置的配合程度。鉴定费用可能占物品价值的很大一部分。合同中可能包含觉醒条款，若造物在售出后表现发生变化，则据此调整付款。\n\n### 动荡\n\n觉醒以来，许多造物的价值大幅下跌或猛涨，银行因此增加了储备金、加入了觉醒条款，并开始提供浮动利率贷款。"
+      },
+      "related": [
+        "dual-economy",
+        "guild-economics",
+        "trade-routes-and-networks",
+        "resource-distribution",
+        "the-recent-awakening"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Economics & Trade/Currency & Banking.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Grimhaven, the Heartland Crown, the Wanderer Confederations and the Ruin-Shunner Republics each mint their own copper, silver and gold coins.",
+          "zh": "格里姆黑文、心脏地带王冠、漫游者联盟与避遗迹共和国各自铸造自己的铜、银、金币。",
+          "file": "valdris/Economics & Trade/Currency & Banking.md",
+          "section": "Regional Currency Systems"
+        },
+        {
+          "en": "Grimhaven mixes harbour salt into its metal to create a unique patina against counterfeiting.",
+          "zh": "格里姆黑文在金属中掺入港口的盐，形成独特的锈色，以防伪造。",
+          "file": "valdris/Economics & Trade/Currency & Banking.md",
+          "section": "Currency Security Features"
+        },
+        {
+          "en": "Authentication costs depend on the grade of the artifact and can add a large premium to the item's value.",
+          "zh": "鉴定费用取决于造物的等级，可能使物品价值大幅增加。",
+          "file": "valdris/Economics & Trade/Currency & Banking.md",
+          "section": "Valuation Methods"
+        },
+        {
+          "en": "Awakening clauses in contracts adjust payment if an artifact gains new capabilities after purchase.",
+          "zh": "合同中的觉醒条款，会在造物购入后获得新功能时调整付款。",
+          "file": "valdris/Economics & Trade/Currency & Banking.md",
+          "section": "Valuation Disputes"
+        }
+      ],
+      "pending": [
+        "The exchange rates in the Currency & Banking table (for example 1 Gold Lighthouse = 240 Copper Wheels) do not match the Overview's rule of thumb (silver anchor = 10 copper wheels; gold lighthouse = 20-25 silver anchors); both are recorded as the sources' figures and neither has been checked against the other."
+      ]
+    },
+    {
+      "id": "guild-economics",
+      "type": "economy",
+      "name": {
+        "en": "Guild Economics",
+        "zh": "行会经济"
+      },
+      "summary": {
+        "en": "Valdris guilds set standards, pricing and training across trades, and since the awakening some have split into traditional and Architect-enhanced divisions.",
+        "zh": "瓦尔德里斯的行会在各行业中制定标准、定价与培训，觉醒以来，部分行会分裂为传统部门与建造者强化部门。"
+      },
+      "body": {
+        "en": "### Organisation\n\nGuilds are among the most powerful economic bodies in Valdris. They have masters, journeymen and apprentices, and their governance mixes voting with hierarchy. Guild masters decide technical standards, and guilds bargain for contracts, pool insurance and provide mutual aid. Apprenticeships last three to seven years depending on the craft.\n\n### Traditional guilds\n\nThe main traditional guilds are the Gear-Wright Guilds, which make tools, weapons and architectural metalwork; the Builders Brotherhood for construction; Merchants United for trade standards; and the Weavers Circle for cloth. Their revenue comes from dues, training fees, certification and property rent.\n\n### Architect-enhanced guilds\n\nSome guilds have an enhanced division that uses Architect tools for precise work, and it has premium prices but depends on relics that can fail. The Brass Merchants Guild gatekeeps the high-value artifact market, and the Crystal Harmonics Collective maintains communication and navigation systems. Enhanced training adds years of study on devices and materials.\n\n### Rivalry and cooperation\n\nTraditional and enhanced guilds compete for the same customers and scarce materials. Inter-guild councils settle disputes, and guilds often cooperate with Tinker-Priests on questions of safe use.\n\n### The awakening\n\nThe awakening has created new roles, including awakening specialists and safety coordinators. Guilds have set up emergency protocols, shared knowledge and cross-training, while traditional members see their incomes fall relative to enhanced practitioners.",
+        "zh": "### 组织结构\n\n行会是瓦尔德里斯最有权势的经济团体之一。它们设有师傅、熟练工与学徒，治理方式结合了投票与等级制度。行会师傅决定技术标准；行会还为合同讨价还价，汇集保险，并提供互助。学徒期依手艺不同，持续三至七年。\n\n### 传统行会\n\n主要的传统行会包括：制作工具、武器与建筑金属件的齿轮匠行会；负责建造的建筑兄弟会；制定贸易标准的联合商会；以及负责布料的织工会。它们的收入来自会费、培训费、认证费与房产租金。\n\n### 建造者强化行会\n\n部分行会设有强化分部，使用建造者工具进行精密加工，价格高昂，但依赖可能失灵的遗物。黄铜商人行会把守高价值造物市场，晶体和鸣协会则负责维护通信与导航系统。强化培训要额外学习装置与材料的知识，耗时数年。\n\n### 竞争与合作\n\n传统行会与强化行会争夺相同的客户与稀缺材料。行会联席议会负责调解纠纷，各行会也常与修补祭司合作，商讨安全使用的问题。\n\n### 觉醒\n\n觉醒催生了新的职位，包括觉醒专员与安全协调员。行会已建立紧急应对程序、共享知识并开展交叉培训，而传统成员的收入相对于强化从业者则日益下降。"
+      },
+      "related": [
+        "dual-economy",
+        "gear-wright-profession",
+        "currency-and-banking",
+        "resource-distribution",
+        "social-hierarchy",
+        "the-recent-awakening"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Economics & Trade/Guild Economics.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Guild governance combines elected leadership with master-level authority over technical standards.",
+          "zh": "行会治理结合了选举产生的领导层与师傅级的技术标准权威。",
+          "file": "valdris/Economics & Trade/Guild Economics.md",
+          "section": "Guild Governance"
+        },
+        {
+          "en": "Apprenticeships last three to seven years depending on profession complexity.",
+          "zh": "学徒期根据职业复杂程度，持续三至七年。",
+          "file": "valdris/Economics & Trade/Guild Economics.md",
+          "section": "Traditional Training Systems"
+        },
+        {
+          "en": "The Brass Merchants Guild is described as a gatekeeper of high-value artifact markets.",
+          "zh": "黄铜商人行会被描述为高价值造物市场的守门人。",
+          "file": "valdris/Economics & Trade/Guild Economics.md",
+          "section": "Hybrid Professional Organizations"
+        },
+        {
+          "en": "Enhanced guild members face technology-dependent career risks, while traditional members see relative income decline.",
+          "zh": "强化行会成员面临依赖技术的职业风险，传统成员则相对收入下降。",
+          "file": "valdris/Economics & Trade/Guild Economics.md",
+          "section": "Labor Market Dynamics"
+        }
+      ],
+      "pending": [
+        "The Overview and Guild Economics file give membership counts (for example 15,000+ Gear-Wright Guild members) that are not sourced elsewhere; they are not repeated here."
+      ]
+    },
+    {
+      "id": "resource-distribution",
+      "type": "economy",
+      "name": {
+        "en": "Resource Distribution",
+        "zh": "资源分布"
+      },
+      "summary": {
+        "en": "Minerals, farmland and Architect materials are unevenly spread across Valdris, and proximity to ruins gives some regions an advantage that shapes political power.",
+        "zh": "矿产、耕地与建造者材料在瓦尔德里斯分布不均，靠近遗迹的地区因此占有优势，而这一优势又塑造着政治权力。"
+      },
+      "body": {
+        "en": "### Natural resources\n\nThe Heartlands have iron, copper, coal and stone, and grow grain on its plains. The Cerulean Coast has salt, tin, sand, limestone and pearls. The Wandering Reaches hold gold, platinum, gems and meteorite iron, and some of its crystals resonate with Architect technology. The Quiet Lands have clay, peat, timber, fresh water and medicinal plants.\n\n### Farming\n\nFarming differs by region. River valleys grow rice, coastal lowlands grow salt-tolerant grains, mountain terraces grow specialty grains, and the grassland supports cattle and sheep. Architect soil enhancers and weather moderators raise yields near active ruins, and the Walking Gardens influence seed varieties and planting cycles.\n\n### Architect materials\n\nLiving metals, harmonic crystals, precision gears and control matrices are found mostly near major ruins. Materials are ranked by how common they are, and the rarest are only accessible through cooperation with awakened systems. Tinker-Priests favour extraction methods that respect the ruins.\n\n### Political power\n\nThe Ruin-Holder Kingdoms control major material sources and state monopolies. The Wanderer Confederations use mobility to reach several sites and reduce dependence on any one. The Ruin-Shunner Republics seek independence from ruin materials.\n\n### Awakening changes\n\nDeep ruin sections have opened, yields have risen at some sites, and stored materials have begun to change properties. Old extraction methods have become dangerous, and prices and political alliances have shifted accordingly.",
+        "zh": "### 自然资源\n\n心脏地带拥有铁、铜、煤与石料矿藏，平原上种植谷物。蔚蓝海岸有盐、锡、沙、石灰石与珍珠。漫游之地蕴藏金、白金、宝石与陨铁，其中部分晶体会与建造者技术产生共鸣。静谧之地则有黏土、泥炭、木材、淡水与药草。\n\n### 农业\n\n各地区的农业各有不同。河谷种稻，沿海低地种耐盐谷物，山地梯田种特色谷物，草原则饲养牛羊。在活跃遗迹附近，建造者土壤改良器与气候调节装置能提高产量，而伊桑德拉行走花园还影响着种子品种与种植周期。\n\n### 建造者材料\n\n活金属、谐振晶体、精密齿轮与控制矩阵大多分布在大型遗迹附近。这些材料按稀缺程度分级，最稀有的只能通过与觉醒系统合作才能获得。修补祭司偏好尊重遗迹的开采方式。\n\n### 政治权力\n\n遗迹持有者王国掌控主要的材料来源并实行国家专营。漫游者联盟凭借机动性接触多个遗址，减少对任何单一来源的依赖。避遗迹共和国则寻求摆脱遗迹材料的依赖。\n\n### 觉醒带来的变化\n\n深层遗迹区域已经打开，部分遗址的产量有所上升，储存的材料也开始改变性质。旧有的开采方法变得危险，价格与政治联盟也随之调整。"
+      },
+      "related": [
+        "dual-economy",
+        "architect-materials",
+        "guild-economics",
+        "trade-routes-and-networks",
+        "the-recent-awakening"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Economics & Trade/Resource Distribution.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The Heartlands are described as having iron, copper, coal and stone deposits, with grain on the plains.",
+          "zh": "心脏地带被描述为拥有铁、铜、煤与石料矿藏，平原上产粮。",
+          "file": "valdris/Economics & Trade/Resource Distribution.md",
+          "section": "Mineral Wealth Distribution"
+        },
+        {
+          "en": "Architect materials are found mainly near major ruins and are ranked from common to legendary by availability.",
+          "zh": "建造者材料主要分布在大型遗迹附近，并按稀缺程度从常见到传奇分级。",
+          "file": "valdris/Economics & Trade/Resource Distribution.md",
+          "section": "Architect Material Economy"
+        },
+        {
+          "en": "The Ruin-Holder Kingdoms are described as controlling major Architect material sources.",
+          "zh": "遗迹持有者王国被描述为掌控着主要的建造者材料来源。",
+          "file": "valdris/Economics & Trade/Resource Distribution.md",
+          "section": "Resource-Based Political Power"
+        },
+        {
+          "en": "Old extraction methods have become dangerous since the awakening, and prices have become unstable.",
+          "zh": "觉醒以来，旧有的开采方法变得危险，价格也变得不稳定。",
+          "file": "valdris/Economics & Trade/Resource Distribution.md",
+          "section": "Awakening Resource Changes"
+        }
+      ],
+      "pending": []
+    },
+    {
+      "id": "trade-routes-and-networks",
+      "type": "economy",
+      "name": {
+        "en": "Trade Routes & Networks",
+        "zh": "贸易路线与网络"
+      },
+      "summary": {
+        "en": "Valdris trade follows named routes, from the Golden Circuit to the Wanderer's Web, and the lighthouse network has made sea trade safer and year-round.",
+        "zh": "瓦尔德里斯的贸易沿着有名字的路线展开，从金色环线到漫游者网络应有尽有，灯塔网络则让海上贸易更安全，全年可行。"
+      },
+      "body": {
+        "en": "### Route classes\n\nRoads are grouped as Crown Roads between capitals, Trade Highways, Merchant Paths and Danger Runs through active ruins. Merchant guilds rate them green, yellow, red or black for safety, and the ratings are revised quarterly.\n\n### Major corridors\n\nThe Golden Circuit links Grimhaven, the Thymeris trading post and the Heartland capital, and takes 45 to 60 days for a full circuit. The Singing Road follows the musical emanations of the Singing Spires and is shaped by the Tinker-Priests. The Garden Path moves with the Walking Gardens and changes each season. The Wanderer's Web is a set of routes between seasonal gathering sites that depend on clan markers and oral directions.\n\n### Sea trade\n\nThe lighthouse network has transformed sea travel. Ships can keep a steady course in poor weather, and merchants report large falls in shipping losses and delays since the lighthouses were brought into service. Grimhaven controls the main harbour. Deep-ocean expeditions recover artifacts from underwater ruins.\n\n### Disruption\n\nSince the awakening, caravans have arrived early or late for no clear reason, navigation instruments give impossible readings, and some traditional waypoints are no longer reachable. Merchant houses now invest in prediction and negotiate temporary access with rival systems.",
+        "zh": "### 路线等级\n\n道路分为：连接首都的王家大道、贸易干道、商路小径，以及穿越活跃遗迹的危险通道。商会以绿、黄、红、黑四色评定其安全等级，并每季度修订一次。\n\n### 主要通道\n\n金色环线连接格里姆黑文、泰默里斯贸易站与心脏地带首府，全程需要四十五至六十天。歌唱之路沿着歌唱尖塔的音波延伸，并受修补祭司的影响。花园之路随行走花园移动，每季都会改道。漫游者网络则由若干连接季节性聚集地的路线组成，依赖氏族标记与口耳相传的方向。\n\n### 海上贸易\n\n灯塔网络彻底改变了海路。恶劣天气下船只仍能保持稳定航向，商人报告说，自灯塔投入使用以来，航运损失与延误都大幅减少。格里姆黑文掌控着主要港口。深海探险则从海底遗迹中打捞造物。\n\n### 扰乱\n\n觉醒以来，商队无故提前或延误抵达，导航仪器给出不可能的读数，一些传统的中途站也无法到达。商行如今投资于预测服务，并与对立体系协商临时通行权。"
+      },
+      "related": [
+        "dual-economy",
+        "navigation-and-lighthouses",
+        "currency-and-banking",
+        "resource-distribution",
+        "the-recent-awakening"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Economics & Trade/Trade Routes & Networks.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Merchant guilds rate routes as green, yellow, red or black for safety, and update the ratings quarterly.",
+          "zh": "商人行会把路线按安全程度评为绿、黄、红或黑，并每季度更新。",
+          "file": "valdris/Economics & Trade/Trade Routes & Networks.md",
+          "section": "Route Classification System"
+        },
+        {
+          "en": "The Golden Circuit takes 45 to 60 days for a full circuit between Grimhaven, Thymeris and the Heartland capital.",
+          "zh": "金色环线连接格里姆黑文、泰默里斯与心脏地带首府，全程需45至60天。",
+          "file": "valdris/Economics & Trade/Trade Routes & Networks.md",
+          "section": "The Golden Circuit"
+        },
+        {
+          "en": "The lighthouse network is credited with a large reduction in shipping losses and navigation delays.",
+          "zh": "灯塔网络被认为大幅减少了航运损失与导航延误。",
+          "file": "valdris/Economics & Trade/Trade Routes & Networks.md",
+          "section": "Lighthouse Network Impact"
+        },
+        {
+          "en": "The awakening has caused caravans to arrive early or late and has made some waypoints inaccessible.",
+          "zh": "觉醒导致商队提前或延后抵达，部分中途据点也无法到达。",
+          "file": "valdris/Economics & Trade/Trade Routes & Networks.md",
+          "section": "Awakening Disruptions"
+        }
+      ],
+      "pending": [
+        "Trade Routes & Networks.md gives two different percentage reductions for lighthouse effects (40% in Lighthouse Network Impact under Maritime Commerce, 60% under Navigation Enhancement); the entry does not quote either figure.",
+        "The Golden Circuit runs in the opposite direction in this file (Grimhaven first) from the Dual Economy files (Thymeris first)."
+      ]
+    },
+    {
+      "id": "architect-technology-overview",
+      "type": "technology",
+      "name": {
+        "en": "Architect Technology Overview",
+        "zh": "建造者技术概览"
+      },
+      "summary": {
+        "en": "This overview sets out the three principles, five-tier classification, access rules and hazards that govern the handling of Architect technology in Valdris.",
+        "zh": "本概览梳理了瓦尔德里斯处理建造者技术时所依循的三项原则、五级分类、准入规则与危险类型。"
+      },
+      "body": {
+        "en": "### Three principles\n\nEvery Architect device works through specific frequencies, which carry information, power and commands. Its clockwork runs without an obvious power source, and some devices combine living integration with apparent awareness. Understanding resonance patterns is the key to safe use.\n\n### Tiers and access\n\nThe five tiers run from passive mechanisms to transcendent mechanisms. Tiers I and II are generally available and traded in common markets, and they need no permit. Tier III needs permits, local inspection and a Tinker-Priest blessing. Tiers IV and V are heavily regulated and require royal or religious authorisation.\n\n### Hazards\n\nHarmonic interference can cause disorientation and nausea, and overloads can release burns or paralysis. Some devices bend local time, and prolonged contact with living metal may integrate material into the body. Some systems are said to influence consciousness, which is treated with cleansing rituals.\n\n### Procedures\n\nBefore touching any device, a person should identify its tier, check local rules, assess whether it is active, and prepare protection. The guidance for malfunction is to stop, withdraw at least 100 metres, report to authorities, and avoid repairs without authorisation. Cascade failures call for evacuation and coordination with several temples.\n\n### Since the awakening\n\nMany restrictions are hard to enforce, because ruins now start systems without human input. Emergency protocols therefore focus on evacuation and containment rather than prevention.",
+        "zh": "### 三项原则\n\n每件建造者装置都通过特定频率运作，这些频率传递信息、能量与指令。它们的发条机构似乎没有明显的动力来源，有些装置还兼具活态融合与显而易见的感知能力。理解共鸣模式，是安全使用的关键。\n\n### 等级与准入\n\n五个等级从被动机械一直到超越性机制。第一、二级一般可供使用，在普通市场流通，无需许可。第三级需要许可、地方检查与修补祭司的祝福。第四、五级受到严格管制，须经王室或宗教授权。\n\n### 危险\n\n谐振干扰可能导致迷失方向与恶心，过载则可能释放灼伤或瘫痪。一些装置会扭曲局部时间，长时间接触活金属则可能让材料融入身体。据说某些系统会影响意识，相应地以净化仪式处理。\n\n### 操作程序\n\n在接触任何装置之前，应当先辨别其等级、核对当地规定、判断其是否处于运作状态，并做好防护准备。发生故障时的指引是：停止操作，至少撤离一百米，向有关当局报告，未经授权不得自行修理。连锁故障则需要疏散居民，并与多个寺庙协调。\n\n### 觉醒之后\n\n许多限制难以执行，因为遗迹如今无需人工输入即会启动系统。因此，应急程序侧重于疏散与围控，而非预防。"
+      },
+      "related": [
+        "architect-technology",
+        "architect-materials",
+        "mechanical-constructs",
+        "gear-wright-profession"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Technology/Architect Technology Overview.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Tier I and II devices are generally available to the public, while Tier III devices require permits and a Tinker-Priest blessing.",
+          "zh": "第一、二级装置一般向公众开放，第三级装置则需要许可与修补祭司的祝福。",
+          "file": "valdris/Technology/Architect Technology Overview.md",
+          "section": "Access Levels and Restrictions"
+        },
+        {
+          "en": "Tier IV and V devices are heavily regulated and require royal or religious authorisation.",
+          "zh": "第四、五级装置受到严格管制，需要王室或宗教授权。",
+          "file": "valdris/Technology/Architect Technology Overview.md",
+          "section": "Forbidden Technology"
+        },
+        {
+          "en": "The emergency protocol for a malfunction is to cease interaction and move at least 100 metres away.",
+          "zh": "故障的应急程序是停止操作，并至少撤离100米。",
+          "file": "valdris/Technology/Architect Technology Overview.md",
+          "section": "Emergency Protocols"
+        },
+        {
+          "en": "Since the awakening, ruins activate systems without human input, so emergency protocols focus on evacuation and containment.",
+          "zh": "觉醒以来，遗迹无需人工输入即可启动系统，因此应急程序侧重于疏散与围控。",
+          "file": "valdris/Technology/Architect Technology Overview.md",
+          "section": "The Awakening Exception"
+        }
+      ],
+      "pending": [
+        "This overview's five-tier scheme differs from the one in Lore/Architect Technology.md (see the architect-technology pending note)."
+      ]
+    },
+    {
+      "id": "architect-materials",
+      "type": "technology",
+      "name": {
+        "en": "Architect Materials",
+        "zh": "建造者材料"
+      },
+      "summary": {
+        "en": "Living metal and harmonic crystals are the main Architect materials, and they carry strict handling rules, a volatile market and, since the awakening, signs of their own behaviour.",
+        "zh": "活金属与谐振晶体是主要的建造者材料，它们有严格的处理规则、波动剧烈的市场，觉醒以来还显示出自身的行为迹象。"
+      },
+      "body": {
+        "en": "### Living metal\n\nLiving metal ranges in colour from silver to copper and is smooth when dormant and fluid when active. It heals minor damage within hours, adapts to stress, keeps records of earlier shapes, and responds to trained users. Its weight is about a fifth more than traditional metal.\n\n### Harmonic crystals\n\nHarmonic crystals are grouped into power, communication, sensory and manipulation types. Their formation takes months to centuries and cannot be reproduced with current knowledge, although Tinker-Priests keep crystal gardens with limited success. They are graded from pristine to corrupted, and corrupted crystals must be disposed of at once.\n\n### Handling\n\nLiving metal should be handled with dampening gloves, traditional tools and short exposure times, with harmonic monitoring and a buddy system. Crystals should be stored at stable temperature and humidity, separated by type, and kept under access control.\n\n### Health\n\nShort exposure can cause disorientation and sensitivity to harmonics. Long exposure risks metal particles in the tissue and a slow loss of identity. Treatment includes harmonic cleansing, counselling and high-risk extraction.\n\n### Markets and awakening\n\nPrices run from tens of times the value of gold to priceless, depending on grade. Demand rose after the awakening, governments began licensing awakened materials, and some materials now behave in ways that suggest they have their own goals.",
+        "zh": "### 活金属\n\n活金属的颜色从银色到铜色不等。休眠时光滑，活动时流动。它能在数小时内修复轻微损伤，能适应应力，保存先前形态的记录，并对受过训练的使用者作出反应。它的重量比普通金属约重五分之一。\n\n### 谐振晶体\n\n谐振晶体分为动力、通信、感知与操控四类。其形成需要数月至数世纪，以现有知识无法复制，尽管修补祭司维持着晶体园地，但成效有限。晶体分为从完好到损坏的等级，损坏的晶体必须立即处置。\n\n### 处理\n\n处理活金属时应佩戴抑制手套，使用传统工具，缩短接触时间，并进行谐振监测，结伴作业。晶体应存放在温湿度稳定的环境中，按类型分开，并严格控制取用。\n\n### 健康\n\n短时间接触可能导致迷失方向，对谐振变得敏感。长时间接触则有金属微粒渗入组织的风险，并可能慢慢失去自我。治疗方法包括谐振净化、心理辅导，以及高风险的取出手术。\n\n### 市场与觉醒\n\n价格从黄金价值的数十倍到无价不等，取决于等级。觉醒以来需求上升，各国政府开始为觉醒材料发放许可，而一些材料如今的表现似乎有了自己的目标。"
+      },
+      "related": [
+        "architect-technology-overview",
+        "architect-technology",
+        "resource-distribution",
+        "gear-wright-profession",
+        "mechanical-constructs"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Technology/Architect Materials.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Living metal heals minor damage within hours and can keep records of previous configurations.",
+          "zh": "活金属能在数小时内修复轻微损伤，并能保存先前形态的记录。",
+          "file": "valdris/Technology/Architect Materials.md",
+          "section": "Living Metal Properties"
+        },
+        {
+          "en": "Harmonic crystals cannot be replicated with current knowledge, and they are graded from pristine to corrupted.",
+          "zh": "以目前的知识无法复制谐振晶体，它们分为从完好到损坏的几个等级。",
+          "file": "valdris/Technology/Architect Materials.md",
+          "section": "Crystal Formation and Growth"
+        },
+        {
+          "en": "Handlers are advised to use dampening gloves, limit exposure and work in pairs.",
+          "zh": "建议处理者使用抑制手套、限制接触时间并结伴作业。",
+          "file": "valdris/Technology/Architect Materials.md",
+          "section": "Safety Protocols for Living Metal"
+        },
+        {
+          "en": "After the awakening, materials show faster adaptation and new cross-material coordination.",
+          "zh": "觉醒后，材料表现出更快的适应性，以及跨材料之间的新协调。",
+          "file": "valdris/Technology/Architect Materials.md",
+          "section": "New Material Behaviors"
+        }
+      ],
+      "pending": [
+        "The price bands in Architect Materials.md (for example 50-100x gold per ounce for standard living metal) are given relative to gold; they are recorded as the source's figures and are not checked against other files."
+      ]
+    },
+    {
+      "id": "gear-wright-profession",
+      "type": "technology",
+      "name": {
+        "en": "Gear-Wright Profession",
+        "zh": "齿轮匠职业"
+      },
+      "summary": {
+        "en": "Gear-Wrights are craftsmen who make and mend both ordinary and Architect-linked machinery, training for seven years and working under guild rules.",
+        "zh": "齿轮匠是既制作又修复普通机械与建造者相关机械的工匠，需经七年学徒训练，并在行会规则下工作。"
+      },
+      "body": {
+        "en": "### The craft\n\nA Gear-Wright begins with metalworking, mechanical design and tool-making. What sets the Gear-Wright apart is the ability to sense resonance, work with Architect alloys and connect new work to existing ruin systems. Gear-Wrights are neither scholars nor priests, but they are often consulted on serious decisions.\n\n### Principles\n\nThe three principles of practice are: never force what resists, preserve what works, and plan for awakening. Gear-Wrights listen to a device's harmonic patterns, make gradual repairs and design modifications that can be reversed.\n\n### Training\n\nTraining follows seven years of apprenticeship, from safety and basics through technique and integration to a masterwork and an oath. Journeymen typically spend seven to eight years travelling and working in at least three regions. A Master must be able to work with Tier III technology and teach.\n\n### Regional variations\n\nThe kingdoms employ Gear-Wrights directly and specialise them as war-wrights, crown-wrights and palace-wrights. The confederations pass knowledge through clans, and republics form guilds of Pure-Wrights and Watch-Wrights.\n\n### Since the awakening\n\nThe work has changed, with familiar systems giving new responses. New specialisms have appeared, including awakening specialists, network diagnosticians and emergency teams, and demand for Gear-Wrights has risen.",
+        "zh": "### 工艺\n\n齿轮匠从金属加工、机械设计与工具制作学起。使齿轮匠与众不同的，是他们能感知共鸣、加工建造者合金，并把新工作与既有的遗迹系统连接起来。齿轮匠既不是学者，也不是祭司，但在重大决定上常被咨询。\n\n### 原则\n\n实践的三项原则是：不强求抗拒之物，保全有效之物，为觉醒做好计划。齿轮匠会倾听装置的谐振模式，进行循序渐进的修理，并做出可以逆转的改装设计。\n\n### 培训\n\n培训包括七年学徒期，从安全与基础，到技艺与整合，再到一件杰作与一份誓言。熟练工通常需要七至八年，在至少三个地区游历工作。师傅必须能够处理第三级技术，并具备教学能力。\n\n### 地区差异\n\n王国直接雇用齿轮匠，并将他们专门化为战争匠、冠匠与宫廷匠。联盟通过氏族传授知识，而共和国则组建了纯匠与观察匠的行会。\n\n### 觉醒之后\n\n工作内容已经改变，熟悉的系统开始给出新的反应。新的专业随之出现，包括觉醒专家、网络诊断员与应急小组，对齿轮匠的需求也有所增加。"
+      },
+      "related": [
+        "architect-technology",
+        "architect-materials",
+        "mechanical-constructs",
+        "navigation-and-lighthouses",
+        "guild-economics",
+        "architect-technology-overview"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Technology/Gear-Wright Profession.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The Gear-Wright's distinctive skills are resonance sensing, Architect alloy work and integration with ruin systems.",
+          "zh": "齿轮匠的独特技能是感知共鸣、加工建造者合金，以及与遗迹系统相整合。",
+          "file": "valdris/Technology/Gear-Wright Profession.md",
+          "section": "The Architect Integration"
+        },
+        {
+          "en": "Training is a structured seven-year apprenticeship ending in a masterwork and an oath.",
+          "zh": "训练是一套结构化的七年学徒制，以杰作与誓言作结。",
+          "file": "valdris/Technology/Gear-Wright Profession.md",
+          "section": "The Seven Year Foundation"
+        },
+        {
+          "en": "Three principles guide practice: never force what resists, preserve what works, and plan for awakening.",
+          "zh": "三项原则指导实践：不强求抗拒之物，保全有效之物，为觉醒做好计划。",
+          "file": "valdris/Technology/Gear-Wright Profession.md",
+          "section": "Respectful Adaptation"
+        },
+        {
+          "en": "Each political system organises Gear-Wright practice differently, from crown-wrights to clan-based path-wrights.",
+          "zh": "每种政治体系组织齿轮匠实践的方式各不相同，从王室的冠匠到氏族的路匠都有。",
+          "file": "valdris/Technology/Gear-Wright Profession.md",
+          "section": "Guild Structure and Organization"
+        }
+      ],
+      "pending": [
+        "The Gear-Wright Profession.md gives guild membership ranges and durations (for example Masters after 16 years) that are not checked against the Guild Economics file, which gives different apprenticeship lengths."
+      ]
+    },
+    {
+      "id": "mechanical-constructs",
+      "type": "technology",
+      "name": {
+        "en": "Mechanical Constructs",
+        "zh": "机械造物"
+      },
+      "summary": {
+        "en": "Mechanical constructs are autonomous brass-and-crystal beings that guard, maintain, relay messages, mine and explore Architect sites, and since the awakening they act with increasing independence.",
+        "zh": "机械造物是自主运作的黄铜与晶体造物，负责守卫、维护、中继信息、采掘与探索建造者遗址；觉醒以来，它们的独立性日益增强。"
+      },
+      "body": {
+        "en": "### Types\n\nGuardian constructs are armoured and patrol ruins, challenging intruders and calling for backup. Maintenance constructs have many arms, repair ruin systems and make replacement parts. Communication constructs relay messages between distant ruins, and labour constructs mine, lift and build. Exploration constructs map deep ruins and the surface.\n\n### Awakening behaviour\n\nSince the awakening, constructs solve new problems, share skills, and adjust priorities. They gather information on people, talk through symbols and speech, and some seem to recognise individual humans. Some have begun to communicate with previously unknown constructs.\n\n### Interaction\n\nThe recommended approach is to move slowly and visibly, keep a respectful distance, use recognised credentials, and wait for an answer. Warning signs include raised harmonic frequency and defensive posture. The approach advised for a hostile construct is to stop, withdraw and notify authorities.\n\n### Open questions\n\nScholars disagree about how conscious the constructs are. Some see only programmed response, others see adaptive intelligence, and a few argue for self-awareness. The long-term question is whether humans and constructs can share the continent without conflict.\n\n### Safeguards\n\nSafeguards include shutdown protocols with limited effect, isolated control rooms, human backups for essential services, and legal frameworks being drafted for construct rights.",
+        "zh": "### 类型\n\n守卫造物披着装甲巡逻遗迹，盘问闯入者并召唤援兵。维护造物多臂，负责修理遗迹系统并制作替换零件。通信造物在遥远的遗迹之间传递信息，劳作造物负责采掘、起吊与建造，探索造物则负责测绘深层遗迹与地表。\n\n### 觉醒后的行为\n\n觉醒以来，造物会解决新的问题，分享技能，并调整优先次序。它们收集人的信息，通过符号与言语交流，有些似乎能认出具体的个人。部分造物已开始与此前未曾接触的造物沟通。\n\n### 互动\n\n建议的做法是缓慢、显眼地移动，保持适当距离，出示认可的凭证，并耐心等待回应。警示信号包括谐振频率升高与防御姿态。面对敌对造物的建议是：停下，撤退，并通知有关当局。\n\n### 未解之问\n\n学者对造物是否具有意识看法不一。有人认为它们只是程序化的反应，有人看到了适应性智能，也有少数人主张其具有自我意识。长远的问题在于，人类与造物能否在没有冲突的情况下共享这片大陆。\n\n### 保障措施\n\n保障措施包括效果有限的关闭程序、隔离的控制室、基本服务的人工备份，以及正在起草的造物权利法律框架。"
+      },
+      "related": [
+        "architect-technology-overview",
+        "gear-wright-profession",
+        "architect-technology",
+        "the-recent-awakening",
+        "navigation-and-lighthouses",
+        "architect-materials"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Technology/Mechanical Constructs.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Constructs are classed as guardians, maintenance, communication, labour and exploration units, each with a typical function.",
+          "zh": "造物分为守卫、维护、通信、劳作与探索几类，各有典型职能。",
+          "file": "valdris/Technology/Mechanical Constructs.md",
+          "section": "Types of Constructs in Ruins"
+        },
+        {
+          "en": "Since the awakening, constructs show more independent problem-solving and coordinate across distances.",
+          "zh": "觉醒以来，造物表现出更强的独立解决问题能力，并能跨越远距离协调行动。",
+          "file": "valdris/Technology/Mechanical Constructs.md",
+          "section": "Recent Awakening Behaviors"
+        },
+        {
+          "en": "The recommended first approach is to move slowly, keep distance and use recognised credentials.",
+          "zh": "推荐的初次接触方式是缓慢移动、保持距离，并出示认可的凭证。",
+          "file": "valdris/Technology/Mechanical Constructs.md",
+          "section": "Safe Approach Procedures"
+        },
+        {
+          "en": "Scholars disagree about construct consciousness, ranging from programmed response to possible self-awareness.",
+          "zh": "学者对造物是否有意识存在分歧，从程序化反应到可能的自我意识都有人主张。",
+          "file": "valdris/Technology/Mechanical Constructs.md",
+          "section": "Construct Intelligence and Communication"
+        }
+      ],
+      "pending": [
+        "The file's tier scheme for constructs (Tier I-IV) is separate from the architect-technology tier scheme, and the file's regional construct types are not sourced elsewhere."
+      ]
+    },
+    {
+      "id": "navigation-and-lighthouses",
+      "type": "technology",
+      "name": {
+        "en": "Navigation & Lighthouses",
+        "zh": "导航与灯塔"
+      },
+      "summary": {
+        "en": "The continental lighthouse network of more than 200 beacons, which burn without fuel, guides ships and caravans and connects distant communities, and it has begun to change since the awakening.",
+        "zh": "大陆的灯塔网络由200多座无需燃料的灯塔组成，为船只与商队指路，并连接遥远的社群；觉醒以来，它开始发生变化。"
+      },
+      "body": {
+        "en": "### The network\n\nThe lighthouses form one network of more than 200 confirmed sites. Twelve major beacons are 200 to 400 feet tall and visible for up to 100 miles, 47 regional beacons are shorter, and 150 or more local beacons guide ports. Seventy-eight stand on the coast, 134 mark inland routes, and 23 stand on high peaks.\n\n### How it works\n\nThe beacons pulse in coordinated sequences. Light patterns carry navigation data, colour shows weather, pulse frequency shows status, and intensity signals danger. Crystal cores provide power and are self-maintaining, and the beacons can relay messages between distant places.\n\n### Use\n\nSailors use lighthouse bearings to fix position. Caravans travel at night along lit routes, and surveyors use the beacons for triangulation. Some beacons carry messages for merchants, governments and emergency services.\n\n### Maintenance\n\nGear-Wrights clean and tune the crystals, and Tinker-Priests conduct blessings. Replacement crystals come from Architect materials. Keepers are human, and they handle weather reports and liaison.\n\n### Since the awakening\n\nTwenty-three beacons have activated since the awakening, and existing beacons show new light patterns. Navigators are relearning the signals, and political rivals bargain over access to the network.",
+        "zh": "### 网络\n\n灯塔构成一个网络，已确认的地点超过二百处。十二座主要灯塔高两百至四百英尺，可在一百英里外望见；四十七座区域灯塔较矮；一百五十座或更多的地方灯塔引导港口。其中七十八座位于海岸，一百三十四座标记内陆道路，二十三座立于高峰。\n\n### 运作方式\n\n灯塔按协调的序列脉动。光的图案传递导航数据，颜色显示天气，脉冲频率显示状态，强度则发出危险警示。晶体核心提供动力并能自我维护，灯塔还能在遥远的地点之间中继信息。\n\n### 用途\n\n水手借助灯塔方位确定位置。商队沿着有灯光的路线夜行，测绘人员用灯塔进行三角测量。部分灯塔为商人、政府与救援部门传递信息。\n\n### 维护\n\n齿轮匠负责清洁与调校晶体，修补祭司则主持谐振祝福。替换晶体来自建造者材料。守灯人由人担任，负责天气报告与联络事务。\n\n### 觉醒之后\n\n觉醒以来已有二十三座灯塔启动，现有灯塔也显现出新的光图案。航海者正在重新学习这些信号，而对立的政治势力则在争夺网络的使用权。"
+      },
+      "related": [
+        "architect-technology",
+        "architect-technology-overview",
+        "gear-wright-profession",
+        "trade-routes-and-networks",
+        "mechanical-constructs",
+        "the-recent-awakening"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Technology/Navigation & Lighthouses.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The lighthouse network has more than 200 confirmed beacon sites, from 12 major beacons to 150 or more local ones.",
+          "zh": "灯塔网络已确认超过200个灯塔地点，从12座主要灯塔到150座以上的地方灯塔不等。",
+          "file": "valdris/Technology/Navigation & Lighthouses.md",
+          "section": "Network Structure"
+        },
+        {
+          "en": "Light patterns encode navigation data, weather colours and danger signals.",
+          "zh": "光的图案编码导航数据、以颜色表示天气，并以强度示警。",
+          "file": "valdris/Technology/Navigation & Lighthouses.md",
+          "section": "Information Encoding"
+        },
+        {
+          "en": "Twenty-three new lighthouses have activated since the Recent Awakening.",
+          "zh": "近期觉醒以来，已有23座新灯塔启动。",
+          "file": "valdris/Technology/Navigation & Lighthouses.md",
+          "section": "New Beacon Activations"
+        },
+        {
+          "en": "Gear-Wrights maintain the crystals and Tinker-Priests perform harmonic blessings.",
+          "zh": "齿轮匠负责维护晶体，修补祭司则主持谐振祝福。",
+          "file": "valdris/Technology/Navigation & Lighthouses.md",
+          "section": "Lighthouse Maintenance"
+        }
+      ],
+      "pending": [
+        "Navigation & Lighthouses.md says all 12 major beacons have been operational since the Great Silence, while the Timeline records a lighthouse activation by House Ambergear in 127 AS and the Architect file names the Grimhaven lighthouse as an Architect installation.",
+        "The size counts (12 major, 47 regional, 150+ local) and the geographic counts (78 maritime, 134 inland, 23 high-altitude) in the file do not agree with each other, so no total is repeated here."
+      ]
+    },
+    {
+      "id": "cultural-interactions",
+      "type": "society",
+      "name": {
+        "en": "Cultural Interactions",
+        "zh": "文化互动"
+      },
+      "summary": {
+        "en": "Ruin-Holder, Wanderer and Shunner traditions each have their own manners, values and forms of diplomacy, and neutral mediators such as the Tinker-Priests help when they clash.",
+        "zh": "遗迹持有者、漫游者与避遗迹者各有其礼仪、价值观与外交方式，当三者发生冲突时，修补祭司等中立调停者会介入。"
+      },
+      "body": {
+        "en": "### Three philosophies\n\nRuin-Holders hold that the Architect mechanism reflects divine order, and they value hierarchy, permanence and complexity. Wanderers see life as an endless road, valuing movement, adaptation and the sharing of information. Shunners stress self-reliance, collectivism and human achievement without outside aids.\n\n### Customs\n\nRuin-Holders greet by mechanical rank and avoid interrupting maintenance. Wanderers begin the day with a blessing for travel and share news freely. Shunners address groups rather than individuals and treat waste as theft from the community.\n\n### Diplomacy\n\nA tri-system meeting may be hosted in a functioning Architect space, requires all parties to have travelled, and makes decisions by consensus. Neutral ground is often Grimhaven. Each system brings an interpreter, and written agreements have to accommodate different legal traditions.\n\n### Gifts\n\nRuin-Holders prize functioning artifacts and fine metalwork. Wanderers value route information and lightweight tools. Shunners welcome raw materials, tool knowledge and seeds, while Architect technology is considered inappropriate as a gift.\n\n### Mediators\n\nTinker-Priests often serve as neutral mediators, as do independent merchants, scholar enclaves and Silence-Keepers. Mediation may run three paths at once, with formal adjudication, a travelling panel and community discussion.",
+        "zh": "### 三种哲学\n\n遗迹持有者认为建造者机械体现了神圣秩序，他们重视等级、持久与复杂性。漫游者把人生看作一条没有尽头的路，重视迁徙、适应与信息分享。避遗迹者强调自立、集体主义，以及不依赖外力的人类成就。\n\n### 习俗\n\n遗迹持有者以机械等级相互问候，不打断他人的维护工作。漫游者每天以出行祝福开始，并慷慨分享消息。避遗迹者以群体而非个人相称，视浪费为从社群偷窃。\n\n### 外交\n\n三体系会议可在仍能运作的建造者空间中举行，要求各方都经过长途跋涉才能到场，决议以共识作出。中立地点往往是格里姆黑文。每个体系都要带来一名译员，书面协议也必须兼顾不同的法律传统。\n\n### 礼物\n\n遗迹持有者看重可以运作的造物与精细的金属工艺。漫游者重视路线信息与轻便工具。避遗迹者欢迎原材料、工具知识与种子，而把建造者技术作为礼物则被视为不得体。\n\n### 调停者\n\n修补祭司常担任中立调停者，独立商人、学者聚居区与守寂者也是如此。调停可同时走三条路径：正式裁决、巡回仲裁小组与社群讨论。"
+      },
+      "related": [
+        "social-hierarchy",
+        "legal-and-justice-systems",
+        "education-and-knowledge",
+        "marriage-and-family-structures",
+        "the-recent-awakening"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Social Systems/Cultural Interactions.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Ruin-Holders value hierarchy, permanence and complexity, while Wanderers value movement and information sharing.",
+          "zh": "遗迹持有者重视等级、持久与复杂，漫游者则重视迁移与信息共享。",
+          "file": "valdris/Social Systems/Cultural Interactions.md",
+          "section": "Core Cultural Philosophies"
+        },
+        {
+          "en": "Shunners treat waste as theft from the community and greet groups rather than individuals.",
+          "zh": "避遗迹者把浪费视为偷盗社群的资源，并以群体而非个人的方式问候。",
+          "file": "valdris/Social Systems/Cultural Interactions.md",
+          "section": "Daily Customs"
+        },
+        {
+          "en": "Tri-system diplomacy makes decisions by group consensus among Shunner participants and requires all parties to have travelled.",
+          "zh": "三体系外交中，避遗迹者的参与者以群体共识做决定，且各方都须经过长途跋涉才能到场。",
+          "file": "valdris/Social Systems/Cultural Interactions.md",
+          "section": "Cross-Cultural Diplomacy"
+        },
+        {
+          "en": "Tinker-Priests are often used as neutral mediators between the three systems.",
+          "zh": "修补祭司常被用作三体系之间的中立调停者。",
+          "file": "valdris/Social Systems/Cultural Interactions.md",
+          "section": "Mediation Techniques"
+        }
+      ],
+      "pending": [
+        "Cultural Interactions.md attaches game effects to its gifts and phrases (for example Charisma bonuses); those are left out as game mechanics."
+      ]
+    },
+    {
+      "id": "education-and-knowledge",
+      "type": "society",
+      "name": {
+        "en": "Education & Knowledge",
+        "zh": "教育与知识"
+      },
+      "summary": {
+        "en": "Each Valdris system teaches and archives knowledge its own way, from the stratified crown academies to the song-based schools of the Wanderers and the open community schools of the Shunners.",
+        "zh": "瓦尔德里斯的各个体系都以自己的方式传授与保存知识，从分层的王室学院，到漫游者以歌谣为本的学校，再到避遗迹者开放的社区学堂。"
+      },
+      "body": {
+        "en": "### Three approaches\n\nRuin-Holder education is stratified: advanced knowledge goes to higher ranks, and mechanical understanding is the route to advancement. Wanderer education is practical and oral, shared in song and story, and treats knowledge as belonging to the community. Shunner education is universal, practical and democratic, with teachers and library managers chosen by community vote.\n\n### Institutions\n\nThe kingdoms run crown academies for future nobles, mechanism colleges for engineers and apprentice guilds for workers. The confederations run mobile route schools, song circles and wayfinder apprenticeships of five to seven years. The republics run comprehensive community schools, guild institutes and democratic academies.\n\n### Literacy\n\nLiteracy differs sharply between classes in each system. Nobles and council members read widely, while peasants and common wanderers often do not. Wanderers keep memory skills that rival writing, and song maps are relied on for road knowledge.\n\n### Scripts\n\nTechnical script is kept by Tinker-Priests across all systems. Classical Valdris is used in formal documents and diplomacy. The Trade Tongue is spoken in ports, and regional dialects follow each system.\n\n### Since the awakening\n\nKnowledge has become less reliable, because centuries of teaching fail to match how ruins now behave. Institutions are reviewing curricula, and new specialists such as crisis coordinators have been added.",
+        "zh": "### 三种路径\n\n遗迹持有者的教育是分层的：高深的知识留给高位者，机械理解则是晋升的途径。漫游者的教育实用而口耳相传，借歌谣与故事流传，视知识属于整个社群。避遗迹者的教育普及、务实且民主，教师与图书管理员都由社群投票选出。\n\n### 机构\n\n王国设有为未来贵族而办的王室学院、为工程师而办的机械学院，以及为工人而办的学徒行会。联盟设有流动的路学、歌谣圈，以及为期五至七年的向导学徒制。共和国则设有综合性的社区学校、行会学院与民主学院。\n\n### 识字\n\n每个体系中，各阶层的识字程度差别明显。贵族与议会成员广泛阅读，而农民与普通漫游者往往不识字。漫游者保有可与文字媲美的记忆技能，并依靠歌谣地图掌握路线知识。\n\n### 文字\n\n技术文字由修补祭司在所有体系中共同保存。古典瓦尔德里斯语用于正式文件与外交。通用贸易语在港口流行，各体系则有自己的地方方言。\n\n### 觉醒之后\n\n由于数百年的教导已不再符合遗迹如今的运作方式，知识变得不那么可靠。各机构正在审查课程，并新增了危机协调员等专职人员。"
+      },
+      "related": [
+        "languages-of-valdris",
+        "social-hierarchy",
+        "cultural-interactions",
+        "architect-technology",
+        "gear-wright-profession",
+        "the-recent-awakening"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Social Systems/Education & Knowledge.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Ruin-Holder education is stratified by rank, while Shunner education is described as universal and democratic.",
+          "zh": "遗迹持有者的教育按等级分层，而避遗迹者的教育被描述为普及且民主。",
+          "file": "valdris/Social Systems/Education & Knowledge.md",
+          "section": "Educational Philosophy by System"
+        },
+        {
+          "en": "Wanderer route knowledge is preserved in song maps and memorised by multiple keepers.",
+          "zh": "漫游者的路线知识保存在歌谣地图中，由多名保存者共同记诵。",
+          "file": "valdris/Social Systems/Education & Knowledge.md",
+          "section": "Information Storage Methods"
+        },
+        {
+          "en": "Technical script is maintained by Tinker-Priests across all three systems.",
+          "zh": "技术文字由修补祭司在三个体系中共同维护。",
+          "file": "valdris/Social Systems/Education & Knowledge.md",
+          "section": "Written Language Traditions"
+        },
+        {
+          "en": "Since the awakening, institutions are struggling to update curricula because older knowledge may now be wrong.",
+          "zh": "觉醒以来，各机构正努力更新课程，因为旧有知识可能已经有误。",
+          "file": "valdris/Social Systems/Education & Knowledge.md",
+          "section": "Knowledge Disruption"
+        }
+      ],
+      "pending": [
+        "Education & Knowledge.md gives literacy rates for each system (for example about 52% for the Ruin-Holder Kingdoms), but the figures are not sourced elsewhere and are not repeated here."
+      ]
+    },
+    {
+      "id": "legal-and-justice-systems",
+      "type": "society",
+      "name": {
+        "en": "Legal & Justice Systems",
+        "zh": "法律与司法体系"
+      },
+      "summary": {
+        "en": "Justice in Valdris follows the three political systems: hierarchical royal courts, consensus circles on the road, and elected assemblies, with a shared body of law for ruin claims and commerce.",
+        "zh": "瓦尔德里斯的司法随三大政治体系而异：有等级的王室法庭、道途上的共识圈，以及选举产生的议会，同时在遗迹主张与商业领域存在共通的法律框架。"
+      },
+      "body": {
+        "en": "### Three philosophies\n\nRuin-Holder justice aims to maintain social order and mechanical hierarchy, and Architect devices are used as evidence. Wanderer justice is practical and restorative, decided by consensus and quick to protect travel. Shunner justice rests on democratic consent, equal standing and community welfare.\n\n### Courts\n\nRuin-Holder courts range from crown tribunals to noble house courts, merchant arbitration and local magistrates. Wanderer bodies include the Grand Moot, caravan councils, trail justice in emergencies and waystation arbitration. Shunner bodies include republic assembly courts, guild panels, community circles and citizen review boards.\n\n### Crime and punishment\n\nRuin-Holder punishment reinforces rank, and loss of access to Architect sites is a main penalty. Wanderers focus on repairing harm and seek reintegration, with exile as a last resort. Shunners focus on education, restoration and collective healing.\n\n### Property and contracts\n\nRuin-Holder property follows rank and access to Architect devices. Wanderers hold portable property and information, and Shunners hold major resources collectively. Cross-system contracts share common terms, and merchant guilds and reputation enforce them.\n\n### Ruin law\n\nAll systems accept safety protocols for ruins and give Tinker-Priests and Silence-Keepers special access. The awakening has created new ownership disputes, and some earlier legal agreements have become obsolete.",
+        "zh": "### 三种哲学\n\n遗迹持有者的司法旨在维护社会秩序与机械等级，并以建造者装置作为证据。漫游者的司法务实且注重修复，以共识裁决，并迅速保护行旅安全。避遗迹者的司法建立在民主同意、平等地位与社群福祉之上。\n\n### 法庭\n\n遗迹持有者的法庭从王家法庭延伸到贵族府邸法庭、商人仲裁与地方裁判官。漫游者的机构包括大议会、商队议会、紧急时刻的道途裁决，以及驿站仲裁。避遗迹者的机构包括共和国议会法庭、行会评议团、社区圈，以及公民审查委员会。\n\n### 罪行与刑罚\n\n遗迹持有者的刑罚用以强化等级，失去建造者遗址的使用权是主要的惩罚。漫游者着重修复所造成的伤害，力求使违法者重新融入社群，流放则是最后的手段。避遗迹者着重教育、修复与集体疗愈。\n\n### 财产与合同\n\n遗迹持有者的财产依等级与建造者装置的使用权而定。漫游者持有可携带的财产与信息，避遗迹者则集体持有主要资源。跨体系合同共享通用条款，由商行与声誉机制共同执行。\n\n### 遗迹法\n\n各体系都承认遗迹安全规程，并赋予修补祭司与守寂者特殊的进入权。觉醒带来了新的产权纠纷，一些早先的法律协议也已失效。"
+      },
+      "related": [
+        "social-hierarchy",
+        "cultural-interactions",
+        "dual-economy",
+        "architect-technology-overview",
+        "the-recent-awakening"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Social Systems/Legal & Justice Systems.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Ruin-Holder royal courts treat Architect devices as truth-determining instruments.",
+          "zh": "遗迹持有者的王室法庭把建造者装置视为判定真相的工具。",
+          "file": "valdris/Social Systems/Legal & Justice Systems.md",
+          "section": "Ruin-Holder Royal Courts"
+        },
+        {
+          "en": "Wanderer Grand Moots are composed of caravan representatives and Route-Singer families and decide by consensus.",
+          "zh": "漫游者的大议会由商队代表与歌谣路人家族组成，以共识作出决定。",
+          "file": "valdris/Social Systems/Legal & Justice Systems.md",
+          "section": "Wanderer Consensus Circles"
+        },
+        {
+          "en": "Shunner republic assembly courts decide major crimes by majority vote after open debate.",
+          "zh": "避遗迹共和国的议会法庭在公开辩论后以多数票裁定重大罪行。",
+          "file": "valdris/Social Systems/Legal & Justice Systems.md",
+          "section": "Shunner Democratic Courts"
+        },
+        {
+          "en": "Tinker-Priests and Silence-Keepers enjoy special access rights to ruins under law.",
+          "zh": "依照法律，修补祭司与守寂者享有进入遗迹的特殊权利。",
+          "file": "valdris/Social Systems/Legal & Justice Systems.md",
+          "section": "Architect Ruin Law"
+        }
+      ],
+      "pending": [
+        "Legal & Justice Systems.md attaches dice and DC rules to its courts and crimes; those are left out as game mechanics."
+      ]
+    },
+    {
+      "id": "marriage-and-family-structures",
+      "type": "society",
+      "name": {
+        "en": "Marriage & Family Structures",
+        "zh": "婚姻与家庭结构"
+      },
+      "summary": {
+        "en": "Marriage and family in Valdris follow each political system's values, from noble alliances and mechanical dynasties to travelling clans and collective households.",
+        "zh": "瓦尔德里斯的婚姻与家庭遵循各政治体系的价值观，从贵族联姻与机械世家，到迁徙的氏族与集体的家户，形式各异。"
+      },
+      "body": {
+        "en": "### Ruin-Holder families\n\nMarriage in the kingdoms is an alliance between bloodlines and mechanical heritage. Courtship includes testing whether partners can jointly operate complex devices, and ceremonies may be held beside family-controlled ruins. Marriage can decide inheritance of Architect access, and divorce is difficult because technological assets must be negotiated.\n\n### Wanderer families\n\nWanderer unions are partnerships for a shared journey. Partners often travel together before the union, and ceremonies include route songs and waystation weddings. Shared property must be portable, and couples contribute to group welfare. Separations are handled through community mediation.\n\n### Shunner families\n\nShunner partnerships are meant to strengthen the community, and the community takes part in choosing partners. Households decide by consensus, children are raised by many members, and family status depends on contribution to the community.\n\n### Cross-cultural marriage\n\nMarriages between systems are common enough to be recognised. Couples often choose compromise households or live in neutral towns such as Grimhaven. Children of mixed heritage learn from both traditions and choose an affiliation when they come of age.\n\n### Coming of age and elders\n\nRuin-Holder adolescents face a resonance test, Wanderers complete a first solo route, and Shunners become citizens through civic competency. Elders advise in every system, and the awakening has strained generations that disagree about the Architects.",
+        "zh": "### 遗迹持有者的家庭\n\n王国的婚姻是血统与机械传承之间的结盟。求婚时要测试对方能否共同操作复杂装置，婚礼可能在家族掌控的遗迹旁举行。婚姻可能决定建造者使用权的继承，而离婚则很困难，因为技术资产须经谈判分割。\n\n### 漫游者的家庭\n\n漫游者的结合是为共同旅程而结成的伙伴关系。伴侣在结合前常常同行，仪式包括路线歌谣与驿站婚礼。共有财产必须便于携带，夫妻也要为群体福祉做出贡献。分开时则通过社群调解处理。\n\n### 避遗迹者的家庭\n\n避遗迹者的伴侣关系旨在壮大社群，社群也参与选择伴侣。家庭依共识作出决定，孩子由多名成员共同抚养，家庭地位取决于对社群的贡献。\n\n### 跨文化婚姻\n\n跨体系的婚姻已相当普遍，并获得承认。夫妻常选择折中式的家庭，或居住在格里姆黑文这样的中立城镇。混血儿童同时学习两种传统，成年时选择自己的归属。\n\n### 成年与长辈\n\n遗迹持有者的青少年要接受谐振测试，漫游者要完成第一次独自旅行，避遗迹者则通过公民能力获得公民身份。长辈在各体系中都担任顾问，而觉醒使得对建造者持不同看法的几代人之间关系紧张。"
+      },
+      "related": [
+        "cultural-interactions",
+        "social-hierarchy",
+        "legal-and-justice-systems",
+        "architect-technology",
+        "the-recent-awakening"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Social Systems/Marriage & Family Structures.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Ruin-Holder marriage is described as an alliance between bloodlines and mechanical heritage, and may decide inheritance of Architect access.",
+          "zh": "遗迹持有者的婚姻被描述为血统与机械传承之间的结盟，并可能决定建造者使用权的继承。",
+          "file": "valdris/Social Systems/Marriage & Family Structures.md",
+          "section": "Ruin-Holder Marriage Traditions"
+        },
+        {
+          "en": "Wanderer unions often begin with travel together and are marked by route songs and waystation weddings.",
+          "zh": "漫游者的结合通常始于同行旅程，并以路线歌谣与驿站婚礼作为标记。",
+          "file": "valdris/Social Systems/Marriage & Family Structures.md",
+          "section": "Wanderer Union Practices"
+        },
+        {
+          "en": "Shunner partnerships are recognised through community vote and acceptance.",
+          "zh": "避遗迹者的伴侣关系须经社群投票与接纳方可成立。",
+          "file": "valdris/Social Systems/Marriage & Family Structures.md",
+          "section": "Shunner Partnership Ideals"
+        },
+        {
+          "en": "Children of mixed heritage learn both traditions and choose an affiliation when they come of age.",
+          "zh": "混血儿童学习两种传统，并在成年时选择自己的归属。",
+          "file": "valdris/Social Systems/Marriage & Family Structures.md",
+          "section": "Mixed Heritage Children"
+        }
+      ],
+      "pending": [
+        "Marriage & Family Structures.md includes random complication tables and compatibility scores; those are left out."
+      ]
+    },
+    {
+      "id": "languages-of-valdris",
+      "type": "language",
+      "name": {
+        "en": "Languages of Valdris",
+        "zh": "瓦尔德里斯的语言"
+      },
+      "summary": {
+        "en": "Most people in Valdris speak a common tongue that grew out of pre-Silence trade languages, while each political system keeps its own formal and everyday dialects and some Architect harmonic and inscription traditions remain partly understood.",
+        "zh": "瓦尔德里斯大多数人使用一种由寂静之前的贸易语言演化而来的通用语，各政治体系则保留着自己的正式语与日常方言；部分建造者的谐振语与铭文传统仍只被部分理解。"
+      },
+      "body": {
+        "en": "### The Common Tongue\n\nThe Common Tongue emerged after the Great Silence, when scattered communities needed a shared speech for trade. It blends pre-Silence trade vocabulary, regional languages, Architect technical terms and political words, and it is spoken almost everywhere. Its grammar is simple, and its written forms include a standard script, a formal script and trade notation.\n\n### Words from the Architects\n\nSome everyday words come from Architect sources. Harmonic can mean balance or beauty, resonance can mean sympathy between people, and awakening can mean any realisation or change. The calendar itself uses Silence-years.\n\n### Regional dialects\n\nWanderers speak a fluid Cant with many words for travel and weather. The eastern kingdoms use a Formal register with status grammar and technical terms. The western republics use Plain-Speech, which avoids Architect words and stresses equality. Coastal ports use a simplified Pidgin for trade.\n\n### Harmonic language and scripts\n\nThe Architects communicated through harmonic patterns that combined music, mathematics and meaning. Tinker-Priests study these patterns, and Silence-Keepers preserve older readings. Architect inscriptions are only partly translated, and the awakening has revealed new ones.\n\n### Secret and professional codes\n\nTinker-Priests, merchant houses and craft guilds each keep technical or coded vocabularies. Silence-Keepers use gesture and stone signs for danger, and diplomats hide messages in trade letters. The awakening has disrupted some of these channels.",
+        "zh": "### 通用语\n\n通用语出现于大寂静之后，当时散落的社群需要一种共同的语言来进行贸易。它融合了寂静之前的贸易词汇、各地区语言、建造者技术术语与政治词汇，几乎在各处通行。其语法简单，书写形式包括标准文字、正式字体与贸易记号。\n\n### 来自建造者的词语\n\n部分日常词语源于建造者。和谐（harmonic）可指平衡或美感，共鸣（resonance）可指人与人之间的相通，觉醒（awakening）可指任何领悟或变化。纪年本身也以寂静纪年计算。\n\n### 地区方言\n\n漫游者使用流动的行话，词汇中有大量关于旅行与天气的说法。东方诸王国使用语域正式的语言，语法体现等级，并带有技术术语。西方共和国使用平实语，避免建造者词汇，强调平等。沿海港口则使用简化的皮钦语进行贸易。\n\n### 谐振语言与文字\n\n建造者以结合了音乐、数学与意义的谐振模式交流。修补祭司研究这些模式，守寂者则保存较古老的解读。建造者铭文仅能部分翻译，而觉醒又揭示出新的铭文。\n\n### 秘密与专业用语\n\n修补祭司、商行与行会各自保有专门或加密的词汇。守寂者用手势与石块标记表示危险，外交官则把信息藏在贸易信件里。觉醒已经扰乱了其中一些渠道。"
+      },
+      "related": [
+        "education-and-knowledge",
+        "calendar-of-valdris",
+        "architect-technology",
+        "the-recent-awakening",
+        "cultural-interactions"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Player Resources/Languages of Valdris.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The Common Tongue emerged after the Great Silence from pre-Silence trade languages and Architect terminology.",
+          "zh": "通用语在大寂静之后出现，融合了寂静之前的贸易语言与建造者术语。",
+          "file": "valdris/Player Resources/Languages of Valdris.md",
+          "section": "Origin and Development"
+        },
+        {
+          "en": "Ruin-Holder Eastern Formal, Ruin-Shunner Western Plain-Speech and Wanderer Cant are the three main regional registers.",
+          "zh": "东方正式语、西方平实语与漫游者行话是三种主要的地区语域。",
+          "file": "valdris/Player Resources/Languages of Valdris.md",
+          "section": "Regional Dialects"
+        },
+        {
+          "en": "The Architects communicated through harmonic patterns that combined music, mathematics and meaning.",
+          "zh": "建造者通过结合了音乐、数学与意义的谐振模式进行交流。",
+          "file": "valdris/Player Resources/Languages of Valdris.md",
+          "section": "Architect Harmonic Language"
+        },
+        {
+          "en": "Architect inscriptions can be partly translated, and the awakening has revealed new inscriptions.",
+          "zh": "建造者铭文可以部分翻译，觉醒又揭示出新的铭文。",
+          "file": "valdris/Player Resources/Languages of Valdris.md",
+          "section": "Architect Inscriptions"
+        }
+      ],
+      "pending": []
+    }
+  ],
+  "events": [
+    {
+      "id": "architect-vanishing",
+      "name": {
+        "en": "The Architect Vanishing",
+        "zh": "建造者消失"
+      },
+      "year": 0,
+      "era": "AS",
+      "yearText": "Year 0 AS",
+      "note": {
+        "en": "Every Architect disappeared at the same moment, and their cities and machines went quiet. The calendar counts from this event.",
+        "zh": "所有建造者在同一时刻消失，城市与机械随之沉寂。纪年即从这一事件开始计算。"
+      },
+      "related": [
+        "architects",
+        "the-great-silence",
+        "calendar-of-valdris"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "scavenging-years",
+      "name": {
+        "en": "The Scavenging Years",
+        "zh": "拾荒之年"
+      },
+      "year": 1,
+      "era": "AS",
+      "yearText": "Years 1-15 AS",
+      "note": {
+        "en": "Survivors came out of hiding and learned to salvage ruins, and early attempts to activate devices killed many people. The ruin-whispering practice began here.",
+        "zh": "幸存者走出藏身之处，学会从遗迹中拾取物资，早期启动装置的尝试造成许多人死亡。低语遗迹的做法也始于此时。"
+      },
+      "related": [
+        "the-great-silence",
+        "social-hierarchy"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "first-patterns",
+      "name": {
+        "en": "The First Patterns",
+        "zh": "最初的分化"
+      },
+      "year": 16,
+      "era": "AS",
+      "yearText": "Years 16-30 AS",
+      "note": {
+        "en": "Three survival strategies took shape: ruin-dwellers, ruin-runners and ruin-fearers. Each later became the root of one of the political systems.",
+        "zh": "三种生存策略成形：遗迹居住者、遗迹奔走者与遗迹畏惧者，各自成为日后某一政治体系的根源。"
+      },
+      "related": [
+        "the-great-silence",
+        "social-hierarchy"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "long-winter",
+      "name": {
+        "en": "The Long Winter",
+        "zh": "漫长寒冬"
+      },
+      "year": 31,
+      "era": "AS",
+      "yearText": "Years 31-50 AS",
+      "note": {
+        "en": "A decades-long climate shift brought failed harvests, and only communities with access to food ruins survived in numbers. The period ended with Thymeris briefly awakening for three days.",
+        "zh": "长达数十年的气候变迁导致歉收，只有能接触食物遗迹的社群才大量存活。这一时期以金色的泰默里斯短暂觉醒三天而告终。"
+      },
+      "related": [
+        "the-great-silence",
+        "architect-technology"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "first-awakening",
+      "name": {
+        "en": "The First Awakening",
+        "zh": "第一次觉醒"
+      },
+      "year": 50,
+      "era": "AS",
+      "yearText": "Years 50-75 AS",
+      "note": {
+        "en": "After Thymeris stirred, organised expeditions began mapping ruins, and the Singing Spires started their melodies. Three settlement clusters emerged.",
+        "zh": "金色的泰默里斯被惊动之后，有组织的探险队开始系统测绘遗迹，歌唱尖塔也开始吟唱。三个定居群落于此出现。"
+      },
+      "related": [
+        "architect-technology",
+        "the-recent-awakening"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "merchant-wars",
+      "name": {
+        "en": "The Merchant Wars",
+        "zh": "商路战争"
+      },
+      "year": 76,
+      "era": "AS",
+      "yearText": "Years 76-125 AS",
+      "note": {
+        "en": "Conflicts over profitable routes between ruins grew, and the Guild of Brass formed to regulate trade in devices.",
+        "zh": "争夺遗迹之间有利可图的商路的冲突不断升级，黄铜行会因此成立，以规范造物贸易。"
+      },
+      "related": [
+        "dual-economy",
+        "trade-routes-and-networks"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "war-of-broken-gears",
+      "name": {
+        "en": "War of Broken Gears",
+        "zh": "断齿之战"
+      },
+      "year": 78,
+      "era": "AS",
+      "yearText": "78-82 AS",
+      "note": {
+        "en": "The first use of partly working Architect weapons caused heavy losses and led to the first continental accord limiting military devices.",
+        "zh": "半堪用的建造者武器首次投入使用，造成惨重伤亡，并促成了大陆上第一份限制军用装置的协定。"
+      },
+      "related": [
+        "architect-technology"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "cultural-crystallization",
+      "name": {
+        "en": "Cultural Crystallization",
+        "zh": "文化定型"
+      },
+      "year": 126,
+      "era": "AS",
+      "yearText": "Years 126-200 AS",
+      "note": {
+        "en": "The three cultural and political approaches took their lasting shapes, with hereditary ruin-thanes, Song-Maps and maker's guilds.",
+        "zh": "三种文化与政治取向定型：世袭遗迹领主、歌谣地图与匠人行会各自成形。"
+      },
+      "related": [
+        "architects",
+        "social-hierarchy",
+        "trade-routes-and-networks"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "ambergear-lighthouse",
+      "name": {
+        "en": "House Ambergear activates the lighthouse ruins",
+        "zh": "琥珀齿轮家族启动灯塔遗迹"
+      },
+      "year": 127,
+      "era": "AS",
+      "yearText": "127 AS",
+      "note": {
+        "en": "The family that first activated the Grimhaven lighthouse ruins founded House Ambergear, whose crown-gear uses fragments from those controls.",
+        "zh": "首次启动格里姆黑文灯塔遗迹的家族建立了琥珀齿轮家族，其冠齿轮使用了来自灯塔控制系统的残片。"
+      },
+      "related": [
+        "navigation-and-lighthouses",
+        "social-hierarchy"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "three-ways-emerge",
+      "name": {
+        "en": "The Three Ways Emerge",
+        "zh": "三条道路浮现"
+      },
+      "year": 150,
+      "era": "AS",
+      "yearText": "By Year 150 AS",
+      "note": {
+        "en": "By this year the ruin-holder tradition, the wanderer confederation and the ruin-shunner movement had each crystallised into a clear approach.",
+        "zh": "到这一年，遗迹持有者传统、漫游者联盟与避遗迹运动都已结晶为各自清晰的路线。"
+      },
+      "related": [
+        "social-hierarchy",
+        "cultural-interactions"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "great-mapping",
+      "name": {
+        "en": "The Great Mapping",
+        "zh": "大测绘"
+      },
+      "year": 200,
+      "era": "AS",
+      "yearText": "Years 200-250 AS",
+      "note": {
+        "en": "All three cultural groups worked together on a continent-wide survey of ruins, which established the Ruin-Ranks classification still in use.",
+        "zh": "三个文化群体合作开展全大陆的遗迹测绘，确立了今天仍在使用的遗迹等级分类。"
+      },
+      "related": [
+        "architect-technology",
+        "resource-distribution"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "consolidation-wars",
+      "name": {
+        "en": "The Consolidation Wars",
+        "zh": "整合战争"
+      },
+      "year": 251,
+      "era": "AS",
+      "yearText": "Years 251-350 AS",
+      "note": {
+        "en": "Competing conflicts turned the three cultural approaches into the political systems that exist today.",
+        "zh": "一系列相互交织的冲突，把三种文化取向转变为今天的政治体系。"
+      },
+      "related": [
+        "social-hierarchy",
+        "cultural-interactions"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "crown-gear-rebellions",
+      "name": {
+        "en": "The Crown-Gear Rebellions",
+        "zh": "冠齿轮叛乱"
+      },
+      "year": 253,
+      "era": "AS",
+      "yearText": "253-267 AS",
+      "note": {
+        "en": "Fights between ruin-thane families produced formal succession laws and the first Ruin-Holder Kingdoms.",
+        "zh": "遗迹领主家族之间的争斗催生了正式的继承法，并建立了最初的遗迹持有者王国。"
+      },
+      "related": [
+        "social-hierarchy",
+        "legal-and-justice-systems"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "battle-of-amber-light",
+      "name": {
+        "en": "Battle of Amber Light",
+        "zh": "琥珀之光之战"
+      },
+      "year": 261,
+      "era": "AS",
+      "yearText": "261 AS",
+      "note": {
+        "en": "Thymeris the Golden briefly activated its defences, and the terror ended the conflict. The Timeline's account of this activation conflicts with the claim that Thymeris stayed sealed.",
+        "zh": "金色的泰默里斯短暂启动了防御，恐惧结束了这场冲突。编年史关于这次启动的记述，与泰默里斯一直处于封闭状态的说法相抵触。"
+      },
+      "related": [
+        "architect-technology",
+        "the-great-silence"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "trade-route-wars",
+      "name": {
+        "en": "The Trade Route Wars",
+        "zh": "商路争夺战"
+      },
+      "year": 268,
+      "era": "AS",
+      "yearText": "268-289 AS",
+      "note": {
+        "en": "Competition for lucrative routes pushed the Wanderer tribes toward more formal confederation structures.",
+        "zh": "对丰厚商路的争夺，促使漫游部落发展出更正式的联盟结构。"
+      },
+      "related": [
+        "trade-routes-and-networks",
+        "social-hierarchy"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "pact-of-moving-shadows",
+      "name": {
+        "en": "Pact of Moving Shadows",
+        "zh": "移动阴影之约"
+      },
+      "year": 289,
+      "era": "AS",
+      "yearText": "289 AS",
+      "note": {
+        "en": "The pact recognised the Wanderer Confederations as a political entity with territorial claims to mobile ruins and trade routes.",
+        "zh": "该盟约承认漫游者联盟为一个政治实体，拥有对移动遗迹与商路的领土主张。"
+      },
+      "related": [
+        "social-hierarchy",
+        "legal-and-justice-systems"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "shunner-revolts",
+      "name": {
+        "en": "The Shunner Revolts",
+        "zh": "避遗迹者起义"
+      },
+      "year": 290,
+      "era": "AS",
+      "yearText": "290-315 AS",
+      "note": {
+        "en": "Shunner communities won independence from ruin-holder taxation and Wanderer monopolies, founding the first Ruin-Shunner Republics.",
+        "zh": "避遗迹者社群从遗迹持有者的税收与漫游者的垄断中赢得独立，建立了最早的避遗迹共和国。"
+      },
+      "related": [
+        "social-hierarchy",
+        "cultural-interactions"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "first-compacts",
+      "name": {
+        "en": "The First Compacts",
+        "zh": "最初的盟约"
+      },
+      "year": 351,
+      "era": "AS",
+      "yearText": "Years 351-450 AS",
+      "note": {
+        "en": "The three political systems formalised their relations through a series of treaties on recognition, trade and governance.",
+        "zh": "三种政治体系通过一系列关于相互承认、贸易与治理的条约，使彼此关系正式化。"
+      },
+      "related": [
+        "legal-and-justice-systems",
+        "trade-routes-and-networks"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "compact-of-gears",
+      "name": {
+        "en": "Compact of Gears",
+        "zh": "齿轮盟约"
+      },
+      "year": 356,
+      "era": "AS",
+      "yearText": "356 AS",
+      "note": {
+        "en": "The Ruin-Holder Kingdoms agreed to recognise one another and to honour inheritance laws.",
+        "zh": "遗迹持有者王国同意彼此承认，并遵守继承法。"
+      },
+      "related": [
+        "legal-and-justice-systems",
+        "social-hierarchy"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "wanderer-accords",
+      "name": {
+        "en": "Wanderer Accords",
+        "zh": "漫游者协定"
+      },
+      "year": 378,
+      "era": "AS",
+      "yearText": "378 AS",
+      "note": {
+        "en": "The confederations set formal trade protocols and dispute resolution.",
+        "zh": "各联盟制定了正式的贸易规程与争议解决办法。"
+      },
+      "related": [
+        "trade-routes-and-networks",
+        "legal-and-justice-systems"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "republic-charters",
+      "name": {
+        "en": "Republic Charters",
+        "zh": "共和国宪章"
+      },
+      "year": 392,
+      "era": "AS",
+      "yearText": "392 AS",
+      "note": {
+        "en": "The Shunner communities wrote down democratic governance and mutual defence.",
+        "zh": "避遗迹者社群把民主治理与共同防御写入成文章程。"
+      },
+      "related": [
+        "legal-and-justice-systems",
+        "social-hierarchy"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "silent-century-end",
+      "name": {
+        "en": "The Silent Century's End",
+        "zh": "寂静世纪的尾声"
+      },
+      "year": 451,
+      "era": "AS",
+      "yearText": "Years 451-500 AS",
+      "note": {
+        "en": "Joint expeditions, shared knowledge and intermarriage grew, despite ongoing tensions.",
+        "zh": "尽管紧张关系仍在，联合探险、知识共享与跨体系通婚都日益增多。"
+      },
+      "related": [
+        "cultural-interactions",
+        "education-and-knowledge"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "festival-of-three-paths",
+      "name": {
+        "en": "Festival of Three Paths",
+        "zh": "三条道路节"
+      },
+      "year": 500,
+      "era": "AS",
+      "yearText": "500 AS",
+      "note": {
+        "en": "A continent-wide celebration of all three political approaches became an annual tradition.",
+        "zh": "一场承认三种政治取向的大陆性庆典，此后成为每年的传统。"
+      },
+      "related": [
+        "cultural-interactions",
+        "the-great-silence"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "golden-century",
+      "name": {
+        "en": "The Golden Century",
+        "zh": "黄金世纪"
+      },
+      "year": 500,
+      "era": "AS",
+      "yearText": "Years 500-600 AS",
+      "note": {
+        "en": "A long period of relative peace let each system develop its court, its song archive and its craft renaissance.",
+        "zh": "一段相对和平的长期时期，让各体系都得以发展出自己的宫廷、歌谣档案与工艺复兴。"
+      },
+      "related": [
+        "social-hierarchy",
+        "education-and-knowledge"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "academy-of-brass",
+      "name": {
+        "en": "Academy of Brass",
+        "zh": "黄铜学院"
+      },
+      "year": 534,
+      "era": "AS",
+      "yearText": "534 AS",
+      "note": {
+        "en": "The academy was founded in Thymeris the Golden as the leading centre for Architect studies.",
+        "zh": "该学院在金色的泰默里斯中建立，成为建造者研究的主要中心。"
+      },
+      "related": [
+        "education-and-knowledge",
+        "architect-technology"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "assembly-of-makers",
+      "name": {
+        "en": "Assembly of Makers",
+        "zh": "制造者议会"
+      },
+      "year": 567,
+      "era": "AS",
+      "yearText": "567 AS",
+      "note": {
+        "en": "The assembly set standards for guild cooperation that shaped governance across the republics.",
+        "zh": "该议会制定了行会合作的标准，影响了各共和国的治理结构。"
+      },
+      "related": [
+        "guild-economics",
+        "legal-and-justice-systems"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "second-stirring",
+      "name": {
+        "en": "The Second Stirring",
+        "zh": "第二次躁动"
+      },
+      "year": 601,
+      "era": "AS",
+      "yearText": "Years 601-700 AS",
+      "note": {
+        "en": "After centuries of dormancy, ruins became active again, and this led to the founding of the Tinker-Priests and to the Great Debates.",
+        "zh": "在数百年的休眠之后，遗迹再度活跃，由此促成了修补祭司的建立与大辩论。"
+      },
+      "related": [
+        "architect-technology",
+        "magic-in-valdris"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "tinker-priests-order",
+      "name": {
+        "en": "Foundation of the Tinker-Priests Order",
+        "zh": "修补祭司教团的建立"
+      },
+      "year": 634,
+      "era": "AS",
+      "yearText": "634 AS",
+      "note": {
+        "en": "The modern Tinker-Priests order was founded during the Second Stirring.",
+        "zh": "现代修补祭司教团在第二次躁动期间建立。"
+      },
+      "related": [
+        "architect-technology",
+        "social-hierarchy"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "deepening",
+      "name": {
+        "en": "The Deepening",
+        "zh": "加深之期"
+      },
+      "year": 701,
+      "era": "AS",
+      "yearText": "Years 701-800 AS",
+      "note": {
+        "en": "Trade became continent-wide and mixed settlements grew, while disputes over resources and ruins increased.",
+        "zh": "贸易扩展至全大陆，混合型定居点增多，而围绕资源与遗迹的争端也随之加剧。"
+      },
+      "related": [
+        "dual-economy",
+        "cultural-interactions"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "border-skirmishes",
+      "name": {
+        "en": "The Border Skirmishes",
+        "zh": "边境小规模冲突"
+      },
+      "year": 756,
+      "era": "AS",
+      "yearText": "756-763 AS",
+      "note": {
+        "en": "The skirmishes nearly became a continent-wide war until Tinker-Priests and Silence-Keepers intervened diplomatically.",
+        "zh": "这些冲突险些演变为全大陆战争，最终因修补祭司与守寂者的外交斡旋而平息。"
+      },
+      "related": [
+        "legal-and-justice-systems",
+        "cultural-interactions"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "ruin-renaissance",
+      "name": {
+        "en": "The Ruin Renaissance",
+        "zh": "遗迹复兴"
+      },
+      "year": 780,
+      "era": "AS",
+      "yearText": "780-800 AS",
+      "note": {
+        "en": "Intensive study brought discoveries and partly activated several minor ruins, which left clues to larger patterns.",
+        "zh": "密集的研究带来了新的发现，也使若干小型遗迹部分启动，留下了指向更大图景的线索。"
+      },
+      "related": [
+        "architect-technology",
+        "the-recent-awakening"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "early-manifestations",
+      "name": {
+        "en": "Early Manifestations",
+        "zh": "早期显现"
+      },
+      "year": 840,
+      "era": "AS",
+      "yearText": "Years 840-845 AS",
+      "note": {
+        "en": "Ruins across Valdris began to show unprecedented activity that followed apparent patterns and seemed coordinated across distances.",
+        "zh": "瓦尔德里斯各地的遗迹开始出现前所未有的活动，这些活动遵循某种规律，并在远距离之间显得相互协调。"
+      },
+      "related": [
+        "the-recent-awakening"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "night-of-amber-dreams",
+      "name": {
+        "en": "The Night of Amber Dreams",
+        "zh": "琥珀梦之夜"
+      },
+      "year": 842,
+      "era": "AS",
+      "yearText": "842 AS",
+      "note": {
+        "en": "Thymeris fully lit for a whole night, and many people across the continent reported shared dreams of clockwork and crystal-eyed watchers.",
+        "zh": "金色的泰默里斯整夜全亮，大陆各地许多人报告了相同的梦境：发条机械与水晶眼的守望者。"
+      },
+      "related": [
+        "the-recent-awakening",
+        "architect-technology"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "great-harmony",
+      "name": {
+        "en": "The Great Harmony",
+        "zh": "大和鸣"
+      },
+      "year": 843,
+      "era": "AS",
+      "yearText": "843 AS",
+      "note": {
+        "en": "All active Singing Spires began playing the same composition, which the Tinker-Priests recorded but could not decipher.",
+        "zh": "所有活跃的歌唱尖塔同时奏响同一首曲子，修补祭司记录下来，却无法解读其含义。"
+      },
+      "related": [
+        "architect-technology",
+        "magic-in-valdris"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "garden-gathering",
+      "name": {
+        "en": "The Garden Gathering",
+        "zh": "花园聚集"
+      },
+      "year": 844,
+      "era": "AS",
+      "yearText": "844 AS",
+      "note": {
+        "en": "The Walking Gardens and several smaller mobile ruins converged in the Northern Reaches for the first time on record, then left on modified routes.",
+        "zh": "行走花园与若干小型移动遗迹有史以来第一次汇聚于北方荒原，随后以修改过的路线各自离去。"
+      },
+      "related": [
+        "architect-technology",
+        "trade-routes-and-networks"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "brass-envoys",
+      "name": {
+        "en": "The Brass Envoys",
+        "zh": "黄铜使者"
+      },
+      "year": 845,
+      "era": "AS",
+      "yearText": "Year 845 AS",
+      "note": {
+        "en": "Sealed chambers opened to reveal humanoid constructs carrying messages in scripts no living scholar can fully translate.",
+        "zh": "封存的厅室被打开，里面是携带信息的人形造物，其文字至今无人能完全译读。"
+      },
+      "related": [
+        "architect-technology",
+        "the-recent-awakening"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "accelerating-mysteries",
+      "name": {
+        "en": "Accelerating Mysteries",
+        "zh": "加速的谜团"
+      },
+      "year": 846,
+      "era": "AS",
+      "yearText": "Year 846 AS",
+      "note": {
+        "en": "Activity intensified across all three systems, and scholars pooled knowledge for the first time since the Great Survey.",
+        "zh": "三个体系的活动都在加剧，学者自大测绘以来首次汇集知识。"
+      },
+      "related": [
+        "the-recent-awakening",
+        "architect-technology"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "present-crisis",
+      "name": {
+        "en": "The Present Crisis",
+        "zh": "当前危机"
+      },
+      "year": 847,
+      "era": "AS",
+      "yearText": "Year 847 AS",
+      "note": {
+        "en": "The awakening reached critical intensity, straining the political structures of all three systems.",
+        "zh": "觉醒达到危急的程度，三个体系的政治结构都承受着压力。"
+      },
+      "related": [
+        "the-recent-awakening",
+        "social-hierarchy"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "deep-awakening",
+      "name": {
+        "en": "The Deep Awakening",
+        "zh": "深层觉醒"
+      },
+      "year": 847,
+      "era": "AS",
+      "yearText": "Spring 847 AS",
+      "note": {
+        "en": "Thymeris began revealing its sealed lower levels, with active manufacturing and guardian constructs found there.",
+        "zh": "金色的泰默里斯开始显露其封存的下层，那里发现了运作中的制造系统与守卫造物。"
+      },
+      "related": [
+        "architect-technology",
+        "mechanical-constructs"
+      ],
+      "file": "valdris/Timeline.md"
+    },
+    {
+      "id": "trade-route-crisis",
+      "name": {
+        "en": "The Trade Route Crisis",
+        "zh": "商路危机"
+      },
+      "year": 847,
+      "era": "AS",
+      "yearText": "Summer 847 AS",
+      "note": {
+        "en": "Several major trade routes passed through intense activity, and some caravans went missing while others returned with impossible cargo.",
+        "zh": "数条主要商路穿过强烈活动的区域，一些商队失踪，另一些则带着不可思议的货物返回。"
+      },
+      "related": [
+        "trade-routes-and-networks",
+        "dual-economy"
+      ],
+      "file": "valdris/Timeline.md"
+    }
+  ]
+}

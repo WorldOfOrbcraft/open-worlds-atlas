@@ -1,0 +1,1084 @@
+{
+  "world": "elegor",
+  "entries": [
+    {
+      "id": "elegor-setting",
+      "type": "overview",
+      "name": {
+        "en": "The Elegor setting",
+        "zh": "埃莱戈尔（Elegor）设定"
+      },
+      "summary": {
+        "en": "Elegor is an open fantasy setting that spans countless worlds bound by the same physical and metaphysical laws; its six foundations are the Nexus Field, Aether, the peoples, the gods, the Hollowdark and the Rift.",
+        "zh": "埃莱戈尔（Elegor）是一个开放的奇幻设定，它横跨无数个受同样物理与形而上规则约束的世界；其六大根基是奈克瑟斯场（Nexus Field）、以太（Aether）、诸族、诸神、空洞暗境（Hollowdark）与裂隙（Rift）。"
+      },
+      "body": {
+        "en": "### A universe of worlds\n\nElegor's fiction ranges over countless worlds, all governed by one shared set of physical and metaphysical rules. A cataclysm split the Nexus, and the fractured remains form the Nexus Labyrinth, a route to faraway worlds that is nonetheless perilous to cross.\n\n### The six foundations\n\nSix pillars are named on the setting page: Nexus Field, Aether, the peoples, the gods, Hollowdark and the Rift. Each has its own entry in this file.\n\n### Canon and its keepers\n\nCanon lives in the Elegor Compendium, which carries a CC BY 4.0 licence and is overseen by the Elegor Society. Knowledge is divided in two: the Common Record holds whatever a resident of Elegor could learn and pass on, while Narrators' Knowledge Only is reserved for storytellers, keeping certain revelations in reserve. A Voice of Elegor, a fictional chronicler inside the world, vouches for every entry.\n\n### Setting character\n\nThe index frames this as an age of inquiry. Its thinking owes more to the Renaissance and Enlightenment than to the Middle Ages; academies, workshops and rival schools flourish in its cities, where magic is examined as a discipline. The present day is defined by institutions in conflict and powers in competition.",
+        "zh": "### 众多世界的宇宙\n\n埃莱戈尔（Elegor）是一个横跨众多世界的奇幻设定。每个世界都受同样的物理与形而上规则约束。末日般的事件使奈克瑟斯（Nexus）破碎，由此形成的奈克瑟斯迷宫（Nexus Labyrinth）使远方的世界变得可以抵达，不过穿越极其危险。\n\n### 六大根基\n\n设定页面列出了六大根基：奈克瑟斯场（Nexus Field）、以太（Aether）、诸族、诸神、空洞暗境（Hollowdark）与裂隙（Rift）。本文件中的每个根基都有独立的条目。\n\n### 正典与守护者\n\n官方正典收录于《埃莱戈尔百科全书》，该书以CC BY 4.0协议发布，由埃莱戈尔协会（Elegor Society）整理。百科区分了两类知识：「埃莱戈尔共同记录」，即居民可以知道并分享的一切；以及「叙述者专属知识」，它只供讲述故事的人使用，以便保留一些惊喜。每条记录都由一位埃莱戈尔之声（Voice of Elegor）佐证，这位声音是设定中的记录者。\n\n### 设定的气质\n\n索引将其描述为一个探究的时代。埃莱戈尔更多地汲取文艺复兴与启蒙运动的养分，而非中世纪的传统。它的城市中有学院、工坊和相互竞争的学派，人们在其中把魔法当作研究对象。它的当下则以相互对立的机构与竞争的势力为标志。"
+      },
+      "sources": [
+        {
+          "file": "elegor/main_setting.html.txt"
+        },
+        {
+          "file": "elegor/main_index.html.txt"
+        },
+        {
+          "file": "elegor/main_about.html.txt"
+        }
+      ],
+      "related": [
+        "nexus-field",
+        "aether",
+        "awokenkind",
+        "the-gods",
+        "hollowdark",
+        "the-rift",
+        "elegor-society"
+      ],
+      "claims": [
+        {
+          "en": "Elegor's foundations are the Nexus Field, Aether, the peoples, the gods, the Hollowdark and the Rift.",
+          "zh": "埃莱戈尔的根基是奈克瑟斯场、以太、诸族、诸神、空洞暗境与裂隙。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "The Elegor setting"
+        },
+        {
+          "en": "Many worlds are bound by the same physical and metaphysical laws, and the Nexus Labyrinth lets them be reached.",
+          "zh": "众多世界受同样的物理与形而上规则约束，奈克瑟斯迷宫使它们得以抵达。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "A Universe of Worlds"
+        },
+        {
+          "en": "The Compendium is released under CC BY 4.0 and separates the Common Record from the Narrators' Knowledge Only.",
+          "zh": "百科以CC BY 4.0协议发布，并将共同记录与叙述者专属知识区分开。",
+          "file": "elegor/main_index.html.txt",
+          "section": "Two kinds of knowledge"
+        },
+        {
+          "en": "The Elegor Society curates the official canon and the Compendium.",
+          "zh": "埃莱戈尔协会负责整理官方正典与百科。",
+          "file": "elegor/main_about.html.txt",
+          "section": "03 The Elegor Society"
+        }
+      ],
+      "pending": [
+        "The setting page calls the Compendium 'the full record', but most Compendium pages read here are placeholders; the entries in this file rely mainly on the setting, index, nexus and life pages."
+      ]
+    },
+    {
+      "id": "nexus-field",
+      "type": "concept",
+      "name": {
+        "en": "Nexus Field",
+        "zh": "奈克瑟斯场"
+      },
+      "summary": {
+        "en": "The Nexus Field is an energy field that permeates the whole universe of Elegor; it is the medium that ignites life and makes spellcraft possible, and it drove the upheavals that reshaped entire ages.",
+        "zh": "奈克瑟斯场（Nexus Field）是弥漫于埃莱戈尔全部宇宙中的能量场；它是点燃生命、使法术成为可能的媒介，也驱动了重塑整个时代的剧变。"
+      },
+      "body": {
+        "en": "### A layer above physics\n\nBeyond ordinary physics there is a further stratum, the Nexus Field, which fills the whole cosmos. It can be detected in the bond linking a deity to a mortal, in an enchantment that warps air, and in a flake of snow forming. Forces of that same nature once overturned whole eras.\n\n### Medium of life and magic\n\nLife is ignited through the Nexus, and spellcasting depends on it. People tap its power through the traditions listed in the magic-traditions entry.\n\n### Limits\n\nCasting shapes and draws upon the Nexus, but never without boundaries. A caster's body pays a bodily toll for every spell. The gods themselves must obey Nexus rules; no part of Elegor escapes them.\n\n### Shattering and the Labyrinth\n\nThe Second Apocalypse broke the Nexus apart; the injury has since hardened into the Nexus Labyrinth, covered in its own entry.\n\n### What the sources leave open\n\nThe material describes the Nexus only by what it does. Its physical makeup, its original formation and any means of measuring it go unexplained.",
+        "zh": "### 凌驾于物理之上的一层\n\n埃莱戈尔遵循寻常的物理规律，外加一层规则：奈克瑟斯场，它弥漫于整个宇宙。它的能量存在表现在神与凡人之间的缔约（Binding）中，表现在使空气弯曲的附魔中，也表现在一片雪花的成形中。同样的力量驱动了重塑整个时代的剧变。\n\n### 生命与魔法的媒介\n\n奈克瑟斯（Nexus）是点燃生命的媒介，只有通过它，法术才成为可能。凡人通过魔法传统接触它的力量，相关内容见魔法传统条目。\n\n### 限度\n\n法术会汲取并操纵奈克瑟斯，并且有其限度。每个法术都要求施法者的身体付出代谢代价。即便是诸神，也受奈克瑟斯规则约束。埃莱戈尔中没有任何事物可以豁免其法则。\n\n### 破碎与迷宫\n\n第二次末日使奈克瑟斯本身破碎。此后，这道伤口一直在凝聚，最终形成了奈克瑟斯迷宫，该条目另有说明。\n\n### 资料留白之处\n\n资料通过其效果来描述奈克瑟斯。它没有说明其物理性质、最初如何形成，也没有说明如何测量。"
+      },
+      "sources": [
+        {
+          "file": "elegor/main_setting.html.txt"
+        },
+        {
+          "file": "elegor/main_index.html.txt"
+        },
+        {
+          "file": "elegor/nexus.html.txt"
+        }
+      ],
+      "related": [
+        "aether",
+        "nexus-labyrinth",
+        "magic-traditions",
+        "the-gods"
+      ],
+      "claims": [
+        {
+          "en": "The Nexus Field permeates the entire universe and is the medium that ignites life and makes spellcraft possible.",
+          "zh": "奈克瑟斯场弥漫于整个宇宙，是点燃生命并使法术成为可能的媒介。",
+          "file": "elegor/main_index.html.txt",
+          "section": "The Nexus Field"
+        },
+        {
+          "en": "Every spell has a metabolic cost paid by the caster's body, and the gods are bound by Nexus rules too.",
+          "zh": "每个法术都让施法者的身体付出代谢代价，诸神同样受奈克瑟斯规则约束。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "01 The Nexus Field"
+        },
+        {
+          "en": "The Nexus Field appears in the Binding between a god and a mortal, in enchantments, and in a snowflake taking shape.",
+          "zh": "奈克瑟斯场表现在神与凡人的缔约、附魔以及雪花成形之中。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "01 The Nexus Field"
+        },
+        {
+          "en": "The Second Apocalypse shattered the Nexus itself, and the wound has condensed into the Nexus Labyrinth.",
+          "zh": "第二次末日使奈克瑟斯本身破碎，而这道伤口已凝结为奈克瑟斯迷宫。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "03 A Universe of Worlds"
+        }
+      ],
+      "pending": [
+        "The sources describe the Nexus only through its effects; no physical description or measurement is given."
+      ]
+    },
+    {
+      "id": "aether",
+      "type": "concept",
+      "name": {
+        "en": "Aether",
+        "zh": "以太"
+      },
+      "summary": {
+        "en": "Aether is a concentration of Nexus energy that runs through every living being and decides a creature's nature; it takes three forms, Essence, Mayhem and Nexergy.",
+        "zh": "以太（Aether）是流经每个生命体、决定生物本性的奈克瑟斯能量聚合；它有三种形式：本质（Essence）、混沌（Mayhem）与奈克尔吉（Nexergy）。"
+      },
+      "body": {
+        "en": "### What Aether is\n\nWhere others speak of a soul, Elegorians speak of Aether: a density of Nexus energy coursing through each living thing and making life possible. It determines a creature's character, including how long it lives and how far it can reach into the Nexus.\n\n### The three forms\n\nEssence is the orderly, harmonious form that animates each living species on Elegor. Mayhem is the disordered form, bent on tearing apart anything it touches. Nexergy is the transient driving energy; it carries the largest share of Nexus power of the three but scatters almost as soon as it coalesces.\n\n### Forms and kinds of life\n\nEach form yields strikingly distinct life. The Darukin are said to be Mayhem-driven. Asarkai scholars produced the first orderly study of Aether.\n\n### What the sources leave open\n\nNothing says which creatures carry Nexergy, how the forms are quantified, or whether a creature's form can change.",
+        "zh": "### 以太是什么\n\n埃莱戈尔人把我们所说的灵魂称为以太（Aether）：一种流经每个生命体、使生命得以存在的奈克瑟斯能量聚合。以太决定生物的本性，从生命的长短，到它操纵奈克瑟斯的能力范围。\n\n### 三种形式\n\n本质（Essence）是有序而和谐的形式，赋予埃莱戈尔每一个有生命物种以生命。混沌（Mayhem）是混乱的形式，会毁灭它所接触的一切。奈克尔吉（Nexergy）是转瞬即逝的驱动力，三者中它所含的奈克瑟斯能量最多，但几乎在聚集起来的同时就消散了。\n\n### 形式与生命的种类\n\n三种形式各自产生截然不同的生命种类。例如，达鲁金（Darukin）被描述为以混沌为以太。阿萨尔凯（Asarkai）的学者首次系统地阐述了以太。\n\n### 资料留白之处\n\n资料没有说明哪些生物拥有奈克尔吉，没有说明这些形式如何测量，也没有说明一个生物能否改变其形式。"
+      },
+      "sources": [
+        {
+          "file": "elegor/main_setting.html.txt"
+        },
+        {
+          "file": "elegor/main_index.html.txt"
+        },
+        {
+          "file": "elegor/life_devarra_darukin.html.txt"
+        },
+        {
+          "file": "elegor/life.html.txt"
+        }
+      ],
+      "related": [
+        "nexus-field",
+        "darukin",
+        "asarkai",
+        "awokenkind"
+      ],
+      "claims": [
+        {
+          "en": "Aether is a concentration of Nexus energy that runs through every living being and decides its nature.",
+          "zh": "以太是流经每个生命体并决定其本性的奈克瑟斯能量聚合。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "02 The Aether and the Forms of Life"
+        },
+        {
+          "en": "Essence is the ordered, harmonic form; Mayhem is the chaotic, destructive form; Nexergy is the fleeting form with the most Nexus energy.",
+          "zh": "本质是有序和谐的形式，混沌是混乱、具毁灭性的形式，奈克尔吉是转瞬即逝、奈克瑟斯能量最多的形式。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "02 The Aether and the Forms of Life"
+        },
+        {
+          "en": "The Darukin are described as immortal entities whose Aether is Mayhem.",
+          "zh": "达鲁金被描述为以混沌为以太的不朽存在。",
+          "file": "elegor/life_devarra_darukin.html.txt",
+          "section": "Darukin"
+        },
+        {
+          "en": "Asarkai scholars gave Elegor the first systematic account of Aether.",
+          "zh": "阿萨尔凯学者首次为埃莱戈尔提供了关于以太的系统阐述。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "Asarkai"
+        }
+      ],
+      "pending": [
+        "The Darukin entry calls them 'descendants of the Daru'umai, immortal entities whose aether is Mayhem'. The Daru'umai's own Aether is not stated in these files.",
+        "The sources say Aether shapes the span of life; they do not give numbers or rules for lifespan."
+      ]
+    },
+    {
+      "id": "nexus-labyrinth",
+      "type": "concept",
+      "name": {
+        "en": "Nexus Labyrinth",
+        "zh": "奈克瑟斯迷宫"
+      },
+      "summary": {
+        "en": "The Nexus Labyrinth is a shifting, lethal maze that formed when the Nexus shattered; it connects distant worlds and breaches the surface of a planet at Nexus Points, each contained by a Sentinel Pyramid.",
+        "zh": "奈克瑟斯迷宫（Nexus Labyrinth）是奈克瑟斯破碎后形成的一座变幻而致命的迷宫；它连接遥远的世界，并在行星表面以奈克瑟斯节点（Nexus Points）突破，每个节点都由一座哨兵金字塔（Sentinel Pyramid）封锁。"
+      },
+      "body": {
+        "en": "### Origin\n\nCataclysms split the Nexus's structure and forced it into a new condition that residents call the Labyrinth: a space of shifting corridors and rooms that dissolve, with other worlds lying past its distant end.\n\n### Crossing it\n\nPassage is possible but deadly. The Asarkai move through it with unmatched finesse; for anyone else, entering is a wager against geometry that drifts. Banes are said to stalk its halls, which places its passages among the deadliest known to exist. Still, the desperate and bold keep going in, hoping to surface somewhere new.\n\n### Nexus Points and Sentinel Pyramids\n\nWherever the Labyrinth pushes through a planet's crust it creates a Nexus Point. Elegor has three; Asarion has one. Each sits under an enormous Sentinel Pyramid and ritual containment. The Sentinels of the Apocalypse watch them and turn travellers back.\n\n### Who came through\n\nThree foreign species arrived in Elegor through the Labyrinth and Nexus Points and have since been fully woven into local society. The sources don't identify the three, though the Asarkai are described as arriving via the Dunevale Nexus Point.",
+        "zh": "### 起源\n\n末日般的事件使奈克瑟斯的结构破碎，并将其推入一种新的状态，埃莱戈尔人称之为迷宫（Labyrinth）。它的走廊与房间不断变幻、消解，而其他世界正在远端等待。\n\n### 穿越\n\n穿越是可能的，但极其危险。阿萨尔凯人能以无人能及的技巧穿越。对于其他人来说，踏入其中就等于在飘移的几何结构面前进行一场赌博，拿性命冒险。据说有Bane在其中猎杀，这使它的通道成为已知宇宙中最危险的地方之一。绝望的人和胆大的人依然会踏入，希望从某个新的地方走出来。\n\n### 奈克瑟斯节点与哨兵金字塔\n\n迷宫在行星表面突破之处，会留下一个奈克瑟斯节点（Nexus Point）。埃莱戈尔有三个奈克瑟斯节点，阿萨里翁（Asarion）有一个。每个节点都由一座巨大的哨兵金字塔（Sentinel Pyramid）和封锁仪式所封闭。末日哨兵（Sentinels of the Apocalypse）守望着它们，并警告旅人远离。\n\n### 曾经到来的种族\n\n三个外来物种通过迷宫和奈克瑟斯节点抵达埃莱戈尔，如今已完全融入其社会。资料没有命名这三个物种，但提到阿萨尔凯人是通过杜内谷（Dunevale）的奈克瑟斯节点来到的。"
+      },
+      "sources": [
+        {
+          "file": "elegor/main_setting.html.txt"
+        },
+        {
+          "file": "elegor/main_index.html.txt"
+        }
+      ],
+      "related": [
+        "nexus-field",
+        "sentinels-of-the-apocalypse",
+        "asarkai",
+        "worlds-of-the-nexus",
+        "the-rift"
+      ],
+      "claims": [
+        {
+          "en": "The Labyrinth formed when the Nexus was fractured and folded; its corridors shift and dissolve, and other worlds wait at its far end.",
+          "zh": "奈克瑟斯破碎并折叠后形成了迷宫；它的走廊不断变幻消解，远端则有其他世界等待。",
+          "file": "elegor/main_index.html.txt",
+          "section": "The Labyrinth between the worlds"
+        },
+        {
+          "en": "Elegor has three Nexus Points and Asarion has one; each is contained by a vast Sentinel Pyramid and containment rites.",
+          "zh": "埃莱戈尔有三个奈克瑟斯节点，阿萨里翁有一个；每个节点都由巨大的哨兵金字塔和封锁仪式所封闭。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "03 A Universe of Worlds"
+        },
+        {
+          "en": "The Asarkai can cross the Labyrinth with a skill no one has matched, while for others a step inside is a gamble.",
+          "zh": "阿萨尔凯人能以无人能及的技巧穿越迷宫，而对其他人来说踏入其中则是一场赌博。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "03 A Universe of Worlds"
+        },
+        {
+          "en": "Banes hunt within the Labyrinth, which is one of the most treacherous places in the known universe.",
+          "zh": "Bane在迷宫中猎杀，它是已知宇宙中最危险的地方之一。",
+          "file": "elegor/main_index.html.txt",
+          "section": "The Labyrinth between the worlds"
+        }
+      ],
+      "pending": [
+        "The sources do not name the three alien species that came through the Labyrinth.",
+        "Asarion's Nexus Point is not located in the sources. The Dunevale Nexus Point is an Elegor location, as the Asarkai's arrival shows.",
+        "The 'Banes' are named only in the index and the life page; no entry defines them here.",
+        "The sources say the Sentinels 'warn travellers away' and also that the desperate go in; both are preserved here, as stated."
+      ]
+    },
+    {
+      "id": "the-rift",
+      "type": "concept",
+      "name": {
+        "en": "The Rift",
+        "zh": "裂隙"
+      },
+      "summary": {
+        "en": "The Rift is the tear that opened in the sky above Varanthos when the Daru'umai entered Elegor during the Second Apocalypse; the gods drew the invaders beyond it and cast the Barrier to seal it.",
+        "zh": "裂隙（The Rift）是第二次末日中达鲁乌迈（Daru'umai）进入埃莱戈尔时，在瓦兰索斯（Varanthos）上空撕开的裂口；诸神将入侵者驱逐到裂隙之外，并布下屏障（Barrier）将其封印。"
+      },
+      "body": {
+        "en": "### The Second Apocalypse\n\nThe Second Apocalypse started when a tear opened over Varanthos and the Daru'umai poured through. The index calls the tear a pale fissure in space. The arrivals first appeared as towering shapes of smoke, and as those shapes solidified, the wakes they trailed hardened into swarms of monsters called Darukin.\n\n### The gods' response\n\nThe deities herded the intruders out past the tear and erected the Barrier to seal it behind them. Per the sources, hostilities with the Daru'umai persist beyond the tear.\n\n### Nexus Fractures\n\nNexus Fractures are unstable rifts in space that the Daru'umai tear open to spread disorder. Darukin push through them, and through the three Nexus Points too. The ARC Syndicate steps in wherever a Fracture splits open, while the Sentinels of the Apocalypse keep vigil over the Nexus Points.\n\n### What the sources leave open\n\nThe Barrier is never described, nor how it functions, and the sources don't confirm whether the tear remains open. Whether Nexus Fractures share a connection with the Rift is likewise unstated.",
+        "zh": "### 第二次末日\n\n第二次末日始于裂隙在瓦兰索斯上空开启，达鲁乌迈从中进入埃莱戈尔之时。索引将裂隙描述为空间中一道白色的裂口。入侵者从中降下，以巨大的活烟之形出现；随着它们的形体凝聚为血肉，它们身后的踪迹化作无数恐怖的存在，即达鲁金（Darukin）。\n\n### 诸神的应对\n\n诸神将入侵者驱逐到裂隙之外，并布下屏障（Barrier）将其身后的裂隙封印。资料称，与达鲁乌迈的战争仍在裂隙之外继续。\n\n### 奈克瑟斯裂缝\n\n奈克瑟斯裂缝（Nexus Fractures）是达鲁乌迈为制造混乱而撕开的、不稳定的空间裂口。达鲁金会穿过它们，也会穿过三个奈克瑟斯节点。以太的ARC辛迪加（ARC Syndicate）会在任何奈克瑟斯裂缝撕开之处介入，末日哨兵则守望着奈克瑟斯节点。\n\n### 资料留白之处\n\n资料没有描述屏障本身、它如何运作，也没有说明裂隙是否仍然开启。资料也没有说明奈克瑟斯裂缝与裂隙是否相连。"
+      },
+      "sources": [
+        {
+          "file": "elegor/main_setting.html.txt"
+        },
+        {
+          "file": "elegor/main_index.html.txt"
+        },
+        {
+          "file": "elegor/life_devarra_darukin.html.txt"
+        }
+      ],
+      "related": [
+        "daruumai",
+        "darukin",
+        "arc-syndicate",
+        "sentinels-of-the-apocalypse",
+        "nexus-labyrinth"
+      ],
+      "claims": [
+        {
+          "en": "The Rift opened in the sky above Varanthos when the Daru'umai came through during the Second Apocalypse.",
+          "zh": "第二次末日中，达鲁乌迈从瓦兰索斯上空开启的裂隙进入。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "The Second Apocalypse"
+        },
+        {
+          "en": "The gods drew the invaders beyond the Rift and cast the Barrier to seal it behind them.",
+          "zh": "诸神将入侵者驱逐到裂隙之外，并布下屏障将裂隙封印。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "The Second Apocalypse"
+        },
+        {
+          "en": "Nexus Fractures are volatile tears in space that the Daru'umai open to sow chaos, and the ARC Syndicate intervenes at them.",
+          "zh": "奈克瑟斯裂缝是达鲁乌迈为制造混乱而撕开的不稳定空间裂口，ARC辛迪加会在其处介入。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "07 Beyond the Rift"
+        },
+        {
+          "en": "The Rift is described as a white tear in space through which colossal figures of living smoke descended.",
+          "zh": "裂隙被描述为空间中一道白色的裂口，巨大的活烟之形自其中降下。",
+          "file": "elegor/main_index.html.txt",
+          "section": "The descent of the Daru'umai"
+        }
+      ],
+      "pending": [
+        "The Barrier is named in two places but never described; its nature and whether it still holds are undefined.",
+        "The sources do not say whether Nexus Fractures are connected to the Rift or are separate tears.",
+        "Whether the Rift is still open is not stated; the sources say the war 'continues' beyond it."
+      ]
+    },
+    {
+      "id": "hollowdark",
+      "type": "concept",
+      "name": {
+        "en": "Hollowdark",
+        "zh": "空洞暗境"
+      },
+      "summary": {
+        "en": "The Hollowdark is a secondary world beneath Elegor, arranged in deep layers of citadels, fungal forests and buried ruins, and shared by Elegorians and the Zaergarai.",
+        "zh": "空洞暗境（Hollowdark）是埃莱戈尔之下的一个次级世界，由深层的城堡、菌类森林与掩埋的遗迹构成，埃莱戈尔人与扎尔加莱（Zaergarai）共享此境。"
+      },
+      "body": {
+        "en": "### A world below\n\nBeneath Elegor's surface sits an entire secondary world. Its strata run deep beneath the whole globe, containing citadels, mushroom-like forests and ruins that have been buried.\n\n### Who lives there\n\nElegorians of all sorts coexist below with the Zaergarai: six kinds of beings that the surface calls cave demons. The main setting page highlights two. The Greed strain controls underground commerce in every respect, including the Shrouded Vaults, where money and secrets move out of sight of daylight. The Nihilist strain runs the pleasure trade; its establishments welcome guests of any lineage who descend in search of what the upper world denies them.\n\n### Why it matters\n\nGoods and pleasures denied on the surface can be found here, and the underground economy runs unseen. The sources treat it as a world in its own right, not merely a dungeon.\n\n### What the sources leave open\n\nOnly two of the six strains are named. The sources don't say how far down the Hollowdark extends, how one reaches it from above, or how its communities are ruled.",
+        "zh": "### 地下的世界\n\n在埃莱戈尔之下，存在着一整个次级世界。空洞暗境（Hollowdark）以深层的形态延伸于整个地表之下，其中有城堡、菌类森林与掩埋的遗迹。\n\n### 谁居住在这里\n\n各种埃莱戈尔人与扎尔加莱（Zaergarai）共享空洞暗境。扎尔加莱是地表世界称为「洞穴恶魔」的六种生物。设定页面点名了其中两种。贵欲（Greed）一系在各方面主导着地下经济，包括蒙纱地窖（Shrouded Vaults），金币与秘密在那里远离光亮地易手。虚无（Nihilist）一系经营着欢愉市场，其宅邸接纳各种血统与出身的访客，这些访客来到地下寻找地表所不能给予的东西。\n\n### 重要性\n\n空洞暗境是地表所隐藏的货物与欢愉得以寻获之处，它的地下经济在黑暗中运作。资料将其描述为一个次级世界，而不是地牢。\n\n### 资料留白之处\n\n资料只提到六种扎尔加莱中的两种。它没有说明空洞暗境向下延伸多深，从地表如何抵达其各层，也没有说明其社群如何治理。"
+      },
+      "sources": [
+        {
+          "file": "elegor/main_setting.html.txt"
+        },
+        {
+          "file": "elegor/life.html.txt"
+        },
+        {
+          "file": "elegor/life_devarra_devagenai_devacheos_paymonkin_zaergarai.html.txt"
+        }
+      ],
+      "related": [
+        "zaergarai",
+        "the-gods",
+        "elegor-setting"
+      ],
+      "claims": [
+        {
+          "en": "A whole secondary world lies beneath Elegor's surface, in deep layers of citadels, fungal forests and buried ruins.",
+          "zh": "在埃莱戈尔的地表之下，存在一个由深层城堡、菌类森林与掩埋遗迹构成的次级世界。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "06 The Hollowdark"
+        },
+        {
+          "en": "Elegorians of every kind share the Hollowdark with the Zaergarai, six strains of creatures called cave demons on the surface.",
+          "zh": "各种埃莱戈尔人与扎尔加莱共享空洞暗境，扎尔加莱是地表称为洞穴恶魔的六种生物。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "06 The Hollowdark"
+        },
+        {
+          "en": "The Greed strain runs the underground economy, including the Shrouded Vaults; the Nihilist strain runs the pleasure market.",
+          "zh": "贵欲一系主导地下经济，包括蒙纱地窖；虚无一系经营欢愉市场。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "06 The Hollowdark"
+        }
+      ],
+      "pending": [
+        "The sources name only Greed and Nihilist of the six Zaergarai strains.",
+        "The sources do not say how the Hollowdark is reached from the surface or how far down it extends."
+      ]
+    },
+    {
+      "id": "magic-traditions",
+      "type": "magic",
+      "name": {
+        "en": "Magic traditions",
+        "zh": "魔法传统"
+      },
+      "summary": {
+        "en": "Spellcraft draws on the Nexus Field through three main traditions, Divine, Occult and Natural, and a rarer fourth discipline of psionic manipulation.",
+        "zh": "法术通过三大主要传统汲取奈克瑟斯场的力量：神圣（Divine）、秘术（Occult）与自然（Natural），另有一门较为罕见的第四种学科，即心灵操纵（psionic manipulation）。"
+      },
+      "body": {
+        "en": "### The Nexus and spellcraft\n\nThe Nexus Field is the source of all magic. Spellcraft draws on and manipulates the Nexus and answers to limits: each spell costs the caster's own body a metabolic price, and even the gods are bound by the rules of the Nexus.\n\n### Three traditions\n\nMortals reach the Nexus through three main traditions: Divine enchantment, Occult spellcraft and Natural magic. The Divine tradition is tied to the gods. Practitioners can design domain-specific spellcraft under a god's influence.\n\n### Psionic manipulation\n\nA rarer fourth discipline is psionic manipulation. The setting page calls it rarer than the three main traditions, and the Nexus page lists it among the traditions.\n\n### Where the detail is\n\nThe individual pages for Divine, Occult, Natural and Psionic magic are still placeholders with no text beyond their names. This entry therefore collects what the setting and Nexus pages say about the traditions, and it does not describe any tradition's rules.",
+        "zh": "### 奈克瑟斯与法术\n\n奈克瑟斯场是一切魔法的源头。法术汲取并操纵奈克瑟斯，并受其限制：每个法术都要求施法者的身体付出代谢代价，即便是诸神，也受奈克瑟斯规则的约束。\n\n### 三大传统\n\n凡人通过三大主要传统接触奈克瑟斯：神圣附魔（Divine enchantment）、秘术法术（Occult spellcraft）与自然魔法（Natural magic）。神圣传统与诸神相连，施法者可以在某位神的影响下设计特定领域的法术。\n\n### 心灵操纵\n\n较为罕见的第四种学科是心灵操纵（psionic manipulation）。设定页面称其比三大主要传统更为稀少，而奈克瑟斯页面则将其列为传统之一。\n\n### 详细内容在哪里\n\n神圣、秘术、自然与心灵魔法各自的页面目前仍是占位内容，除名称外没有文字。因此，本条目汇集了设定页与奈克瑟斯页对各传统的描述，并不描述任何传统的规则。"
+      },
+      "sources": [
+        {
+          "file": "elegor/main_setting.html.txt"
+        },
+        {
+          "file": "elegor/nexus.html.txt"
+        },
+        {
+          "file": "elegor/nexus_magic_divine.html.txt"
+        },
+        {
+          "file": "elegor/nexus_magic_occult.html.txt"
+        },
+        {
+          "file": "elegor/nexus_magic_natural.html.txt"
+        },
+        {
+          "file": "elegor/nexus_magic_psionic.html.txt"
+        }
+      ],
+      "related": [
+        "nexus-field",
+        "the-gods"
+      ],
+      "claims": [
+        {
+          "en": "Mortals reach the Nexus through three main traditions, Divine, Occult and Natural, with a rarer fourth discipline of psionic manipulation.",
+          "zh": "凡人通过神圣、秘术与自然三大主要传统接触奈克瑟斯，另有较为罕见的心灵操纵作为第四学科。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "01 The Nexus Field"
+        },
+        {
+          "en": "Spellcraft has metabolic costs paid by the caster, and it is bound by Nexus rules.",
+          "zh": "法术的代谢代价由施法者承担，并受奈克瑟斯规则约束。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "01 The Nexus Field"
+        },
+        {
+          "en": "Practitioners can design domain-specific spellcraft under a god's influence.",
+          "zh": "施法者可以在某位神的影响下设计特定领域的法术。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "05 The gods"
+        },
+        {
+          "en": "The Divine, Occult, Natural and Psionic magic pages contain only their names, with no description.",
+          "zh": "神圣、秘术、自然与心灵魔法的页面只包含各自名称，没有描述。",
+          "file": "elegor/nexus_magic_divine.html.txt",
+          "section": "Divine Magic"
+        }
+      ],
+      "pending": [
+        "The four tradition pages are placeholders, so the rules of each tradition are not defined in the sources read here; this entry is the merged fallback the writer brief asks for.",
+        "The setting page counts three main traditions plus a 'rarer fourth', while the Nexus page says 'three mortal traditions' and lists psionic magic among the four traditions. The two wordings are both kept."
+      ]
+    },
+    {
+      "id": "awokenkind",
+      "type": "people",
+      "name": {
+        "en": "Awokenkind",
+        "zh": "唤醒族"
+      },
+      "summary": {
+        "en": "Awokenkind is the genus of all sapient Effectus species, and in most Elegorian cities their peoples live side by side rather than apart.",
+        "zh": "唤醒族（Awokenkind）是所有有智慧的效能族（Effectus）物种所属的属，在埃莱戈尔的大多数城市中，各族共同生活，而非彼此分隔。"
+      },
+      "body": {
+        "en": "### Who they are\n\nAwokenkind is the genus for all sapient Effectus species: those capable of language, culture, self-awareness and social structure. The recorded species are orcs, trows, humans, dwarves, piros elves, umbral elves and elves. The Ledger of Forms also gives each an Ardaik name, such as Sapmirai for humans and Athirai for elves.\n\n### Living mixed\n\nMany humanoid species live across the whole of Elegor, and a single city usually holds people from many of them. A city's language and customs derive from its shared history, since a person's species rarely shows where they come from or what language they speak.\n\n### Closed communities\n\nClosed communities of a single species do exist, but they are rare and isolated. Most of Elegor lives mixed, and its cultures, trades and histories were built by different species living side by side on the same streets.\n\n### Institutions\n\nThe Societies page says that orders, guilds, academies and syndicates draw members from every species of Awokenkind.\n\n### What the sources leave open\n\nThe species pages contain only names and the note 'illustration forthcoming'. The sources do not describe each species' traits, lifespans or history.",
+        "zh": "### 他们是谁\n\n唤醒族（Awokenkind）是所有有智慧的效能族（Effectus）物种所属的属：它们能够使用语言、拥有文化、具有自我意识与社会结构。已录入的物种有兽人、崔夫（trows）、人类、矮人、皮罗斯精灵、幽影精灵与精灵。《形态名录》还为每个物种给出了阿尔达伊克（Ardaik）语的名称，例如人类为萨普米拉伊（Sapmirai），精灵为阿西拉伊（Athirai）。\n\n### 混居的生活\n\n许多类人物种遍布整个埃莱戈尔，一座城市通常同时住着其中许多物种的人。一座城市的语言与风俗源于其共同的历史，因为一个人的物种很少能显示其出身或所说的语言。\n\n### 封闭的社群\n\n单一物种的封闭社群确实存在，但它们稀少而孤立。埃莱戈尔的大多数地方是混居的，其文化、贸易与历史，都是不同物种在同一条街道上并肩生活时共同塑造的。\n\n### 组织\n\n社会页面称，各种教团、行会、学院与辛迪加的成员来自唤醒族的每一个物种。\n\n### 资料留白之处\n\n各物种页面只包含名称与「插图即将推出」的说明。资料没有描述每个物种的特征、寿命或历史。"
+      },
+      "sources": [
+        {
+          "file": "elegor/life_effectus_naturaelis_laynics_awokenkind.html.txt"
+        },
+        {
+          "file": "elegor/life.html.txt"
+        },
+        {
+          "file": "elegor/main_setting.html.txt"
+        },
+        {
+          "file": "elegor/societies.html.txt"
+        }
+      ],
+      "related": [
+        "asarkai",
+        "zaergarai",
+        "arc-syndicate"
+      ],
+      "claims": [
+        {
+          "en": "Awokenkind is the genus of all sapient Effectus species, capable of language, culture, self-awareness and social structure.",
+          "zh": "唤醒族是所有有智慧的效能族物种所属的属，它们能使用语言、拥有文化、具有自我意识与社会结构。",
+          "file": "elegor/life_effectus_naturaelis_laynics_awokenkind.html.txt",
+          "section": "Awokenkind"
+        },
+        {
+          "en": "A single city usually holds people from many species, and its language and customs derive from shared history.",
+          "zh": "一座城市通常居住着多个物种的人，其语言与风俗源于共同的历史。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "04 The Peoples"
+        },
+        {
+          "en": "Closed communities of a single species exist but are rare and isolated.",
+          "zh": "单一物种的封闭社群存在，但稀少而孤立。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "04 The Peoples"
+        },
+        {
+          "en": "Institutions draw members from every species of Awokenkind.",
+          "zh": "各组织的成员来自唤醒族的每一个物种。",
+          "file": "elegor/societies.html.txt",
+          "section": "Societies and Institutions"
+        }
+      ],
+      "pending": [
+        "The species pages for humans, elves, dwarves, orcs, trows, piros elves and umbral elves are placeholders; no trait or history is described.",
+        "The Ledger of Forms gives Ardaik names for each species, but the sources do not explain the Ardaik language or how its names are formed."
+      ]
+    },
+    {
+      "id": "asarkai",
+      "type": "people",
+      "name": {
+        "en": "Asarkai",
+        "zh": "阿萨尔凯"
+      },
+      "summary": {
+        "en": "The Asarkai are a sapient people from the planet Asarion, who first came through the Nexus Point at Dunevale and who cross the Labyrinth with a skill no one else has matched.",
+        "zh": "阿萨尔凯（Asarkai）是来自阿萨里翁（Asarion）星球的有智慧种族，他们首次经由杜内谷（Dunevale）的奈克瑟斯节点来到埃莱戈尔，并以无人能及的技巧穿越迷宫。"
+      },
+      "body": {
+        "en": "### Origin\n\nThe Asarkai are an intelligent people from Asarion, a world linked to Elegor by the Labyrinth. Their first crossing into Elegor happened through the Dunevale Nexus Point in 144 P.A.; the source leaves that abbreviation unexplained.\n\n### Rule\n\nPaymon, the banished god of Arcane, governs them.\n\n### Crossing the Labyrinth\n\nTheir skill at moving through the Labyrinth is unrivalled, while everyone else gambles every time they step in.\n\n### Knowledge of Aether\n\nScholars of the Asarkai produced the earliest structured treatise on Aether for Elegor.\n\n### Classification\n\nThe Ledger of Forms files them under the Paymonkin genus, of Devacheos forma, within the Devagenai phylum, next to the Zaergarai.\n\n### What the sources leave open\n\nThe Asarkai species page has only a note that an illustration is forthcoming. Their looks, social order, customs and motives for travelling are absent.",
+        "zh": "### 起源\n\n阿萨尔凯人是来自阿萨里翁（Asarion）的有智慧种族，该星球通过迷宫与埃莱戈尔相连。他们首次经由杜内谷（Dunevale）的奈克瑟斯节点到来，时间是144 P.A.，资料未展开该缩写。\n\n### 统治\n\n阿萨尔凯人生活在佩蒙（Paymon）的统治之下，他是被放逐的秘术之神。\n\n### 穿越迷宫\n\n阿萨尔凯人能以无人能及的技巧穿越迷宫。对其他人来说，踏入其中则是一场与其飘移几何结构的赌博。\n\n### 对以太的认识\n\n阿萨尔凯的学者首次为埃莱戈尔提供了关于以太的系统阐述。这一阐述是设定中关于生命本质的主要来源之一。\n\n### 分类\n\n在《形态名录》中，阿萨尔凯人出现在Devagenai门之下、Devacheos型之中的Paymonkin属，与扎尔加莱（Zaergarai）同属。\n\n### 资料留白之处\n\n阿萨尔凯物种页面除「插图即将推出」外没有文字。资料没有描述阿萨尔凯人的外貌、社会、习俗，也没有说明他们迁徙的原因。"
+      },
+      "sources": [
+        {
+          "file": "elegor/main_setting.html.txt"
+        },
+        {
+          "file": "elegor/life.html.txt"
+        },
+        {
+          "file": "elegor/life_devarra_devagenai_devacheos_paymonkin_asarkai.html.txt"
+        }
+      ],
+      "related": [
+        "worlds-of-the-nexus",
+        "nexus-labyrinth",
+        "aether",
+        "zaergarai"
+      ],
+      "claims": [
+        {
+          "en": "The Asarkai are a sapient people from Asarion who first came through the Nexus Point at Dunevale in 144 P.A.",
+          "zh": "阿萨尔凯人是来自阿萨里翁的有智慧种族，他们在144 P.A.首次经由杜内谷的奈克瑟斯节点到来。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "03 A Universe of Worlds"
+        },
+        {
+          "en": "The Asarkai live under the rule of Paymon, the exiled god of Arcane, and can cross the Labyrinth with unmatched skill.",
+          "zh": "阿萨尔凯人生活在被放逐的秘术之神佩蒙的统治之下，并能以无人能及的技巧穿越迷宫。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "03 A Universe of Worlds"
+        },
+        {
+          "en": "Asarkai scholars gave Elegor the first systematic account of Aether.",
+          "zh": "阿萨尔凯学者首次为埃莱戈尔提供了关于以太的系统阐述。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "03 A Universe of Worlds"
+        }
+      ],
+      "pending": [
+        "The entry is well below the 180-word minimum because the Asarkai species page is a placeholder and the setting gives only a few sentences. It needs an editor decision or a fuller source.",
+        "'P.A.' is not defined in the files read here, so the entry does not say what it counts from.",
+        "The sources do not say which of the three alien species that came through the Labyrinth are the Asarkai; the setting page only says three came."
+      ]
+    },
+    {
+      "id": "zaergarai",
+      "type": "people",
+      "name": {
+        "en": "Zaergarai",
+        "zh": "扎尔加莱"
+      },
+      "summary": {
+        "en": "The Zaergarai are six strains of creatures that the surface calls cave demons and that share the Hollowdark with Elegorians; the sources name two of the strains, Greed and Nihilist.",
+        "zh": "扎尔加莱（Zaergarai）是地表称为洞穴恶魔的六种生物，与埃莱戈尔人共享空洞暗境；资料只点名了其中两种：贵欲（Greed）与虚无（Nihilist）。"
+      },
+      "body": {
+        "en": "### Who they are\n\nThe Zaergarai form six kinds of creatures that surface folk nickname cave demons. They make their home in the Hollowdark beneath Elegor, living alongside all sorts of Elegorians.\n\n### The strains\n\nOnly two are named. Greed controls the underground trade, including the Shrouded Vaults, where currency and confidences trade hands in the dark. Nihilist operates the pleasure trade; its houses accept patrons of every lineage and background who come below to seek what the upper world withholds.\n\n### Taxonomy\n\nThe Ledger of Forms places the Zaergarai within the Paymonkin genus, the Devacheos forma of the Devagenai phylum, next to the Asarkai.\n\n### What the sources leave open\n\nThe remaining four strains go unnamed and no strain's traits are described. The Zaergarai page has only placeholder art.",
+        "zh": "### 他们是谁\n\n扎尔加莱（Zaergarai）是地表世界称为洞穴恶魔的六种生物。它们生活在埃莱戈尔之下的次级世界空洞暗境（Hollowdark）中，并与各种埃莱戈尔人共享此境。\n\n### 各个分支\n\n资料点名了两个分支。贵欲（Greed）分支在各方面都在转动地下经济的轮子，经营着蒙纱地窖（Shrouded Vaults），金币与秘密在那里远离光亮地易手。虚无（Nihilist）分支经营欢愉市场，其宅邸接纳各种血统与出身的访客，这些访客来到地下寻找地表所不能给予的东西。\n\n### 分类\n\n在《形态名录》中，扎尔加莱属于Devagenai门、Devacheos型之下的Paymonkin属，与阿萨尔凯人同属。\n\n### 资料留白之处\n\n资料没有点名另外四个分支，也没有描述任何分支的特征。扎尔加莱的物种页面只有占位的插图说明。"
+      },
+      "sources": [
+        {
+          "file": "elegor/main_setting.html.txt"
+        },
+        {
+          "file": "elegor/life.html.txt"
+        },
+        {
+          "file": "elegor/life_devarra_devagenai_devacheos_paymonkin_zaergarai.html.txt"
+        }
+      ],
+      "related": [
+        "hollowdark",
+        "asarkai",
+        "awokenkind"
+      ],
+      "claims": [
+        {
+          "en": "The Zaergarai are six strains of creatures called cave demons on the surface, and they share the Hollowdark with Elegorians.",
+          "zh": "扎尔加莱是地表称为洞穴恶魔的六种生物，它们与埃莱戈尔人共享空洞暗境。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "06 The Hollowdark"
+        },
+        {
+          "en": "The Greed strain runs the underground economy, including the Shrouded Vaults.",
+          "zh": "贵欲分支主导地下经济，包括蒙纱地窖。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "06 The Hollowdark"
+        },
+        {
+          "en": "The Nihilist strain trades in the pleasure market, whose houses take in visitors of every lineage and origin.",
+          "zh": "虚无分支经营欢愉市场，其宅邸接纳各种血统与出身的访客。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "06 The Hollowdark"
+        }
+      ],
+      "pending": [
+        "Only Greed and Nihilist are named of the six strains; the other four are undefined in these files.",
+        "The history page, which is not in this batch's source list, mentions a war against the 'Dominion Zaergarai'; that reference is not used here."
+      ]
+    },
+    {
+      "id": "daruumai",
+      "type": "people",
+      "name": {
+        "en": "Daru'umai",
+        "zh": "达鲁乌迈"
+      },
+      "summary": {
+        "en": "The Daru'umai, meaning 'Those Who Darkened the Sky' in Ardaik, are beings of immense power who entered Elegor through the Rift during the Second Apocalypse; the gods drew them beyond the Rift, where the war continues.",
+        "zh": "达鲁乌迈（Daru'umai）是阿尔达伊克语中「遮暗天空者」之意，是在第二次末日中经由裂隙进入埃莱戈尔的强大存在；诸神将其驱逐到裂隙之外，战争至今仍在那里继续。"
+      },
+      "body": {
+        "en": "### Who they are\n\nThe Daru'umai are immensely powerful entities, cosmic beings more potent than the gods. In Ardaik their name means roughly \"Those Who Darkened the Sky\".\n\n### The descent\n\nThey poured into Elegor through the Rift during the Second Apocalypse, first showing up as huge figures made of smoke. When those figures took on flesh, the streaks they left behind turned into the Darukin, a flood of monstrous creatures that laid waste to cities and cut down all living things in their path.\n\n### The war\n\nThe Daru'umai delivered the Second Apocalypse upon Elegor and nearly finished it. The gods pushed them past the Rift, and the conflict there goes on.\n\n### Memory and effects\n\nThat descent still colours ordinary life across Elegor. The Daru'umai tear open Nexus Fractures to spread disorder, and Darukin still slip through them.\n\n### What the sources leave open\n\nNothing says what the Daru'umai want, what they look like apart from the smoke, or how many there are.",
+        "zh": "### 他们是谁\n\n达鲁乌迈（Daru'umai）是拥有巨大力量的存在，是甚至超越诸神的宇宙实体。其名在阿尔达伊克语中意为「遮暗天空者」。\n\n### 降临\n\n在第二次末日中，他们经由裂隙进入埃莱戈尔。他们以巨大的活烟之形出现；随着形体凝聚为血肉，他们身后的踪迹化为达鲁金（Darukin），那是无数恐怖的存在，它们蹂躏城市，屠杀途中的一切生灵。\n\n### 战争\n\n达鲁乌迈将第二次末日降临到埃莱戈尔身上，几乎使之终结。诸神将他们驱逐到裂隙之外，战争至今仍在那里继续。\n\n### 记忆与影响\n\n那次降临的记忆仍在塑造埃莱戈尔的日常生活。达鲁乌迈会撕开奈克瑟斯裂缝这种不稳定的空间裂口，以制造混乱，而达鲁金仍会穿过它们。\n\n### 资料留白之处\n\n资料没有说明达鲁乌迈想要什么，除降临时的烟雾外他们是什么样子，也没有说明他们有多少个体。"
+      },
+      "sources": [
+        {
+          "file": "elegor/main_setting.html.txt"
+        },
+        {
+          "file": "elegor/main_index.html.txt"
+        },
+        {
+          "file": "elegor/life_devarra_darukin.html.txt"
+        }
+      ],
+      "related": [
+        "the-rift",
+        "darukin",
+        "the-gods",
+        "nexus-labyrinth"
+      ],
+      "claims": [
+        {
+          "en": "The Daru'umai are beings of immense power who entered Elegor through the Rift during the Second Apocalypse.",
+          "zh": "达鲁乌迈是拥有巨大力量的存在，在第二次末日中经由裂隙进入埃莱戈尔。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "07 Beyond the Rift"
+        },
+        {
+          "en": "The Daru'umai's name means 'Those Who Darkened the Sky' in Ardaik, and they are said to outmatch even the gods.",
+          "zh": "达鲁乌迈在阿尔达伊克语中意为「遮暗天空者」，据称其力量甚至超越诸神。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "07 Beyond the Rift"
+        },
+        {
+          "en": "The gods drew the Daru'umai beyond the Rift, where the war continues.",
+          "zh": "诸神将达鲁乌迈驱逐到裂隙之外，战争仍在那里继续。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "The Second Apocalypse"
+        },
+        {
+          "en": "The descent was made as colossal figures of living smoke, and their trails became the Darukin.",
+          "zh": "降临时，他们以巨大的活烟之形出现，身后的踪迹化为达鲁金。",
+          "file": "elegor/main_index.html.txt",
+          "section": "The descent of the Daru'umai"
+        }
+      ],
+      "pending": [
+        "The sources do not give the Daru'umai's own Aether; only the Darukin's Aether is stated as Mayhem.",
+        "The main setting page's 'Read about the Daru'umai' page is a placeholder in these files; the entry rests on the setting and index pages."
+      ]
+    },
+    {
+      "id": "darukin",
+      "type": "people",
+      "name": {
+        "en": "Darukin",
+        "zh": "达鲁金"
+      },
+      "summary": {
+        "en": "The Darukin are the descendants of the Daru'umai: a phylum of immortal entities whose Aether is Mayhem and who share a single hive-mind network.",
+        "zh": "达鲁金（Darukin）是达鲁乌迈的后裔：一个门类的不朽存在，以混沌为以太，并共享同一个蜂群式思维网络。"
+      },
+      "body": {
+        "en": "### Origin\n\nThe Darukin descend from the Daru'umai. The Forms of Life page calls them undying beings whose Aether is Mayhem.\n\n### Hive mind\n\nThey are linked through a single collective mind.\n\n### Classification\n\nWithin the Ledger of Forms, the Darukin make up a phylum ranked second of seven tiers. Its formae are Keiraks, Dreadhars and Bhayanai. Dreadhars break into genera such as Nousshars, Psionic Dreadhars, Loimhars, Thanhars and Stoikhars. Among the psychic kinds, the Whisperer is a psionic Dreadhar scout that conceals itself in the open and wears away the minds around it.\n\n### Presence\n\nRemote parts of Elegor still harbour Darukin, which force their way through the three Nexus Points and the Fractures.\n\n### What the sources leave open\n\nKeiraks and Bhayanai have no recorded genera. The body plan, population and reach of the hive mind are not described.",
+        "zh": "### 起源\n\n达鲁金（Darukin）是达鲁乌迈的后裔。《生命形态》页面将其描述为以混沌为以太的不朽存在。\n\n### 蜂群思维\n\n所有达鲁金共享同一个蜂群式思维网络。\n\n### 分类\n\n在《形态名录》中，达鲁金构成一个门，在七级分类中位于第二级。其三个形相（formae）是基拉克（Keiraks）、恐惧者（Dreadhars）与巴亚纳伊（Bhayanai）。恐惧者又划分为若干属，包括努沙尔（Nousshars）、心灵恐惧者（Psionic Dreadhars）、洛姆哈尔（Loimhars）、坦哈尔（Thanhars）与斯托伊哈尔（Stoikhars）。在具有心灵能力的一类中，「低语者（Whisperer）」被描述为一名心灵恐惧者侦察兵，它隐藏于显眼之处，侵蚀附近人的心智。\n\n### 存在\n\n达鲁金仍然侵扰埃莱戈尔的几处偏远地带。它们会突破三个奈克瑟斯节点与奈克瑟斯裂缝，而达鲁乌迈撕开这些裂缝是为了制造混乱。\n\n### 资料留白之处\n\n基拉克与巴亚纳伊两个形相没有记录的属。资料没有描述达鲁金的身体、数量，也没有说明其蜂群思维的范围。"
+      },
+      "sources": [
+        {
+          "file": "elegor/life_devarra_darukin.html.txt"
+        },
+        {
+          "file": "elegor/life.html.txt"
+        },
+        {
+          "file": "elegor/main_setting.html.txt"
+        }
+      ],
+      "related": [
+        "daruumai",
+        "the-rift",
+        "aether"
+      ],
+      "claims": [
+        {
+          "en": "The Darukin are descendants of the Daru'umai, immortal entities whose Aether is Mayhem, and all of them share a hive-mind network.",
+          "zh": "达鲁金是达鲁乌迈的后裔，是以混沌为以太的不朽存在，且全部共享蜂群式思维网络。",
+          "file": "elegor/life_devarra_darukin.html.txt",
+          "section": "Darukin"
+        },
+        {
+          "en": "The Darukin form a phylum at tier 2 of 7, with the formae Keiraks, Dreadhars and Bhayanai.",
+          "zh": "达鲁金构成第二级的门，共七级分类中的第二级，其形相为基拉克、恐惧者与巴亚纳伊。",
+          "file": "elegor/life_devarra_darukin.html.txt",
+          "section": "Taxonomic position"
+        },
+        {
+          "en": "Darukin still infest a few remote stretches of the planet and break through the Nexus Points and Nexus Fractures.",
+          "zh": "达鲁金仍然侵扰星球上的几处偏远地带，并突破奈克瑟斯节点与奈克瑟斯裂缝。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "07 Beyond the Rift"
+        },
+        {
+          "en": "The Whisperer is a psionic Dreadhar scout that hides in plain sight and erodes the minds of those nearby.",
+          "zh": "低语者是一名心灵恐惧者侦察兵，它隐藏于显眼之处，侵蚀附近人的心智。",
+          "file": "elegor/life.html.txt",
+          "section": "Forms of Life"
+        }
+      ],
+      "pending": [
+        "The Keiraks and Bhayanai formae have no recorded genera, so the body of the phylum is only partly recorded.",
+        "The Darukin species-level pages are not written; 'Whisperer' is taken from the Forms of Life summary and has no full entry."
+      ]
+    },
+    {
+      "id": "elegor-society",
+      "type": "institution",
+      "name": {
+        "en": "Elegor Society",
+        "zh": "埃莱戈尔协会"
+      },
+      "summary": {
+        "en": "The Elegor Society is the real-world non-profit project organisation, in formation, that curates the Elegor canon, administers the Seal system and invites reviewers; it is not an in-world group.",
+        "zh": "埃莱戈尔协会（Elegor Society）是现实世界中正在筹建的非营利项目组织，负责整理埃莱戈尔正典、管理印章体系并邀请评审员；它不是设定世界中的团体。"
+      },
+      "body": {
+        "en": "### What it is\n\nThe Elegor Society is the real-world organisation behind the project, not an in-setting faction. It is in the process of incorporating as a non-profit, with formal registration anticipated in the early stage of the public launch. Until it is constituted, decisions are made on its behalf by its founders, Davide Ravasi and Riccardo Ravasi.\n\n### Role\n\nIts mandate is stewardship. It oversees the canon, the Seal scheme and the Compendium, weighs proposals for new lore, runs the Seals, brings seasoned Contributors onto its review body and protects the setting's long-run consistency. The top tier, the High Council, makes the last calls on lore additions and grants the Hallmarked and Pioneering Seals.\n\n### Attestation\n\nEach Compendium record is vouched for by a Voice of Elegor, and the Society is what keeps those records in order. Contributors must create at least one Voice of their own.\n\n### Contact\n\nQuestions on lore, Seal applications, licensing edge cases or governance go to the contact address published on the About page.\n\n### What the sources leave open\n\nReview Panel membership, the number of Seals granted so far and the exact date of formal registration are not given.",
+        "zh": "### 它是什么\n\n埃莱戈尔协会（Elegor Society）是埃莱戈尔项目背后的现实世界组织，而非设定内部的团体。它正在组建为一个非营利组织，正式注册计划在公开上线的早期阶段进行。在正式组建之前，其创始人戴维德·拉维西（Davide Ravasi）与里卡尔多·拉维西（Riccardo Ravasi）代表其做出正式决定。\n\n### 职能\n\n其权限属于保管性质。它负责官方正典、印章体系与百科。它审核新设定的提案，管理印章，邀请经验丰富的贡献者加入其审核机构，并维护世界长远的一致性。高级委员会（High Council）负责将内容加入设定的最终审核，并授予「认证」与「开拓」等印章。\n\n### 佐证\n\n百科中的每条记录都由一位埃莱戈尔之声佐证，协会负责整理这些记录。贡献者至少要创建一个属于自己的声音。\n\n### 联系\n\n关于设定、印章提交、授权问题或协会治理的疑问，可通过关于页面列出的协会联系地址提出。\n\n### 资料留白之处\n\n资料没有说明审核小组的成员构成、已颁发的印章数量，也没有说明正式注册将在何时进行。"
+      },
+      "sources": [
+        {
+          "file": "elegor/main_about.html.txt"
+        },
+        {
+          "file": "elegor/main_faq.html.txt"
+        },
+        {
+          "file": "elegor/main_index.html.txt"
+        }
+      ],
+      "related": [
+        "elegor-setting"
+      ],
+      "claims": [
+        {
+          "en": "The Elegor Society is being constituted as a non-profit organisation, with formal registration planned for the early phases of the public launch.",
+          "zh": "埃莱戈尔协会正在组建为非营利组织，正式注册计划在公开上线的早期阶段进行。",
+          "file": "elegor/main_about.html.txt",
+          "section": "03 The Elegor Society"
+        },
+        {
+          "en": "The Society curates the official corpus, administers the Seal system, invites Contributors into the Review Panel and guards the world's coherence.",
+          "zh": "协会负责整理官方正典、管理印章体系、邀请贡献者加入审核小组，并维护世界的一致性。",
+          "file": "elegor/main_about.html.txt",
+          "section": "03 The Elegor Society"
+        },
+        {
+          "en": "Until the Society is formally constituted, Davide and Riccardo Ravasi take official decisions on its behalf.",
+          "zh": "在协会正式组建之前，戴维德与里卡尔多·拉维西代表其做出正式决定。",
+          "file": "elegor/main_about.html.txt",
+          "section": "08 Who created Elegor"
+        },
+        {
+          "en": "The High Council handles final reviews that add material to the lore and awards the Hallmarked and Pioneering Seals.",
+          "zh": "高级委员会负责将内容加入设定的最终审核，并授予认证与开拓印章。",
+          "file": "elegor/main_index.html.txt",
+          "section": "Join the Review Panel or the High Council"
+        }
+      ],
+      "pending": [
+        "This is the real-world project organisation, included because the writer brief asks for it; it is not an in-world institution and should be labelled that way in the atlas.",
+        "The sources say the Society is 'being constituted' and that registration is planned, so its legal status is not yet final."
+      ]
+    },
+    {
+      "id": "the-gods",
+      "type": "concept",
+      "name": {
+        "en": "The gods",
+        "zh": "诸神"
+      },
+      "summary": {
+        "en": "The gods of Elegor embody the highest mastery of a domain, have limits shown by the Second Apocalypse, and since the Heresy War have acted through their Emissaries.",
+        "zh": "埃莱戈尔的诸神体现某一领域的至高造诣，其局限在第二次末日中得以显露；自异端战争以来，他们通过其使者（Emissaries）行事。"
+      },
+      "body": {
+        "en": "### What the gods are\n\nEvery deity here represents the peak of mastery over one realm of being or learning. They are not unlimited, as the Second Apocalypse exposed. Even so, a god and their Emissaries are still the first place to look for anything knowable, teachable or usable.\n\n### Gods and mortals\n\nThe Binding ties a god to a mortal and is one of the places the Nexus Field reveals itself. Set'Sin is the lunar deity, depicted behind a Pale Moon Mask. Paymon, banished god of Arcane, governs the Asarkai.\n\n### Kaelimur\n\nKaelimur crowns Mount Nakthira. The gods built it during the Age of Faith as their Elegorian residence. After they left, administrators guard it, look after its shrines and convene councils within.\n\n### Since the Heresy War\n\nSince the Heresy War the gods have stayed remote and act through their Emissaries, who carry out their intentions in the world. The war is named but not explained.\n\n### What the sources leave open\n\nWhat Emissaries are, how the Binding functions, what the Heresy War involved and why the gods departed are all unexplained. The Divinity page, meant to hold full entries, is still being assembled.",
+        "zh": "### 诸神是什么\n\n埃莱戈尔的每一位神都体现某一存在与知识领域的至高造诣。诸神有其局限，第二次末日使之显而易见。即便如此，一位神及其使者仍然是任何可知、可学、可用之事的首要参照。\n\n### 诸神与凡人\n\n缔约（Binding）是神与凡人之间的联结，也是奈克瑟斯场显现自身的地方之一。塞辛（Set'Sin）是月之神，以苍白月之面具（Pale Moon Mask）示人。佩蒙（Paymon）是被放逐的秘术之神，统治着阿萨尔凯人。\n\n### 凯利穆尔\n\n纳克提拉山（Mount Nakthira）顶上矗立着凯利穆尔（Kaelimur），这座城堡是诸神在信仰时代为自己在埃莱戈尔的居所而建。诸神离去后，由官员看管此城，照料其神庙，并在此聚会议事。\n\n### 异端战争之后\n\n自异端战争（Heresy War）以来，诸神保持距离，通过其使者行事，由使者在世间实现其意志。资料提到了这场战争，但没有描述它。\n\n### 资料留白之处\n\n资料没有说明使者是谁，缔约如何运作，异端战争究竟是什么，也没有说明诸神为何离去。承载完整条目的神性页面仍在编写之中。"
+      },
+      "sources": [
+        {
+          "file": "elegor/main_setting.html.txt"
+        },
+        {
+          "file": "elegor/main_index.html.txt"
+        },
+        {
+          "file": "elegor/divinity.html.txt"
+        }
+      ],
+      "related": [
+        "magic-traditions",
+        "daruumai",
+        "the-rift",
+        "worlds-of-the-nexus",
+        "elegor-setting"
+      ],
+      "claims": [
+        {
+          "en": "Each god embodies the highest mastery of a domain; since the Heresy War the gods act through their Emissaries.",
+          "zh": "每位神都体现某一领域的至高造诣；自异端战争以来，诸神通过其使者行事。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "05 The gods"
+        },
+        {
+          "en": "Kaelimur, atop Mount Nakthira, is the citadel the gods raised during the Age of Faith; officials now keep it and gather there in council.",
+          "zh": "位于纳克提拉山顶的凯利穆尔是诸神在信仰时代建造的城堡，如今由官员看管并在此议事。",
+          "file": "elegor/main_index.html.txt",
+          "section": "Kaelimur, the citadel of the gods"
+        },
+        {
+          "en": "Paymon is the exiled god of Arcane who rules the Asarkai; Set'Sin is the Moon god.",
+          "zh": "佩蒙是被放逐的秘术之神，统治着阿萨尔凯人；塞辛是月之神。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "03 A Universe of Worlds"
+        },
+        {
+          "en": "The Divinity page says its entries on the gods, Courts and Religions are still in progress.",
+          "zh": "神性页面称其关于诸神、教廷与宗教的条目仍在编写之中。",
+          "file": "elegor/divinity.html.txt",
+          "section": "Divinity"
+        }
+      ],
+      "pending": [
+        "The Heresy War is named but not described in any file read here, so its causes and outcome are undefined.",
+        "The Binding is named in two places without a definition.",
+        "The Heralds of a New Dawn appear in the index material on the Curse of the Nexus Children; they are not described as a divine or in-world body in these files, and are not written up here."
+      ]
+    },
+    {
+      "id": "worlds-of-the-nexus",
+      "type": "concept",
+      "name": {
+        "en": "Worlds of the Nexus",
+        "zh": "奈克瑟斯诸世界"
+      },
+      "summary": {
+        "en": "Elegor is one of countless worlds linked by the Nexus Labyrinth; the sources name Asarion, home of the Asarkai, as the other world with a Nexus Point, and say other worlds exist without naming them.",
+        "zh": "埃莱戈尔是由奈克瑟斯迷宫相连的无数世界之一；资料点名阿萨里翁（Asarion）为另一个拥有奈克瑟斯节点的世界，阿萨尔凯人的故乡，并称还有其他世界存在，但未予命名。"
+      },
+      "body": {
+        "en": "### Many worlds\n\nElegor is just one of innumerable worlds, every one bound by the same physical and metaphysical laws. The Labyrinth allows distant worlds to be reached, though the journey is hazardous.\n\n### Elegor\n\nElegor is the setting's home world, with three Nexus Points, the Hollowdark beneath its crust and the Rift torn above Varanthos.\n\n### Asarion\n\nAsarion is linked to Elegor by the Labyrinth and is where the Asarkai live, governed by Paymon, the exiled god of Arcane. It contains one Nexus Point, enclosed by a Sentinel Pyramid.\n\n### Other worlds\n\nThe index says the Labyrinth opens onto worlds scattered across the universe. The sources name no others beyond Asarion and describe none.\n\n### What the sources leave open\n\nAsarion's Nexus Point location, the appearance of Asarion and the relationships among the worlds are not stated.",
+        "zh": "### 众多世界\n\n埃莱戈尔只是无数世界中的一个，每个世界都受同样的物理与形而上规则约束。迷宫使遥远的世界变得可以抵达，不过穿越十分危险。\n\n### 埃莱戈尔\n\n埃莱戈尔是设定的母世界。它有三个奈克瑟斯节点，地表之下有空洞暗境，而裂隙则在瓦兰索斯上空撕开。\n\n### 阿萨里翁\n\n阿萨里翁（Asarion）是一颗通过迷宫与埃莱戈尔相连的行星，是阿萨尔凯人的故乡，他们生活在被放逐的秘术之神佩蒙的统治之下。阿萨里翁拥有一个奈克瑟斯节点，由一座哨兵金字塔封锁。\n\n### 其他世界\n\n索引称，迷宫通往宇宙中的各个世界。资料除阿萨里翁外没有点名其他世界，也没有描述任何更多的世界。\n\n### 资料留白之处\n\n资料没有说明阿萨里翁的奈克瑟斯节点位于何处，阿萨里翁是什么样子，也没有说明各个世界之间如何相互关联。"
+      },
+      "sources": [
+        {
+          "file": "elegor/main_index.html.txt"
+        },
+        {
+          "file": "elegor/main_setting.html.txt"
+        },
+        {
+          "file": "elegor/life.html.txt"
+        }
+      ],
+      "related": [
+        "nexus-labyrinth",
+        "asarkai",
+        "the-gods",
+        "elegor-setting"
+      ],
+      "claims": [
+        {
+          "en": "The Nexus Labyrinth makes it possible to reach worlds across the universe, and it links Elegor to Asarion.",
+          "zh": "奈克瑟斯迷宫使宇宙中的世界得以抵达，并把埃莱戈尔与阿萨里翁相连。",
+          "file": "elegor/main_index.html.txt",
+          "section": "The Labyrinth between the worlds"
+        },
+        {
+          "en": "Asarion is the home of the Asarkai and has one Nexus Point, contained by a Sentinel Pyramid.",
+          "zh": "阿萨里翁是阿萨尔凯人的故乡，拥有一个奈克瑟斯节点，由哨兵金字塔封锁。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "03 A Universe of Worlds"
+        },
+        {
+          "en": "Elegor has three Nexus Points, and the Hollowdark lies beneath its surface.",
+          "zh": "埃莱戈尔有三个奈克瑟斯节点，空洞暗境位于其地表之下。",
+          "file": "elegor/main_setting.html.txt",
+          "section": "03 A Universe of Worlds"
+        }
+      ],
+      "pending": [
+        "The sources do not name any world other than Elegor and Asarion, although they refer to 'worlds across the universe'.",
+        "The location of Asarion's Nexus Point is not stated.",
+        "The setting page's 'countless worlds' phrasing is kept; the index says 'worlds in the entire universe'. Both are compatible."
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "elegor",
+      "kind": "world",
+      "name": {
+        "en": "Elegor",
+        "zh": "埃莱戈尔"
+      },
+      "note": {
+        "en": "The setting's home world, with three Nexus Points, the Hollowdark beneath its surface and the Rift in its sky.",
+        "zh": "设定的母世界，拥有三个奈克瑟斯节点，地表之下是空洞暗境，天空中则有裂隙。"
+      },
+      "file": "elegor/main_setting.html.txt"
+    },
+    {
+      "id": "asarion",
+      "kind": "world",
+      "name": {
+        "en": "Asarion",
+        "zh": "阿萨里翁"
+      },
+      "note": {
+        "en": "A planet connected to Elegor through the Labyrinth and home of the Asarkai, ruled by the exiled god Paymon; it has one Nexus Point.",
+        "zh": "通过迷宫与埃莱戈尔相连的行星，阿萨尔凯人的故乡，由被放逐的神佩蒙统治；拥有一个奈克瑟斯节点。"
+      },
+      "file": "elegor/main_setting.html.txt"
+    },
+    {
+      "id": "hollowdark",
+      "kind": "world",
+      "name": {
+        "en": "Hollowdark",
+        "zh": "空洞暗境"
+      },
+      "note": {
+        "en": "A secondary world beneath Elegor, arranged in deep layers, shared by Elegorians and the Zaergarai.",
+        "zh": "埃莱戈尔之下的次级世界，呈深层分布，由埃莱戈尔人与扎尔加莱共享。"
+      },
+      "file": "elegor/main_setting.html.txt"
+    },
+    {
+      "id": "varanthos",
+      "kind": "site",
+      "name": {
+        "en": "Varanthos",
+        "zh": "瓦兰索斯"
+      },
+      "note": {
+        "en": "The place in whose sky the Rift opened when the Daru'umai entered during the Second Apocalypse. The sources do not describe what kind of place it is.",
+        "zh": "第二次末日中达鲁乌迈进入之时，裂隙在其上空撕开。资料没有说明它是哪种地方。"
+      },
+      "file": "elegor/main_index.html.txt"
+    },
+    {
+      "id": "dunevale",
+      "kind": "site",
+      "name": {
+        "en": "Dunevale",
+        "zh": "杜内谷"
+      },
+      "note": {
+        "en": "The Nexus Point through which the Asarkai first came to Elegor in 144 P.A.",
+        "zh": "阿萨尔凯人于144 P.A.首次来到埃莱戈尔时所经由的奈克瑟斯节点。"
+      },
+      "file": "elegor/main_setting.html.txt"
+    },
+    {
+      "id": "kaelimur",
+      "kind": "site",
+      "name": {
+        "en": "Kaelimur",
+        "zh": "凯利穆尔"
+      },
+      "note": {
+        "en": "A citadel the gods raised during the Age of Faith atop Mount Nakthira; officials now keep its temples and hold councils there.",
+        "zh": "诸神在信仰时代于纳克提拉山顶建造的城堡；如今由官员看管其神庙，并在此议事。"
+      },
+      "file": "elegor/main_index.html.txt"
+    },
+    {
+      "id": "mount-nakthira",
+      "kind": "region",
+      "name": {
+        "en": "Mount Nakthira",
+        "zh": "纳克提拉山"
+      },
+      "note": {
+        "en": "The mountain on which Kaelimur stands. The nav menu spells the name Nakhtira; the index spells it Nakthira.",
+        "zh": "凯利穆尔所在的山。导航菜单中拼写为Nakhtira，索引中则拼写为Nakthira。"
+      },
+      "file": "elegor/main_index.html.txt"
+    },
+    {
+      "id": "the-elemint",
+      "kind": "site",
+      "name": {
+        "en": "The Elemint",
+        "zh": "埃勒明特"
+      },
+      "note": {
+        "en": "On the plain just below Kaelimur, where the tools that govern the global economy are crafted.",
+        "zh": "位于凯利穆尔正下方的平原上，全球经济的管理工具在此制造。"
+      },
+      "file": "elegor/main_index.html.txt"
+    },
+    {
+      "id": "shrouded-vaults",
+      "kind": "site",
+      "name": {
+        "en": "Shrouded Vaults",
+        "zh": "蒙纱地窖"
+      },
+      "note": {
+        "en": "Vaults in the Hollowdark run by the Greed strain of Zaergarai, where coin and secrets change hands away from the light.",
+        "zh": "空洞暗境中由扎尔加莱贵欲分支经营的地窖，金币与秘密在此远离光亮地易手。"
+      },
+      "file": "elegor/main_setting.html.txt"
+    },
+    {
+      "id": "nexus-labyrinth",
+      "kind": "other",
+      "name": {
+        "en": "Nexus Labyrinth",
+        "zh": "奈克瑟斯迷宫"
+      },
+      "note": {
+        "en": "The shifting, lethal maze that formed when the Nexus shattered; it connects distant worlds.",
+        "zh": "奈克瑟斯破碎后形成的变幻致命迷宫，连接遥远的世界。"
+      },
+      "file": "elegor/main_setting.html.txt"
+    },
+    {
+      "id": "the-rift",
+      "kind": "other",
+      "name": {
+        "en": "The Rift",
+        "zh": "裂隙"
+      },
+      "note": {
+        "en": "A tear in the sky above Varanthos through which the Daru'umai entered Elegor; the gods sealed it behind them with the Barrier.",
+        "zh": "瓦兰索斯上空的裂口，达鲁乌迈经由此进入埃莱戈尔；诸神以屏障在其身后将其封印。"
+      },
+      "file": "elegor/main_setting.html.txt"
+    }
+  ]
+}

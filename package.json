@@ -1,0 +1,35 @@
+{
+  "name": "open-worlds-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "data": "bun scripts/build-data.ts",
+    "build": "tsc --noEmit && bun scripts/build-data.ts && vite build && bun scripts/postbuild.ts",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.scripts.json",
+    "check": "bun run typecheck && bun scripts/check-content.ts && bun scripts/build-data.ts --dry",
+    "test": "bun test tests",
+    "sources": "bun scripts/fetch-sources.ts",
+    "import": "bun scripts/import-drafts.ts",
+    "serve": "bun scripts/serve.ts",
+    "maps": "bun scripts/maps/valdris.ts && bun scripts/maps/grayshore.ts",
+    "vercel": "bun scripts/vercel-config.ts"
+  },
+  "dependencies": {
+    "@dajiaohuang/orbcraft": "file:vendor/dajiaohuang-orbcraft-0.15.9.tgz",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "lighthouse": "^13.8.0",
+    "playwright-core": "1.65.2",
+    "polygon-clipping": "0.15.7",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.8"
+  }
+}

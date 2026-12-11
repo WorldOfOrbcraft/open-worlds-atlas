@@ -1,0 +1,1081 @@
+{
+  "world": "grayshore",
+  "entries": [
+    {
+      "id": "grayshore-setting",
+      "type": "overview",
+      "name": {
+        "en": "Grayshore",
+        "zh": "灰岸"
+      },
+      "summary": {
+        "en": "Grayshore is an open, old-school fantasy setting for tabletop roleplaying, computer games and other works that need a consistent world. Its three guiding principles are high adventure, diversity and systems.",
+        "zh": "灰岸（Grayshore）是一个开放的老派奇幻设定，适用于桌面角色扮演、电子游戏以及其他需要统一世界观的作品。它的三条指导原则是高冒险、多样性与系统思维。"
+      },
+      "body": {
+        "en": "### What it is\n\nGrayshore is an old-school fantasy campaign setting for roleplaying games such as Dungeons & Dragons, for computer games, and for any other project that needs a consistent world. It is released under CC0, so anyone may use it, including in commercial work, without conditions. Its assets, code, maps and text are all public, and the project accepts pull requests.\n\n### High adventure\n\nThe setting aims to offer escapist power fantasies: stories in which people feel smart, strong, skilled and important, and in which the audience can empathise with such characters. Its subject matter is high-stakes conflict, freedom, heroism, leadership, difficult trials, exotic places, powerful entities and combat. Some enemies, such as kobolds and orcs, are plainly cruel and give players straightforward conflict. Most other adversaries are morally grey.\n\n### Diversity\n\nThe setting is meant to be varied in its places and its people. The authors reject the narrow views that old medieval-style fantasy often repeats, such as diminished value for women, the absence of people of colour and religious supremacy. They prefer to project today's values onto the imagined past, so that varied people and beliefs are part of the world rather than exceptions to it.\n\n### Systems\n\nHeroic stories centre on one person who solves a problem with a single act, and Grayshore keeps that lens for its adventures. The subject being examined is meant to be a complex system, with ripple effects and feedback loops. A dragon can stay a simple external threat while its presence reshapes geopolitics, trade, religion and migration.",
+        "zh": "### 设定是什么\n\n灰岸（Grayshore）是一个老派奇幻战役设定，可用于《龙与地下城》等角色扮演游戏、电子游戏，以及任何需要统一世界观的作品。它以CC0协议发布，任何人都可以无条件使用，包括用于商业作品。其中的素材、代码、地图和文本全部公开，项目也接受拉取请求。\n\n### 高冒险\n\n这个设定希望提供逃离现实式的权力幻想：让人物显得聪明、强壮、灵巧而重要，让读者或玩家能够与之共情。它关注的主题包括高风险冲突、自由、英雄主义、领导机会、艰难的考验、异域之地、强大的存在以及战斗。有些敌人，比如狗头人和兽人，明确残忍，能为玩家提供直截了当的冲突；其他大多数对手则是灰色道德的。\n\n### 多样性\n\n这个设定力求在地点和人物上都丰富多彩。作者不认同旧式中世纪风格奇幻常见的狭隘观念，例如轻视女性、缺少有色人种、宗教至上等。他们更倾向于把今天的价值观带入想象中的过去，让多样的人与信仰成为世界的常态，而不是例外。\n\n### 系统思维\n\n英雄故事以一个人凭一次行动解决问题为中心，灰岸保留了这种视角用于冒险。而被审视的对象本身应是一个复杂系统，其中有连锁效应与反馈回路。一条龙可以仍是简单的外部威胁，同时它的存在会重塑地缘政治、贸易、宗教和迁徙。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/README.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "Grayshore is released under CC0 and its assets, code, maps and text are public.",
+          "zh": "灰岸以CC0协议发布，其素材、代码、地图和文本均公开。",
+          "file": "grayshore/README.md",
+          "section": "Grayshore Open Source Campaign Setting"
+        },
+        {
+          "en": "The setting's three guiding principles are high adventure, diversity and systems.",
+          "zh": "设定的三条指导原则是高冒险、多样性与系统思维。",
+          "file": "grayshore/README.md",
+          "section": "Grayshore Open Source Campaign Setting"
+        },
+        {
+          "en": "High adventure covers high-stakes conflict, heroism, leadership, trials, exotic places, powerful entities and combat.",
+          "zh": "高冒险涵盖高风险冲突、英雄主义、领导机会、考验、异域之地、强大存在与战斗。",
+          "file": "grayshore/README.md",
+          "section": "High adventure"
+        },
+        {
+          "en": "Diversity means projecting present-day values onto the imagined past instead of repeating narrow medieval-style views.",
+          "zh": "多样性意味着把当下的价值观带入想象中的过去，而不是重复狭隘的中世纪式观念。",
+          "file": "grayshore/README.md",
+          "section": "Diversity"
+        },
+        {
+          "en": "Systems means heroic problems can be solved by understandable acts while the wider subject is a complex system.",
+          "zh": "系统思维意味着英雄式的问题可以通过易于理解的行动解决，而所研究的整体对象是复杂系统。",
+          "file": "grayshore/README.md",
+          "section": "Systems"
+        }
+      ],
+      "pending": [
+        "The README names orcs and kobolds as undeniably evil; the overview says goblins, giant spiders and ghouls exist. These are both listed in the sources and are not contradictory, but the editor may want a single creature list."
+      ]
+    },
+    {
+      "id": "the-concept",
+      "type": "lore",
+      "name": {
+        "en": "The concept",
+        "zh": "核心构想"
+      },
+      "summary": {
+        "en": "Grayshore's myths about magic and monsters are presented as foreknowledge of a future the setting depicts, and the setting is centred on the San Francisco Bay Area.",
+        "zh": "灰岸中关于魔法与怪物的传说被视为对设定所描绘的未来的预知，而这个设定以旧金山湾区为中心。"
+      },
+      "body": {
+        "en": "### Myths as foreknowledge\n\nIn Grayshore, the stories people told about magic, goblins, dragons and other supernatural things were not legends in the usual sense. They were foreknowledge: a collective sense of what was coming. The stories were not true when they were told, but they became true in the time ahead.\n\n### A medieval future\n\nThe setting takes place in a future where most people live with medieval technology and share the world with goblins, giant spiders and ghouls. Remnants of twenty-first-century technology survive, but most have lost their original use with age. Only the most durable structures, such as suspension bridges, highways, skyscrapers and bunkers, are still recognisable, and nearly all of them are overgrown with plants.\n\n### A Bay Area focus\n\nThe setting's geographic focus is the area now called the San Francisco Bay Area. It is full of archon artifacts and structures, some of them familiar to players, and it has its own features: an ocean coast, a large bay, a mountain range and a valley. The familiar landmarks give players a way to orient themselves, which is the reason the setting is anchored in this place.",
+        "zh": "### 作为预知的神话\n\n在灰岸，人们讲述的关于魔法、哥布林、龙和其他超自然事物的故事，并不是通常意义上的传说。它们是一种预知，是人们对即将到来之事的集体感知。这些故事在被讲述时并不属实，但在之后的时代里，它们成了真。\n\n### 中世纪式的未来\n\n故事发生在一个未来：大多数人仍用中世纪的技术生活，并与哥布林、巨蛛和食尸鬼共处。二十一世纪技术的残余仍然存在，但大多数因年代久远而失去了原本的用途。只有最耐久的结构，例如悬索桥、公路、摩天楼和地堡，仍能被认出，而且几乎都长满了植物。\n\n### 湾区焦点\n\n这个设定的地理焦点，是我们今天所称的旧金山湾区（San Francisco Bay Area）。这里遍布执政者（Archons）的遗物与建筑，其中一些对玩家来说颇为熟悉，同时这里也有自身的地貌：海岸、大海湾、山脉和山谷。这些熟悉的地标让玩家能够辨认方位，这也是设定以此地为锚点的原因。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/overview/concept.md"
+        }
+      ],
+      "related": [
+        "archons",
+        "why-the-bay-area",
+        "magic-in-grayshore"
+      ],
+      "claims": [
+        {
+          "en": "The myths about magic and monsters were foreknowledge, and they became true later rather than when they were told.",
+          "zh": "关于魔法和怪物的传说是预知，它们是在之后才成真，而非在讲述时成真。",
+          "file": "grayshore/overview/concept.md",
+          "section": "Concept"
+        },
+        {
+          "en": "Most people live with medieval technology among goblins, giant spiders and ghouls.",
+          "zh": "大多数人以中世纪技术生活，并与哥布林、巨蛛和食尸鬼共存。",
+          "file": "grayshore/overview/concept.md",
+          "section": "Concept"
+        },
+        {
+          "en": "Only the most durable buildings, such as suspension bridges, highways, skyscrapers and bunkers, are still recognisable, though overgrown.",
+          "zh": "只有最耐久的建筑，如悬索桥、公路、摩天楼和地堡，仍可辨认，但都已长满植物。",
+          "file": "grayshore/overview/concept.md",
+          "section": "Concept"
+        },
+        {
+          "en": "The geographic focus is the area now called the San Francisco Bay Area, with an ocean coast, a large bay, a mountain range and a valley.",
+          "zh": "地理焦点是今天所称的旧金山湾区，包括海岸、大海湾、山脉和山谷。",
+          "file": "grayshore/overview/concept.md",
+          "section": "Knights of San Francisco"
+        }
+      ],
+      "pending": [
+        "The source places the Bay Area material under a heading 'Knights of San Francisco', but the text under it says nothing about knights. The knights are not described anywhere in the sources read here.",
+        "The source says the familiar landmarks help players orient themselves; it does not say the setting was anchored there for that reason alone. The anchoring sentence is a paraphrase of reasons.md and should be checked by an editor."
+      ]
+    },
+    {
+      "id": "magic-in-grayshore",
+      "type": "lore",
+      "name": {
+        "en": "Magic in Grayshore",
+        "zh": "灰岸中的魔法"
+      },
+      "summary": {
+        "en": "Magic in Grayshore is rare and subdued. Its common kinds include basic healing, regeneration, possession, necromancy and pyrokinesis, and many people never see an act of wizardry.",
+        "zh": "灰岸中的魔法稀少而低调。常见的类型包括基础治疗、再生、附身、死灵术和控火术，许多普通人一生都没见过施法。"
+      },
+      "body": {
+        "en": "### Rare and subdued\n\nMagic is rare in Grayshore and kept low-key. The most common kinds are basic healing, regeneration, possession, necromancy and pyrokinesis. Many ordinary people live their whole lives without seeing a real act of wizardry.\n\n### Why the designers want magic\n\nThe design rationale in the sources is practical. In a world without magic, combat often reduces to fighting skill. With magic there are magic items and weapons, spells, necromancy, telepathy and many new ways to change the course of a fight. Magic is therefore meant to make game mechanics more interesting.\n\n### Necromancy and stigma\n\nNecromancy is among the common kinds, but the sample quest outline shows that it can carry a social stigma. Its hero, Aren, has a talent for necromancy that works as extreme healing and keeps it secret for that reason.\n\n### What the sources leave open\n\nThe sources do not describe how magic works, who can practise it, what it costs or how it is taught. Telepathy appears only in the design reasons as an example of what magic allows, so it is not confirmed as a common kind in the world.",
+        "zh": "### 稀少而低调\n\n灰岸中的魔法稀少，并且保持低调。最常见的类型是基础治疗、再生、附身、死灵术和控火术。许多普通人一生都没有亲眼见过真正的施法。\n\n### 设计者为何需要魔法\n\n资料中给出的设计理由很实际。在没有魔法的世界里，战斗往往只取决于武艺；有了魔法，就出现了魔法物品与武器、法术、死灵术、心灵感应，以及改变战局的诸多新方式。因此，魔法的作用是让游戏机制更有趣。\n\n### 死灵术与污名\n\n死灵术属于常见的类型之一，但示例任务大纲表明，它可能带有社会污名。其主角阿伦（Aren）拥有一种死灵术天赋，其效果近似极端的治疗，他也因此选择保密。\n\n### 资料留白之处\n\n资料没有说明魔法如何运作、谁能施法、代价是什么，也没有说明如何传授。心灵感应只出现在设计理由中，作为魔法能做到之事的例子，因此并未被确认为世界中的常见类型。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/overview/concept.md"
+        },
+        {
+          "file": "grayshore/overview/reasons.md"
+        },
+        {
+          "file": "grayshore/quests/edgehead_main.md"
+        }
+      ],
+      "related": [
+        "aren",
+        "why-fantasy"
+      ],
+      "claims": [
+        {
+          "en": "Magic is rare and subdued, and basic healing, regeneration, possession, necromancy and pyrokinesis are among the most common types.",
+          "zh": "魔法稀少而低调，基础治疗、再生、附身、死灵术和控火术是最常见的类型。",
+          "file": "grayshore/overview/concept.md",
+          "section": "Concept"
+        },
+        {
+          "en": "Many common people never see an act of wizardry.",
+          "zh": "许多普通人从未见过施法。",
+          "file": "grayshore/overview/concept.md",
+          "section": "Concept"
+        },
+        {
+          "en": "Magic is wanted because it adds items, spells, necromancy and telepathy, which change how fights go.",
+          "zh": "设定需要魔法，因为它带来魔法物品、法术、死灵术和心灵感应，改变战斗的走向。",
+          "file": "grayshore/overview/reasons.md",
+          "section": "Why genre fantasy?"
+        },
+        {
+          "en": "The hero's necromancy is a secret because the kind of magic carries a stigma.",
+          "zh": "主角的死灵术是秘密，因为这类魔法带有污名。",
+          "file": "grayshore/quests/edgehead_main.md",
+          "section": "The hero"
+        }
+      ],
+      "pending": [
+        "The quest outline calls the hero's necromancy 'extreme healing, really'. The overview lists necromancy as a common kind. Neither source defines necromancy in detail, so the entry does not describe its mechanics.",
+        "The quest outline is a working draft; the stigma is stated as a design fact but has not been tested against any wider setting material."
+      ]
+    },
+    {
+      "id": "society-and-power",
+      "type": "lore",
+      "name": {
+        "en": "Society and power",
+        "zh": "社会与权力"
+      },
+      "summary": {
+        "en": "Power in Grayshore is geographically fragmented, governments range from monarchies to democracies, and the setting's people and beliefs are much more varied than classic medieval fantasy.",
+        "zh": "灰岸的权力在地理上高度分散，政体从君主制到民主制不等，人与信仰的多样性远超经典中世纪奇幻。"
+      },
+      "body": {
+        "en": "### Fragmented power\n\nPolitical authority is spread across far more units than it is now. Small realms, feudal holdings and self-governing cities are the norm. Because messages, travellers and cargo can move no faster than a rider on horseback, large political bodies are difficult to create and hold together.\n\n### Forms of government\n\nRule takes many shapes here: kings and councils of nobles, rule by a small elite, priest-led states, and elected assemblies. Many old feudal structures survive, including chivalric orders, city-states and trade associations, though not every one of them does. A knight or noble may come from any ethnic background.\n\n### Diversity of people and belief\n\nCompared with medieval Europe, people of different backgrounds mix far more freely. Faiths vary widely; examples offered include Hinduism, unbelief, cargo cults, Christianity and Judaism. Women lead cities and teach at academies as often as men do, and same-sex love carries no social shame. Prejudice persists, yet it has no tradition to stand on; voicing racist views here is not a conservative stance but, in the overview's words, plainly deranged talk.\n\n### What the overview leaves out\n\nThe overview names no specific realms, rulers, factions or quarrels, so any political map or conflict has to come from other material.",
+        "zh": "### 分散的权力\n\n权力在地理上的分散程度远高于今天。小国、封地和独立城市很常见。信息、人员和货物最快只能以马的速度移动，因此很难建立并维持大型政治实体。\n\n### 政体形式\n\n政体从君主制、寡头制到神权政体与民主制不等。社会保留了许多中世纪的组织原则，如骑士制度、城邦和行会，但并非全部。骑士和贵族可以来自任何族裔。\n\n### 人与信仰的多样性\n\n族裔之间的隔离远少于中世纪欧洲。宗教丰富多样，概述中列举了印度教、无神论、货物崇拜、基督教和犹太教作为例子。女性领袖与学者和男性一样常见，同性恋也不被视为污点。偏执者仍然存在，但他们的观点无法依托传统。在这个设定中，说种族主义言论并不是保守，概述称之为彻头彻尾的疯话。\n\n### 概述未涉及之处\n\n概述没有提及具体的国家、统治者、派系或争端。任何政治地图或冲突，都必须来自其他资料。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/overview/concept.md"
+        }
+      ],
+      "related": [
+        "archons",
+        "heroes"
+      ],
+      "claims": [
+        {
+          "en": "Power is geographically fragmented, with small states, fiefdoms and independent cities.",
+          "zh": "权力在地理上分散，存在小国、封地和独立城市。",
+          "file": "grayshore/overview/concept.md",
+          "section": "Concept"
+        },
+        {
+          "en": "Forms of government range from monarchies and oligarchies to theocracies and democracies.",
+          "zh": "政体从君主制、寡头制到神权政体与民主制不等。",
+          "file": "grayshore/overview/concept.md",
+          "section": "Concept"
+        },
+        {
+          "en": "Ethnicities are much less segregated, religion is diverse, and female leaders and scholars are as frequent as male ones.",
+          "zh": "族裔隔离大幅减少，宗教多样，女性领袖与学者与男性一样常见。",
+          "file": "grayshore/overview/concept.md",
+          "section": "Concept"
+        }
+      ],
+      "pending": [
+        "The overview lists the examples of religion, but no specific faiths are described in any file read here."
+      ]
+    },
+    {
+      "id": "archons",
+      "type": "lore",
+      "name": {
+        "en": "Archons",
+        "zh": "执政者"
+      },
+      "summary": {
+        "en": "The Archons are the people of our own twenty-first century as the setting remembers them: widely known, but so old that their history is close to myth.",
+        "zh": "执政者（Archons）是这个设定所记得的我们这个二十一世纪的人：人人都知道他们的存在，但其历史已久远到接近神话。"
+      },
+      "body": {
+        "en": "### Who the Archons are\n\nIn Grayshore, 'Archons' is the name given to us: the people of the twenty-first century. The existence of the Archons is widely known, but their history is so old that it borders on myth. Their artifacts, buildings and durable structures survive in the setting, and some of them are the familiar sights of the Bay Area.\n\n### What survives of their knowledge\n\nScholars can still extract information from the age of the Archons, from rare books and from the few devices that still work. The experience of that knowledge is so different from the setting's own that it is seldom directly applicable. For that reason it rarely trickles down from scholars to common people.\n\n### The Archon powers in history\n\nThe history describes the Last War as a struggle in which the remnants of the Archon powers fought for survival. The war only hastened their demise. The Shift, the event that opens this period, is when things previously assumed to be myths start to become real.\n\n### What the sources leave open\n\nThe sources do not describe what the Archons were like, how their societies were organised, or how their powers fell apart beyond the war. The Archons are referred to as 'us', so the setting's view is a retrospective one.",
+        "zh": "### 执政者是谁\n\n在灰岸，「执政者（Archons）」是对我们的称呼，即二十一世纪的人。人们普遍知道执政者的存在，但他们的历史已久远到接近神话。他们留下的遗物、建筑和耐久结构仍存在于这个世界，其中一些正是湾区的熟悉景观。\n\n### 他们的知识留存了什么\n\n学者仍能从执政者时代的遗物中提取信息，例如稀有的书籍，以及少数仍能运作的装置。这类知识的体验与设定自身的知识截然不同，因此很少能直接应用，也很少从学者流传到普通人手中。\n\n### 历史中的执政者力量\n\n历史资料将「最后之战」描述为执政者残余力量为生存而战的斗争，而这场战争只是加速了他们的衰亡。「转变」开启了通往这段历史的过程，也是神话开始成真的时刻。\n\n### 资料留白之处\n\n资料没有描述执政者是什么样的人，他们的社会如何组织，以及除了战争之外，他们的力量如何瓦解。资料称执政者为「我们」，因此这个设定的视角是回望式的。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/overview/concept.md"
+        },
+        {
+          "file": "grayshore/overview/history.md"
+        }
+      ],
+      "related": [
+        "the-concept",
+        "the-last-war",
+        "the-shift"
+      ],
+      "claims": [
+        {
+          "en": "The Archons are us, the people of the twenty-first century, and their history is so old that it borders on myth.",
+          "zh": "执政者就是我们这些二十一世纪的人，其历史久远到接近神话。",
+          "file": "grayshore/overview/concept.md",
+          "section": "Concept"
+        },
+        {
+          "en": "Scholars can extract information from artifacts such as rare books and the few working devices, but the knowledge is seldom directly applicable.",
+          "zh": "学者可以从稀有书籍和少数仍能运作的装置中提取信息，但这些知识很少能直接应用。",
+          "file": "grayshore/overview/concept.md",
+          "section": "Concept"
+        },
+        {
+          "en": "In the Last War, remnants of the Archon powers fought for survival, and the war only hastened their demise.",
+          "zh": "在「最后之战」中，执政者残余力量为生存而战，而战争只加速了他们的衰亡。",
+          "file": "grayshore/overview/history.md",
+          "section": "The Last War (60 BNE)"
+        }
+      ],
+      "pending": [
+        "The sources say the Archons' history is 'so old that it borders with myth', but they do not give a date for the Archon age or its end beyond the Shift and the Last War."
+      ]
+    },
+    {
+      "id": "economy-and-work",
+      "type": "lore",
+      "name": {
+        "en": "Economy and work",
+        "zh": "经济与劳动"
+      },
+      "summary": {
+        "en": "Most people in Grayshore work by hand in the fields, the military is a common career, and the rest of the economy is said to resemble medieval Europe.",
+        "zh": "灰岸的多数人以手工在田间劳作，军旅是常见的职业，其余经济部分据称与中世纪欧洲相似。"
+      },
+      "body": {
+        "en": "### Work in the field\n\nMost people labour by hand on farms. That share is smaller than the 95 to 99 percent of medieval Europeans who tilled the soil, largely because the setting can grow modern crops. Farm labour still makes up a large part of the population.\n\n### The military\n\nSoldiering is another frequent occupation. The overview attributes this to fractured rule and to dangerous creatures, which together produce a steady supply of fights.\n\n### The rest of the economy\n\nBeyond these, the overview compares the economy to medieval Europe's. The economy page is only a reference link to a discussion of population density and farming, so trade, currency and markets stay unspecified.",
+        "zh": "### 田间劳作\n\n多数人以手工方式在田间劳作。这一比例低于欧洲中世纪的水平，当时95%至99%的人从事耕作。主要原因是设定中可以种植现代作物。即便如此，农业劳动者的比例仍然相当可观。\n\n### 军旅\n\n军旅是另一种常见职业。概述给出的理由是，政治分裂与凶残怪物的存在带来了大量冲突。\n\n### 其余经济部分\n\n概述称，其余经济部分与中世纪欧洲的经济相似。经济页面本身只包含一个链接，指向一份关于人口密度、经济学与农业的讨论。它没有提供更多关于贸易、货币、行会或市场的细节，因此这些在此处仍未定义。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/overview/concept.md"
+        },
+        {
+          "file": "grayshore/overview/economy.md"
+        }
+      ],
+      "related": [
+        "society-and-power",
+        "heroes"
+      ],
+      "claims": [
+        {
+          "en": "Most people work manually in the fields, and the proportion is lower than in medieval Europe because modern crops can be grown.",
+          "zh": "多数人以手工在田间劳作，由于可以种植现代作物，这一比例低于中世纪欧洲。",
+          "file": "grayshore/overview/concept.md",
+          "section": "Concept"
+        },
+        {
+          "en": "The military is a common career because political fragmentation and monsters provide conflict.",
+          "zh": "军旅是常见的职业，因为政治分裂与怪物带来了冲突。",
+          "file": "grayshore/overview/concept.md",
+          "section": "Concept"
+        },
+        {
+          "en": "The economy page contains only a link to resources on population density, economics and agriculture.",
+          "zh": "经济页面只包含一个指向人口密度、经济学与农业资料的链接。",
+          "file": "grayshore/overview/economy.md",
+          "section": "Resources"
+        }
+      ],
+      "pending": [
+        "The economy source contains only a heading and one resource link, so this entry is far below the 180-word minimum in WRITERS.md. It needs an editor or a source expansion before it can be merged.",
+        "The 'rest of the economy' is described only as similar to medieval Europe; the sources do not define trade, currency or markets."
+      ]
+    },
+    {
+      "id": "heroes",
+      "type": "lore",
+      "name": {
+        "en": "Heroes",
+        "zh": "英雄"
+      },
+      "summary": {
+        "en": "Heroes in Grayshore are supernaturally powerful adventurers and a major force in politics, the military, the economy and culture.",
+        "zh": "灰岸中的英雄是超自然强大的冒险者，在政治、军事、经济与文化中都是重要力量。"
+      },
+      "body": {
+        "en": "### Supernaturally powerful adventurers\n\nIn Grayshore, heroes are supernaturally powerful adventurers. The overview calls them a major force in every walk of life: politics, the military, the economy, culture and more.\n\n### Why heroes matter to the design\n\nThe setting's principles explain why heroes are central. Grayshore is built around high adventure, which offers power fantasy, leadership opportunities, challenging trials and powerful entities. Heroic stories, the principles say, are about one individual's power to change the world, and the setting keeps that lens for its problems.\n\n### Limits of the heroic lens\n\nThe same principles warn that the world does not work by single deeds. The subject of a story is meant to be a complex system, so a hero's act can be a simple answer to a problem while its wider effects are complex. Killing a single leader, the README warns, is as likely to make things worse as better.\n\n### What the sources leave open\n\nThe sources do not explain how heroes are recruited, trained, paid or organised, or how common they are among ordinary people.",
+        "zh": "### 超自然强大的冒险者\n\n在灰岸，英雄是超自然强大的冒险者。概述称他们在各个领域都是重要力量，包括政治、军事、经济、文化等。\n\n### 英雄对设计为何重要\n\n设定的原则解释了英雄为何居于核心。灰岸围绕高冒险构建，提供权力幻想、领导机会、艰难考验和强大存在。原则称，英雄故事关乎个人改变世界的力量，而这个设定为其问题保留了这一视角。\n\n### 英雄视角的局限\n\n同样的原则也警告，世界并非靠单一的行动运转。故事的对象应当是一个复杂系统，因此英雄的行动可能是对问题的简单回答，而其更广泛的效果却很复杂。README 提醒，杀死单个领袖，使局势变坏的可能性与变好一样大。\n\n### 资料留白之处\n\n资料没有解释英雄如何招募、培养、支付报酬或组织，也没有说明他们在普通人中有多常见。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/overview/concept.md"
+        },
+        {
+          "file": "grayshore/README.md"
+        }
+      ],
+      "related": [
+        "society-and-power",
+        "economy-and-work",
+        "grayshore-setting"
+      ],
+      "claims": [
+        {
+          "en": "Heroes are supernaturally powerful adventurers and a major force in politics, the military, the economy and culture.",
+          "zh": "英雄是超自然强大的冒险者，在政治、军事、经济与文化中都是重要力量。",
+          "file": "grayshore/overview/concept.md",
+          "section": "Concept"
+        },
+        {
+          "en": "Heroic stories are about one individual's power to change the world, which the setting keeps as a lens.",
+          "zh": "英雄故事关乎个人改变世界的力量，设定将其保留为一种视角。",
+          "file": "grayshore/README.md",
+          "section": "Systems"
+        },
+        {
+          "en": "Real problems are complex systems, so a single heroic act seldom solves them.",
+          "zh": "现实中的问题是复杂系统，单一的英雄行动很少能解决它们。",
+          "file": "grayshore/README.md",
+          "section": "Systems"
+        }
+      ],
+      "pending": [
+        "The concept overview gives a single paragraph about heroes. The rest of this entry draws on the README's principles, so the editor should check whether the design framing belongs in the heroes entry or elsewhere."
+      ]
+    },
+    {
+      "id": "why-fantasy",
+      "type": "lore",
+      "name": {
+        "en": "Why fantasy",
+        "zh": "为何选择奇幻"
+      },
+      "summary": {
+        "en": "The design reasons for a fantasy setting rather than a historical or modern one are that magic enriches play, that usual combat raises no moral questions, and that familiar tropes work quickly.",
+        "zh": "选择奇幻而非历史或现代设定的设计理由是：魔法丰富游戏体验，寻常战斗不会引发道德疑问，熟悉的套路能迅速发挥作用。"
+      },
+      "body": {
+        "en": "### The question\n\nThe reasons file wonders why anyone still writes classic fantasy when hundreds already exist, and why a historical era such as ancient Rome or feudal Japan, or a contemporary setting, would not do instead. Grayshore's answer is fantasy, for three stated reasons.\n\n### Magic makes play richer\n\nThe authors want magic in the game. Without it, a duel reduces to who is more skilled with a blade. Once magic is present, you get enchanted gear, spells, raising the dead, mind-reading and countless ways to turn a battle around.\n\n### Usual combat raises no moral questions\n\nThey also want ordinary fights to pose no ethical dilemma. A savage, malevolent orc works as a foe on the level of folklore. A Roman slaveholder does not, and turning him into a morally acceptable target for a player's violence would demand effort better spent elsewhere.\n\n### Tropes work\n\nFamiliar tropes let players skip explanation. Seeing an orc strike a captive gives players, right at the start, the knowledge that swordplay, sorcery and mythic beasts all exist in this world.",
+        "zh": "### 问题\n\n理由文件提出一个疑问：既然已有数百个经典奇幻设定，为何还要再造一个？它也追问，为什么不采用古罗马或中世纪日本之类的历史时期，或现代背景。灰岸给出三个选择奇幻的理由。\n\n### 魔法让游戏更丰富\n\n设计者想要魔法。在没有魔法的世界里，战斗往往归结为武艺的较量。有了魔法，就有魔法物品、魔法武器、法术、死灵术和心灵感应，也有许多全新的方式来改变战斗的走向。\n\n### 寻常战斗不引发道德疑问\n\n设计者还希望，寻常的战斗不会带来道德上的疑问。一个凶残、野蛮的兽人是童话层面的原型敌人。而一个罗马奴隶主则不然，要让他成为玩家可以在道德上接受的暴力目标，需要付出大量本可用在他处的工作。\n\n### 套路奏效\n\n熟悉的套路能为玩家提供捷径。一个兽人殴打奴隶的场景，足以在游戏开始时告诉玩家，这个世界有剑术、魔法和奇幻的野兽。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/overview/reasons.md"
+        }
+      ],
+      "related": [
+        "magic-in-grayshore",
+        "why-the-bay-area"
+      ],
+      "claims": [
+        {
+          "en": "The designers want magic because it makes combat and mechanics more varied than fighting skill alone.",
+          "zh": "设计者想要魔法，因为它让战斗与机制比单纯的武艺更多样。",
+          "file": "grayshore/overview/reasons.md",
+          "section": "Why genre fantasy?"
+        },
+        {
+          "en": "A feral, cruel orc is an archetypal enemy, while a Roman slave owner needs work to become a morally acceptable target.",
+          "zh": "凶残的兽人是原型敌人，而罗马奴隶主需要大量工作才能成为道德上可接受的目标。",
+          "file": "grayshore/overview/reasons.md",
+          "section": "Why genre fantasy?"
+        },
+        {
+          "en": "Tropes give a shortcut: an orc hitting a slave signals swordplay, magic and fantastical beasts at once.",
+          "zh": "套路提供捷径：兽人殴打奴隶的场景立即传达出剑术、魔法与奇幻野兽的信息。",
+          "file": "grayshore/overview/reasons.md",
+          "section": "Why genre fantasy?"
+        }
+      ],
+      "pending": [
+        "The reasons file does not say why the Roman or medieval Japanese alternatives were rejected beyond the three reasons given."
+      ]
+    },
+    {
+      "id": "why-the-bay-area",
+      "type": "lore",
+      "name": {
+        "en": "Why the Bay Area",
+        "zh": "为何选择湾区"
+      },
+      "summary": {
+        "en": "The Bay Area is used because its iconic sights act as a shortcut that helps players orient themselves, imagine the setting and remember scenes.",
+        "zh": "之所以选择湾区，是因为它的标志性景观是一条捷径，能帮助玩家辨认方位、想象场景并记住剧情。"
+      },
+      "body": {
+        "en": "### An iconic shortcut\n\nThe iconic status of many Bay Area sights is a great shortcut. The Golden Gate Bridge, the San Francisco skyline, Alcatraz and similar places are known to many people. Their familiarity helps players orient themselves, helps their imagination, and helps them remember the scenes they play through.\n\n### A comparison\n\nThe reasons file gives two versions of a scene. In one, the party crosses the Adamantian Bridge to meet a wizard in the Tower of the Trident. In the other, the party hacks through overgrowth on the ancient Bay Bridge to meet the wizard of the Pyramid. The source says there is a big difference between the two, and the second version is set on a real, overgrown structure of the Bay Area.\n\n### The setting's focus\n\nThe same idea appears in the overview, which places the setting's geographic focus in the Bay Area. That area has an ocean coast, a large bay, a mountain range and a valley, along with the archon artifacts that players will recognise.",
+        "zh": "### 一条标志性的捷径\n\n许多湾区景观的标志性地位是一条很好的捷径。金门大桥、旧金山天际线、恶魔岛（Alcatraz）等地方为许多人所熟知。它们的熟悉感能帮助玩家辨认方位，激发想象，并帮助他们记住自己经历过的场景。\n\n### 一个对比\n\n理由文件给出了同一场景的两种版本。一种是队伍穿过「亚当提安桥（Adamantian Bridge）」去三叉戟塔（Tower of the Trident）见一位巫师；另一种是队伍在古老的海湾大桥（Bay Bridge）上拨开杂草，去见金字塔（Pyramid）的巫师。资料认为两者差别很大，而第二个版本设在一座真实的、已被植物覆盖的湾区建筑上。\n\n### 设定的焦点\n\n同样的想法也出现在概述中，概述将设定的地理焦点放在湾区。那里有海岸、大海湾、山脉和山谷，还有玩家会认出的执政者遗物。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/overview/reasons.md"
+        },
+        {
+          "file": "grayshore/overview/concept.md"
+        }
+      ],
+      "related": [
+        "the-concept",
+        "golden-gate-bridge",
+        "bay-bridge",
+        "transamerica-pyramid",
+        "alcatraz"
+      ],
+      "claims": [
+        {
+          "en": "The iconic status of Bay Area sights, such as the Golden Gate Bridge and Alcatraz, helps players orient themselves and remember scenes.",
+          "zh": "湾区景观的标志性地位，如金门大桥和恶魔岛，能帮助玩家辨认方位并记住场景。",
+          "file": "grayshore/overview/reasons.md",
+          "section": "Why San Francisco Bay Area?"
+        },
+        {
+          "en": "The source contrasts crossing the Adamantian Bridge with hacking through overgrowth on the ancient Bay Bridge, and calls the difference big.",
+          "zh": "资料将穿过亚当提安桥与在古老海湾大桥上拨开杂草进行对比，并称两者差别很大。",
+          "file": "grayshore/overview/reasons.md",
+          "section": "Why San Francisco Bay Area?"
+        },
+        {
+          "en": "The geographic focus is the San Francisco Bay Area, which has an ocean coast, a large bay, a mountain range and a valley.",
+          "zh": "地理焦点是旧金山湾区，其中包括海岸、大海湾、山脉和山谷。",
+          "file": "grayshore/overview/concept.md",
+          "section": "Knights of San Francisco"
+        }
+      ],
+      "pending": [
+        "The source does not say whether the 'Adamantian Bridge' is a real structure or an invented one; it is not identified with the Golden Gate Bridge anywhere in the sources.",
+        "The sources do not say that the Pyramid is the Transamerica Pyramid, only that the reasons file links the Pyramid to that article."
+      ]
+    },
+    {
+      "id": "calendar-of-grayshore",
+      "type": "lore",
+      "name": {
+        "en": "Calendar of Grayshore",
+        "zh": "灰岸历法"
+      },
+      "summary": {
+        "en": "Grayshore dates years as BNE (Before New Era, like BC or BCE) and NE (New Era, like AD).",
+        "zh": "灰岸以BNE（新纪元之前，相当于公元前）和NE（新纪元，相当于公元）来标记年份。"
+      },
+      "body": {
+        "en": "### Two labels\n\nThe history uses two labels for years. BNE means Before New Era and is the equivalent of BC or BCE in our calendar. NE means New Era and is the equivalent of AD. A year written as, for example, 60 BNE is sixty years before the New Era, and 1291 NE is in the New Era.\n\n### How the periods are dated\n\nThe periods of the history are dated with these labels: the Last War in 60 BNE, the Coming of the Dragons in 0 NE, and the Dead Prince's rising in 1291 NE, which is the start of the campaign. From our perspective, the setting lies more than a thousand years in the future.\n\n### The undated period\n\nThe Shift is dated X00 BNE. It is described as mere hundreds of years in our future, but the exact year is not given, so it is not placed on a precise timeline.\n\n### Open questions\n\nThe sources do not say where year zero falls relative to our calendar, or how the labels are used for any dates before the Shift.",
+        "zh": "### 两种标记\n\n历史资料使用两种年份标记。BNE 意为「新纪元之前」，在我们的历法中相当于公元前（BC 或 BCE）。NE 意为「新纪元」，相当于公元（AD）。例如，60 BNE 表示新纪元之前六十年，1291 NE 则位于新纪元之中。\n\n### 各时期的标注\n\n历史中的各时期都用这两种标记来注明年份：「最后之战」在60 BNE，「龙的降临」在0 NE，而亡者王子的复起在1291 NE，也就是战役的开始。从我们的视角看，这个设定位于一千多年之后的未来。\n\n### 未标注年份的时期\n\n「转变」被标为 X00 BNE。资料称它距离我们的未来只有数百年，但没有给出确切的年份，因此无法精确放在时间线上。\n\n### 留白之处\n\n资料没有说明零年与我们的历法如何对应，也没有说明在「转变」之前的任何日期如何使用这些标记。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/overview/history.md"
+        }
+      ],
+      "related": [
+        "the-shift",
+        "the-last-war",
+        "coming-of-the-dragons",
+        "the-dead-prince-rises"
+      ],
+      "claims": [
+        {
+          "en": "BNE means Before New Era, equivalent to BC or BCE, and NE means New Era, equivalent to AD.",
+          "zh": "BNE 指新纪元之前，相当于公元前；NE 指新纪元，相当于公元。",
+          "file": "grayshore/overview/history.md",
+          "section": "History"
+        },
+        {
+          "en": "The Last War is in 60 BNE, the Coming of the Dragons in 0 NE, and the Dead Prince rises in 1291 NE.",
+          "zh": "「最后之战」在60 BNE，「龙的降临」在0 NE，亡者王子在1291 NE复起。",
+          "file": "grayshore/overview/history.md",
+          "section": "History"
+        },
+        {
+          "en": "The Shift is dated X00 BNE, with no exact year given.",
+          "zh": "「转变」的年份标为 X00 BNE，未给出确切年份。",
+          "file": "grayshore/overview/history.md",
+          "section": "The Shift (X00 BNE)"
+        }
+      ],
+      "pending": [
+        "The calendar source is short; the body is well below the 180-word minimum in WRITERS.md and needs an editor decision on whether to merge it as is.",
+        "The history file describes the setting as more than a thousand years in the future, and The Shift as hundreds of years in the future. These are compatible but the source gives no exact conversion to our calendar."
+      ]
+    },
+    {
+      "id": "aren",
+      "type": "person",
+      "name": {
+        "en": "Aren",
+        "zh": "阿伦"
+      },
+      "summary": {
+        "en": "Aren is the working name of the hero in a Grayshore quest outline: a child of an impoverished lord with a secret talent for necromancy, who leaves home to rescue a kidnapped brother.",
+        "zh": "阿伦（Aren）是灰岸任务大纲中主角的工作名：一位贫穷领主的孩子，拥有一种秘而不宣的死灵术天赋，为了救出被绑架的兄弟而离家。"
+      },
+      "body": {
+        "en": "### Working name and status\n\nThe edgehead quest file is an outline, not a finished story, and 'Aren' is a working name. The hero is described as the son or daughter of an impoverished lord, so the outline does not fix the hero's gender.\n\n### Burden\n\nEveryone assumes Aren will be the reasonable child. The expectation is that Aren will use an education to take a stable bureaucratic job under a higher lord.\n\n### Secret\n\nAren has powers of necromancy, which work as extreme healing, but never speaks of them because this kind of magic carries a stigma.\n\n### The journey\n\nThe hero's sickly, talented and untamed nature is the start of the Hero's Journey framework. Aren has fled home to rescue a kidnapped brother and must join an elite order of knights to find him. The outline does not name the order.\n\n### Companion\n\nAren has a talking cat named Conscience, described in the outline as a companion who stays out of harm's way and is around most of the time.\n\n### What is still open\n\nThe outline lists the villain as to be decided. Its details are not written yet.",
+        "zh": "### 工作名与性质\n\n「edgehead」任务文件是一份大纲，而不是完成的故事，「阿伦（Aren）」是工作名。主角被描述为一位贫穷领主的儿子或女儿，因此大纲没有确定主角的性别。\n\n### 期望的负担\n\n所有人都认为阿伦会是那个懂事的孩子。人们期望他利用所受的教育，在更高等级领主之下谋得一份稳定的官僚职位。\n\n### 秘密\n\n阿伦拥有死灵术的能力，其效果如同极端的治疗，但他从不谈论这一点，因为这类魔法带有污名。\n\n### 旅程\n\n这位主角体弱、有天赋，又不羁，这正是英雄之旅框架的起点。阿伦已离家去救被绑架的兄弟，并必须加入一个精英骑士团才能找到他。大纲没有给这个骑士团命名。\n\n### 伙伴\n\n阿伦有一只会说话的猫，名叫良心（Conscience）。大纲将它描述为一个尽量远离危险、大多数时候都在身边的伙伴。\n\n### 尚未确定之处\n\n大纲将反派列为待定，其细节尚未写出。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/quests/edgehead_main.md"
+        }
+      ],
+      "related": [
+        "conscience",
+        "magic-in-grayshore"
+      ],
+      "claims": [
+        {
+          "en": "Aren is a working name for the hero, the son or daughter of an impoverished lord.",
+          "zh": "阿伦是主角的工作名，其身份是一位贫穷领主的儿子或女儿。",
+          "file": "grayshore/quests/edgehead_main.md",
+          "section": "The hero"
+        },
+        {
+          "en": "Aren is expected to take a stable bureaucratic job, but has a secret talent for necromancy that carries a stigma.",
+          "zh": "阿伦被期望谋得一份稳定的官僚职位，但其死灵术天赋带有污名，因此秘而不宣。",
+          "file": "grayshore/quests/edgehead_main.md",
+          "section": "The hero"
+        },
+        {
+          "en": "Aren has fled home to rescue a kidnapped brother and must join an elite order of knights to find him.",
+          "zh": "阿伦已离家去救被绑架的兄弟，并必须加入一个精英骑士团来寻找他。",
+          "file": "grayshore/quests/edgehead_main.md",
+          "section": "Edgehead main quest"
+        }
+      ],
+      "pending": [
+        "This is a quest outline with working names. Aren, the brother, the elite order of knights and the villain are all unnamed or undefined beyond what is written; the villain is listed as TBD.",
+        "The outline says 'his/her brother' in one place, so the sibling's gender is not settled; the editor may want to check the wording."
+      ]
+    },
+    {
+      "id": "conscience",
+      "type": "person",
+      "name": {
+        "en": "Conscience",
+        "zh": "良心"
+      },
+      "summary": {
+        "en": "Conscience is the talking cat in the Grayshore quest outline, a companion who stays out of harm's way and is with the hero most of the time.",
+        "zh": "良心（Conscience）是灰岸任务大纲中会说话的猫，是一个尽量远离危险、大多数时候与主角同在的伙伴。"
+      },
+      "body": {
+        "en": "### Role in the outline\n\nIn the edgehead quest outline, Aren has a talking cat called Conscience. The outline is a working draft, so Conscience is a design proposal rather than a settled character.\n\n### Why a companion\n\nThe outline says the hero needs an entity to converse with while adventuring, which is not too powerful or a burden. It should mostly stay out of harm's way but remain around most of the time. It should be something the player can become attached to, even though it is not very attached to the player.\n\n### Relationship to the hero\n\nThe outline's design choice is a companion that is present without being central, which is what the outline means by the phrase 'Conscience'. The name is the only detail the outline gives about its personality.\n\n### What is still open\n\nThe outline does not describe Conscience's voice, abilities, history or appearance, or how it talks to others besides Aren.",
+        "zh": "### 大纲中的角色\n\n在「edgehead」任务大纲中，阿伦有一只名叫良心（Conscience）的会说话的猫。这份大纲是工作草稿，因此良心是一个设计提案，而不是定型的角色。\n\n### 为何需要伙伴\n\n大纲说，主角在冒险时需要一个可以对话的存在，这个存在既不能过于强大，也不能成为负担。它应当大多数时候远离危险，却又大多数时候都在身边。它应当是玩家能够产生感情的对象，即使它本身并不太依附玩家。\n\n### 与主角的关系\n\n大纲的设计选择是：一个在场但并非中心的伙伴，这也是大纲用「良心」这一名字的含义。名字是大纲对其个性唯一给出的细节。\n\n### 尚未确定之处\n\n大纲没有描述良心的声音、能力、来历或外貌，也没有说明它除了与阿伦之外如何与他人交流。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/quests/edgehead_main.md"
+        }
+      ],
+      "related": [
+        "aren"
+      ],
+      "claims": [
+        {
+          "en": "Aren has a talking cat called Conscience.",
+          "zh": "阿伦有一只名叫良心的会说话的猫。",
+          "file": "grayshore/quests/edgehead_main.md",
+          "section": "Sidekick"
+        },
+        {
+          "en": "The companion should mostly stay out of harm's way, be around most of the time, and be attachable to by the player.",
+          "zh": "这个伙伴应大多数时候远离危险，大多数时候在身边，并能让玩家产生感情。",
+          "file": "grayshore/quests/edgehead_main.md",
+          "section": "Sidekick"
+        },
+        {
+          "en": "The outline says the companion should not be too powerful or a burden to the player.",
+          "zh": "大纲称，这个伙伴不应过于强大，也不应成为玩家的负担。",
+          "file": "grayshore/quests/edgehead_main.md",
+          "section": "Sidekick"
+        }
+      ],
+      "pending": [
+        "This is a working design in a quest outline, not a finished character. The outline does not describe Conscience's abilities or personality beyond its role.",
+        "The Conscience entry is about 160 English words, under the 180-word minimum, because the outline itself is only a few lines on this character."
+      ]
+    },
+    {
+      "id": "golden-gate-bridge",
+      "type": "landmark",
+      "name": {
+        "en": "Golden Gate Bridge",
+        "zh": "金门大桥"
+      },
+      "summary": {
+        "en": "The Golden Gate Bridge is one of the iconic Bay Area sights that players of Grayshore will recognise, a shortcut that helps them find their bearings.",
+        "zh": "金门大桥是灰岸玩家会认出的标志性湾区景观之一，是帮助玩家辨认方位的一条捷径。"
+      },
+      "body": {
+        "en": "### Role in Grayshore\n\nThe Golden Gate Bridge is named among the iconic Bay Area sights that players will know. The reasons file argues that such familiar sights are a shortcut: they help players orient themselves, support their imagination and help them remember the scenes they play through. The overview names the bridge as a familiar sight in the setting's Bay Area focus.\n\n### Surviving structures\n\nThe concept overview says that the most durable structures, including suspension bridges, remain recognisable, though overgrown. The Golden Gate is not named in that list, so the sources do not confirm it as one of those surviving structures.\n\n### Real world\n\nThe Golden Gate Bridge is a suspension bridge that spans the strait connecting San Francisco Bay to the Pacific Ocean, and it carries road traffic between San Francisco and Marin County.",
+        "zh": "### 在灰岸中的角色\n\n金门大桥（Golden Gate Bridge）被列为玩家会熟悉的标志性湾区景观之一。理由文件认为，这类熟悉的景观是一条捷径：它们帮助玩家辨认方位，支撑想象，并帮助他们记住所经历的场景。概述也将这座桥列为设定湾区焦点中的熟悉景观。\n\n### 留存的结构\n\n概念概述称，最耐久的结构，包括悬索桥，仍可辨认，只是长满植物。金门并未出现在这份名单中，因此资料并未确认它是这些留存结构之一。\n\n### 现实世界\n\n金门大桥是一座悬索桥，横跨连接旧金山湾与太平洋的海峡，承载着旧金山与马林县之间的道路交通。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/overview/reasons.md"
+        },
+        {
+          "file": "grayshore/overview/concept.md"
+        }
+      ],
+      "related": [
+        "why-the-bay-area",
+        "alcatraz"
+      ],
+      "claims": [
+        {
+          "en": "The Golden Gate Bridge is one of the iconic Bay Area sights players will recognise and use to orient themselves.",
+          "zh": "金门大桥是玩家会认出并借以辨认方位的标志性湾区景观之一。",
+          "file": "grayshore/overview/reasons.md",
+          "section": "Why San Francisco Bay Area?"
+        },
+        {
+          "en": "The overview names the Golden Gate Bridge as a familiar sight in the setting's Bay Area focus.",
+          "zh": "概述将金门大桥列为设定湾区焦点中的熟悉景观。",
+          "file": "grayshore/overview/concept.md",
+          "section": "Knights of San Francisco"
+        },
+        {
+          "en": "The Golden Gate Bridge is a suspension bridge across the strait that links San Francisco Bay to the Pacific Ocean.",
+          "zh": "金门大桥是一座横跨连接旧金山湾与太平洋海峡的悬索桥。",
+          "file": "real-world"
+        }
+      ],
+      "pending": [
+        "The concept overview says suspension bridges are among the most durable surviving structures, but does not name the Golden Gate Bridge in that list."
+      ]
+    },
+    {
+      "id": "alcatraz",
+      "type": "landmark",
+      "name": {
+        "en": "Alcatraz",
+        "zh": "恶魔岛"
+      },
+      "summary": {
+        "en": "Alcatraz is one of the iconic Bay Area sights that players of Grayshore will recognise, and a shortcut for orientation and memory.",
+        "zh": "恶魔岛（Alcatraz）是灰岸玩家会认出的标志性湾区景观之一，是帮助辨认方位与记忆的捷径。"
+      },
+      "body": {
+        "en": "### Role in Grayshore\n\nAlcatraz is named among the Bay Area sights that will be familiar to players. The concept overview gives it as one of the examples of such sights, and the reasons file counts its iconic status among the shortcuts that help players orient themselves and remember scenes.\n\n### Why it helps\n\nThe reasons file argues that a familiar place helps players' imagination and their memory of scenes. Alcatraz, like the Golden Gate Bridge, is one of the sights that let players place themselves in the setting without much explanation.\n\n### Real world\n\nAlcatraz Island is a small island in San Francisco Bay that was a federal prison until 1963. It is now a national park site.",
+        "zh": "### 在灰岸中的角色\n\n恶魔岛（Alcatraz）被列为玩家会熟悉的湾区景观之一。概念概述将它列为这类景观的例子之一，理由文件则将它的标志性地位计入那些帮助玩家辨认方位并记住场景的捷径。\n\n### 为何有帮助\n\n理由文件认为，熟悉的地点有助于玩家的想象力和对场景的记忆。恶魔岛与金门大桥一样，是让玩家无需多少解释就能把自己放进设定之中的景观。\n\n### 现实世界\n\n恶魔岛是旧金山湾中的一座小岛，在1963年之前曾是联邦监狱，如今是国家公园的一部分。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/overview/concept.md"
+        },
+        {
+          "file": "grayshore/overview/reasons.md"
+        }
+      ],
+      "related": [
+        "why-the-bay-area",
+        "golden-gate-bridge"
+      ],
+      "claims": [
+        {
+          "en": "Alcatraz is named as an iconic Bay Area sight that will be familiar to players.",
+          "zh": "恶魔岛被列为玩家会熟悉的标志性湾区景观。",
+          "file": "grayshore/overview/concept.md",
+          "section": "Knights of San Francisco"
+        },
+        {
+          "en": "Alcatraz Island is a small island in San Francisco Bay that was a federal prison until 1963 and is now a national park site.",
+          "zh": "恶魔岛是旧金山湾中的一座小岛，在1963年之前曾是联邦监狱，如今是国家公园的一部分。",
+          "file": "real-world"
+        },
+        {
+          "en": "The reasons file treats the iconic status of Alcatraz and similar sights as a shortcut for orientation and memory.",
+          "zh": "理由文件将恶魔岛及类似景观的标志性地位视为辨认方位与记忆的捷径。",
+          "file": "grayshore/overview/reasons.md",
+          "section": "Why San Francisco Bay Area?"
+        }
+      ],
+      "pending": [
+        "The sources name Alcatraz only as a familiar sight; they do not describe any role for it in the plot or the setting's history."
+      ]
+    },
+    {
+      "id": "bay-bridge",
+      "type": "landmark",
+      "name": {
+        "en": "San Francisco–Oakland Bay Bridge",
+        "zh": "旧金山–奥克兰海湾大桥"
+      },
+      "summary": {
+        "en": "The ancient Bay Bridge is overgrown in Grayshore, and players hacking through its growth to reach the wizard of the Pyramid is the setting's example of a more vivid scene.",
+        "zh": "在灰岸中，古老的海湾大桥已被植物覆盖，玩家拨开植被去见金字塔的巫师，是设定中一个更加生动场景的例子。"
+      },
+      "body": {
+        "en": "### Role in Grayshore\n\nThe reasons file refers to the ancient Bay Bridge as overgrown. In its example, a party hacks through the overgrowth on the bridge to meet the wizard of the Pyramid. The source contrasts this with crossing the Adamantian Bridge to meet a wizard in the Tower of the Trident, and says the difference is big.\n\n### Why it matters\n\nThe example shows the setting's approach: a real, decaying structure from the Bay Area gives a scene its physical texture. The reasons file presents this as one reason to focus the setting on the Bay Area.\n\n### Surviving structures\n\nThe concept overview says that suspension bridges, highways, skyscrapers and bunkers are among the most durable buildings that remain recognisable, though overgrown. The Bay Bridge is not named in that list.\n\n### Real world\n\nThe San Francisco–Oakland Bay Bridge is a long road bridge that crosses San Francisco Bay, linking San Francisco with Oakland.",
+        "zh": "### 在灰岸中的角色\n\n理由文件称，古老的海湾大桥已被植物覆盖。在它的例子中，队伍要拨开桥上的植被，去见金字塔的巫师。资料将这一场景与穿过亚当提安桥、去三叉戟塔见巫师的场景相比，并称两者的差别很大。\n\n### 为何重要\n\n这个例子展示了设定的做法：一座真实、正在衰败的湾区结构，为场景提供了实体的质感。理由文件将其作为把设定放在湾区的一个理由。\n\n### 留存的结构\n\n概念概述称，悬索桥、公路、摩天楼和地堡是最耐久、仍可辨认、只是长满植物的建筑。海湾大桥没有列入这份名单。\n\n### 现实世界\n\n旧金山–奥克兰海湾大桥是一座长途公路桥，横跨旧金山湾，连接旧金山与奥克兰。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/overview/reasons.md"
+        },
+        {
+          "file": "grayshore/overview/concept.md"
+        }
+      ],
+      "related": [
+        "why-the-bay-area",
+        "transamerica-pyramid"
+      ],
+      "claims": [
+        {
+          "en": "The ancient Bay Bridge is overgrown, and a party hacks through the growth to meet the wizard of the Pyramid.",
+          "zh": "古老的海湾大桥已被植物覆盖，队伍拨开植被去见金字塔的巫师。",
+          "file": "grayshore/overview/reasons.md",
+          "section": "Why San Francisco Bay Area?"
+        },
+        {
+          "en": "The source contrasts this scene with crossing the Adamantian Bridge and calls the difference big.",
+          "zh": "资料将这一场景与穿过亚当提安桥的场景相比，并称差别很大。",
+          "file": "grayshore/overview/reasons.md",
+          "section": "Why San Francisco Bay Area?"
+        },
+        {
+          "en": "The San Francisco–Oakland Bay Bridge is a long road bridge across San Francisco Bay linking San Francisco and Oakland.",
+          "zh": "旧金山–奥克兰海湾大桥是一座横跨旧金山湾、连接旧金山与奥克兰的长途公路桥。",
+          "file": "real-world"
+        }
+      ],
+      "pending": [
+        "The sources do not say whether the 'ancient Bay Bridge' is meant to be the present-day San Francisco–Oakland Bay Bridge or a fictional version; the reasons file links to the Wikipedia article, which suggests the real structure."
+      ]
+    },
+    {
+      "id": "transamerica-pyramid",
+      "type": "landmark",
+      "name": {
+        "en": "Transamerica Pyramid",
+        "zh": "泛美金字塔"
+      },
+      "summary": {
+        "en": "The Pyramid is where the wizard lives in Grayshore's Bay Bridge example, and the reasons file links it to the Transamerica Pyramid article.",
+        "zh": "在灰岸的海湾大桥例子中，金字塔是巫师居住之地，理由文件将它链接到泛美金字塔（Transamerica Pyramid）的条目。"
+      },
+      "body": {
+        "en": "### Role in Grayshore\n\nThe reasons file mentions the Pyramid as the place where a wizard lives. The party in the example must hack through the overgrown ancient Bay Bridge to meet that wizard. The source treats the Pyramid as a destination within the setting.\n\n### Link to the real building\n\nThe reasons file links the word Pyramid to an article about the Transamerica Pyramid. The sources do not say that the in-setting Pyramid is that building, but the link makes the connection clear for readers.\n\n### Real world\n\nThe Transamerica Pyramid is a pyramid-shaped skyscraper in the Financial District of San Francisco.",
+        "zh": "### 在灰岸中的角色\n\n理由文件提到，金字塔是一位巫师居住的地方。例子中的队伍必须拨开古老海湾大桥上的植被，才能去见这位巫师。资料把金字塔视为设定中的一个目的地。\n\n### 与真实建筑的联系\n\n理由文件把「金字塔」一词链接到泛美金字塔（Transamerica Pyramid）的条目。资料并未说明设定中的金字塔就是这座建筑，但这个链接让读者明白二者的对应关系。\n\n### 现实世界\n\n泛美金字塔是旧金山金融区的一座金字塔形摩天楼。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/overview/reasons.md"
+        }
+      ],
+      "related": [
+        "bay-bridge",
+        "why-the-bay-area"
+      ],
+      "claims": [
+        {
+          "en": "A wizard lives in the Pyramid, which the party must reach through the overgrown Bay Bridge.",
+          "zh": "一位巫师住在金字塔中，队伍必须穿过被植物覆盖的海湾大桥才能到达。",
+          "file": "grayshore/overview/reasons.md",
+          "section": "Why San Francisco Bay Area?"
+        },
+        {
+          "en": "The reasons file links the Pyramid to the Transamerica Pyramid article.",
+          "zh": "理由文件将金字塔链接到泛美金字塔的条目。",
+          "file": "grayshore/overview/reasons.md",
+          "section": "Why San Francisco Bay Area?"
+        },
+        {
+          "en": "The Transamerica Pyramid is a pyramid-shaped skyscraper in San Francisco's Financial District.",
+          "zh": "泛美金字塔是旧金山金融区的一座金字塔形摩天楼。",
+          "file": "real-world"
+        }
+      ],
+      "pending": [
+        "The sources do not state that the in-setting Pyramid is the Transamerica Pyramid; only the Wikipedia link in reasons.md connects them."
+      ]
+    },
+    {
+      "id": "the-shift",
+      "type": "age",
+      "name": {
+        "en": "The Shift",
+        "zh": "转变"
+      },
+      "summary": {
+        "en": "The Shift is an undefined major event at X00 BNE, hundreds of years in our future, after which things once thought to be myths begin to become real.",
+        "zh": "「转变」是发生在 X00 BNE 的一个未定义的重大事件，距离我们的未来数百年，此后曾被认为是神话的事物开始成为现实。"
+      },
+      "body": {
+        "en": "### When\n\nThe Shift is dated X00 BNE. The history describes it as mere hundreds of years in our future, so it is the earliest period in the history. The exact year is not given.\n\n### What happens\n\nSomething major happens. The history does not say what it is. Its effect is that things previously assumed to be myths start to become reality.\n\n### What the source leaves undefined\n\nThe source does not say what the event is, what causes it, where it happens, how quickly the change spreads, or whether it is one event or a series. It also gives no exact year, so the Shift cannot be placed precisely on the timeline.",
+        "zh": "### 时间\n\n「转变」被标注为 X00 BNE。历史资料称它距离我们的未来只有数百年，因此它是历史中最早的时期。资料没有给出确切年份。\n\n### 发生了什么\n\n发生了某件重大的事情。历史资料没有说明那是什么。它的效果是：此前被认为是神话的事物开始成为现实。\n\n### 资料未定义之处\n\n资料没有说明这一事件是什么、由什么引起、发生在哪里、变化蔓延得有多快，也没有说明它是一次事件还是一连串事件。由于没有确切年份，「转变」无法被精确放在时间线上。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/overview/history.md"
+        }
+      ],
+      "related": [
+        "the-last-war",
+        "calendar-of-grayshore",
+        "archons"
+      ],
+      "claims": [
+        {
+          "en": "The Shift is dated X00 BNE and described as hundreds of years in our future.",
+          "zh": "「转变」标注为 X00 BNE，被描述为距离我们的未来数百年。",
+          "file": "grayshore/overview/history.md",
+          "section": "The Shift (X00 BNE)"
+        },
+        {
+          "en": "Something major happens, and what exactly it is remains undefined; things assumed to be myths start to become reality.",
+          "zh": "发生了某件重大的事情，具体是什么仍未定义；被认为是神话的事物开始成为现实。",
+          "file": "grayshore/overview/history.md",
+          "section": "The Shift (X00 BNE)"
+        },
+        {
+          "en": "The history says the setting is more than a thousand years in our future, while the Shift is hundreds of years in it.",
+          "zh": "历史资料称，这个设定位于我们未来一千多年之后，而「转变」则距离我们的未来数百年。",
+          "file": "grayshore/overview/history.md",
+          "section": "History"
+        }
+      ],
+      "pending": [
+        "The Shift has no exact year (X00 BNE), so it is left out of the events list. The source's note 'what exactly happens is undefined as of this writing' means the event itself is unresolved."
+      ]
+    },
+    {
+      "id": "the-last-war",
+      "type": "age",
+      "name": {
+        "en": "The Last War",
+        "zh": "最后之战"
+      },
+      "summary": {
+        "en": "The Last War, dated 60 BNE, is the period in which the new happenings destabilised everything and remnants of the archon powers fought for survival and hastened their own demise.",
+        "zh": "「最后之战」标注为60 BNE，是新出现的事件动摇一切、执政者残余力量为生存而战并加速自身衰亡的时期。"
+      },
+      "body": {
+        "en": "### When\n\nDated 60 BNE, which is sixty years before the New Era.\n\n### What happens\n\nUpheaval from the new events shakes every foundation. What remains of the archon powers fights simply to survive, yet the fighting only speeds up their end.\n\n### What the source leaves undefined\n\nThe source does not name the new happenings, which are presumably the same events begun in the Shift, but it does not say so. It does not say who fights whom, how the war was fought, how long it lasted, or where. It also does not say whether any archon power survived it.",
+        "zh": "### 时间\n\n「最后之战」标注为60 BNE，即新纪元之前六十年。\n\n### 发生了什么\n\n新出现的事件动摇了一切。执政者残余力量为生存而战，但这场战争只是加速了他们的衰亡。\n\n### 资料未定义之处\n\n资料没有说明那些新出现的事件是什么，它们或许与「转变」时开始的事件有关，但资料并未明说。资料没有说明谁与谁交战、战争如何进行、持续多久、发生在何处，也没有说明是否有任何执政者力量在战后幸存。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/overview/history.md"
+        }
+      ],
+      "related": [
+        "the-shift",
+        "archons",
+        "calendar-of-grayshore"
+      ],
+      "claims": [
+        {
+          "en": "The Last War is dated 60 BNE.",
+          "zh": "「最后之战」标注为60 BNE。",
+          "file": "grayshore/overview/history.md",
+          "section": "The Last War (60 BNE)"
+        },
+        {
+          "en": "The new happenings destabilise everything, and remnants of the archon powers wage a war for survival that only hurries their demise.",
+          "zh": "新出现的事件动摇了一切，执政者残余力量为生存而战，而战争只会加速他们的衰亡。",
+          "file": "grayshore/overview/history.md",
+          "section": "The Last War (60 BNE)"
+        },
+        {
+          "en": "In the history, the Last War is listed after the Shift and before the Coming of the Dragons.",
+          "zh": "在历史资料中，「最后之战」列于「转变」之后、「龙的降临」之前。",
+          "file": "grayshore/overview/history.md",
+          "section": "History"
+        }
+      ],
+      "pending": [
+        "The source does not say whether the 'new happenings' are the same as the event at the Shift; this entry does not assume they are."
+      ]
+    },
+    {
+      "id": "coming-of-the-dragons",
+      "type": "age",
+      "name": {
+        "en": "Coming of the Dragons",
+        "zh": "龙的降临"
+      },
+      "summary": {
+        "en": "The Coming of the Dragons, dated 0 NE, is when the top of the food chain arrives; most people assume it was the last myth to become real, and the source says that assumption is wrong.",
+        "zh": "「龙的降临」标注为0 NE，是食物链顶端的存在到来之时；大多数人认为这是最后一个成真的神话，而资料称此看法有误。"
+      },
+      "body": {
+        "en": "### When\n\nThe Coming of the Dragons is dated 0 NE, the year zero of the New Era.\n\n### What happens\n\nThe top of the food chain arrives. Most people assume this to be the last myth to become reality. The source states that this assumption is wrong, but does not say which myth is the last.\n\n### What the source leaves undefined\n\nThe source marks the rest of this period as 'TBA', so the arrival is not described. It does not say what the dragons are, where they come from, how they arrive, how people react, or how this relates to the Last War, which is dated 60 years earlier.",
+        "zh": "### 时间\n\n「龙的降临」标注为0 NE，即新纪元的零年。\n\n### 发生了什么\n\n食物链的顶端到来了。大多数人认为这是最后一个成为现实的神话。资料称这一看法有误，但没有说明哪一个神话才是最后一个。\n\n### 资料未定义之处\n\n资料将这一时期的其余内容标为「待定」，因此龙的到来并未得到描述。资料没有说明龙是什么、从哪里来、如何到来、人们如何反应，也没有说明它与早六十年的「最后之战」有何关系。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/overview/history.md"
+        }
+      ],
+      "related": [
+        "the-last-war",
+        "calendar-of-grayshore",
+        "magic-in-grayshore"
+      ],
+      "claims": [
+        {
+          "en": "The Coming of the Dragons is dated 0 NE, when the top of the food chain arrives.",
+          "zh": "「龙的降临」标注为0 NE，食物链顶端的存在在此时到来。",
+          "file": "grayshore/overview/history.md",
+          "section": "Coming of the Dragons (0 NE)"
+        },
+        {
+          "en": "Most people assume this is the last myth to become reality, but the source says that assumption is wrong.",
+          "zh": "大多数人认为这是最后一个成真的神话，但资料称这一假设有误。",
+          "file": "grayshore/overview/history.md",
+          "section": "Coming of the Dragons (0 NE)"
+        },
+        {
+          "en": "The history marks the rest of the Coming of the Dragons section as TBA.",
+          "zh": "历史资料将「龙的降临」一节的其余内容标为待定。",
+          "file": "grayshore/overview/history.md",
+          "section": "Coming of the Dragons (0 NE)"
+        }
+      ],
+      "pending": [
+        "The source marks the rest of this period as 'TBA' and does not say which myth is actually the last to become real.",
+        "The source's parenthetical 'it is not' does not identify what the actual last myth is, so this entry does not name one."
+      ]
+    },
+    {
+      "id": "the-dead-prince-rises",
+      "type": "age",
+      "name": {
+        "en": "The Dead Prince rises near San Francisco",
+        "zh": "亡者王子在旧金山附近复起"
+      },
+      "summary": {
+        "en": "In 1291 NE the Dead Prince rises near San Francisco, and this is the start of the Grayshore campaign.",
+        "zh": "在1291 NE，亡者王子在旧金山附近复起，这也是灰岸战役的开端。"
+      },
+      "body": {
+        "en": "### When\n\nThe Dead Prince raises near San Francisco in 1291 NE. The history marks this as the start of the campaign.\n\n### What happens\n\nThe Dead Prince rises. The rising is set near San Francisco, which is the setting's geographic focus.\n\n### What the source leaves undefined\n\nThe source does not say who the Dead Prince is, what the rising involves, why it happens at that time or place, or what the Dead Prince wants. It also does not say how the campaign proceeds after the start. The history is short, so the period is largely undefined beyond the single event.",
+        "zh": "### 时间\n\n亡者王子在1291 NE于旧金山附近复起。历史资料将此标记为战役的开始。\n\n### 发生了什么\n\n亡者王子复起。这次复起发生在旧金山附近，而旧金山正是设定的地理焦点。\n\n### 资料未定义之处\n\n资料没有说明亡者王子是谁、复起意味着什么、为何在此时此地发生，也没有说明亡者王子想要什么。资料也没有说明战役在开始之后如何推进。由于历史资料很简短，这一时期除了这一事件之外基本未被定义。"
+      },
+      "sources": [
+        {
+          "file": "grayshore/overview/history.md"
+        }
+      ],
+      "related": [
+        "calendar-of-grayshore",
+        "the-concept",
+        "why-the-bay-area"
+      ],
+      "claims": [
+        {
+          "en": "The Dead Prince rises near San Francisco in 1291 NE.",
+          "zh": "亡者王子在1291 NE于旧金山附近复起。",
+          "file": "grayshore/overview/history.md",
+          "section": "The Dead Prince raises near San Francisco (1291 NE)"
+        },
+        {
+          "en": "This is the start of the campaign.",
+          "zh": "这是战役的开始。",
+          "file": "grayshore/overview/history.md",
+          "section": "The Dead Prince raises near San Francisco (1291 NE)"
+        },
+        {
+          "en": "The history gives no description of the Dead Prince beyond the heading and the note that the campaign starts here.",
+          "zh": "历史资料除标题和「战役在此开始」的说明外，没有对亡者王子作任何描述。",
+          "file": "grayshore/overview/history.md",
+          "section": "The Dead Prince raises near San Francisco (1291 NE)"
+        }
+      ],
+      "pending": [
+        "The source's heading says 'raises', while the body says 'Start of the campaign'; the entry treats the event as the campaign's start because the source says so.",
+        "The source does not identify the Dead Prince or describe the campaign beyond its start date."
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "the-last-war",
+      "name": {
+        "en": "The Last War",
+        "zh": "最后之战"
+      },
+      "year": -60,
+      "yearText": {
+        "en": "60 BNE",
+        "zh": "60 BNE（新纪元前60年）"
+      },
+      "note": {
+        "en": "The new happenings destabilise everything, and remnants of the archon powers fight for survival.",
+        "zh": "新出现的事件动摇了一切，执政者残余力量为生存而战。"
+      },
+      "file": "grayshore/overview/history.md"
+    },
+    {
+      "id": "coming-of-the-dragons",
+      "name": {
+        "en": "Coming of the Dragons",
+        "zh": "龙的降临"
+      },
+      "year": 0,
+      "yearText": {
+        "en": "0 NE",
+        "zh": "0 NE（新纪元零年）"
+      },
+      "note": {
+        "en": "The top of the food chain arrives. The source leaves the rest of this period as TBA.",
+        "zh": "食物链顶端的存在到来。资料将这一时期的其余部分标为待定。"
+      },
+      "file": "grayshore/overview/history.md"
+    },
+    {
+      "id": "the-dead-prince-rises",
+      "name": {
+        "en": "The Dead Prince rises near San Francisco",
+        "zh": "亡者王子在旧金山附近复起"
+      },
+      "year": 1291,
+      "yearText": {
+        "en": "1291 NE",
+        "zh": "1291 NE"
+      },
+      "note": {
+        "en": "The Dead Prince rises near San Francisco, and the campaign starts.",
+        "zh": "亡者王子在旧金山附近复起，战役由此开始。"
+      },
+      "file": "grayshore/overview/history.md"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "grayshore",
+  "title": {
+    "en": "Grayshore",
+    "zh": "灰岸"
+  },
+  "tagline": {
+    "en": "An old-school fantasy setting a thousand years from now, on the shores of San Francisco Bay.",
+    "zh": "一千年后的旧金山湾畔，一个老派奇幻设定。"
+  },
+  "license": {
+    "source": "CC0-1.0",
+    "content": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "attribution": {
+    "en": "Grayshore by Filip Hracek and contributors (github.com/filiph/grayshore), dedicated to the public domain under CC0. Coastline: Natural Earth (public domain).",
+    "zh": "灰岸（Grayshore）由 Filip Hracek 及贡献者创作（github.com/filiph/grayshore），以 CC0 贡献至公有领域。海岸线：Natural Earth（公有领域）。"
+  },
+  "sources": [
+    {
+      "id": "grayshore-repo",
+      "title": "Grayshore Open Source Campaign Setting (repository)",
+      "authors": [
+        "Filip Hracek"
+      ],
+      "url": "https://github.com/filiph/grayshore",
+      "locator": "commit c57024cbf6894bfed3083014211b89684109ff9d",
+      "license": "CC0-1.0",
+      "accessed": "2026-12-11",
+      "prefix": "grayshore/",
+      "fileUrl": "https://github.com/filiph/grayshore/blob/c57024cbf6894bfed3083014211b89684109ff9d/"
+    },
+    {
+      "id": "natural-earth",
+      "title": "Natural Earth 1:10m Physical Vectors: Land, Minor Islands",
+      "authors": [
+        "Natural Earth"
+      ],
+      "url": "https://www.naturalearthdata.com/",
+      "locator": "nvkelso/natural-earth-vector ca96624a56bd078437bca8184e78163e5039ad19, geojson/ne_10m_land.geojson, ne_10m_minor_islands.geojson",
+      "license": "Public domain",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": "real-world",
+      "title": "Present-day geography: what and where the named structures are today (general knowledge; positions checked against public maps)",
+      "url": "https://www.openstreetmap.org/",
+      "license": "Facts",
+      "accessed": "2026-12-11"
+    }
+  ],
+  "frame": {
+    "id": "earth",
+    "label": {
+      "en": "Earth (body-fixed)",
+      "zh": "地球（地固坐标）"
+    },
+    "shape": "sphere",
+    "radiusM": 6371008.8,
+    "radiusStatus": "known",
+    "nature": "measured"
+  },
+  "time": {
+    "kind": "fictional",
+    "id": "grayshore-ne",
+    "label": {
+      "en": "New Era",
+      "zh": "新纪元"
+    },
+    "era": {
+      "en": "NE",
+      "zh": "新纪元"
+    },
+    "eraBefore": {
+      "en": "BNE",
+      "zh": "新纪元前"
+    },
+    "epochOffset": 2000
+  },
+  "map": {
+    "kind": "sphere",
+    "projection": "mercator",
+    "camera": {
+      "longitude": -122.36,
+      "latitude": 37.74,
+      "zoom": 9.2
+    },
+    "minZoom": 8.6,
+    "maxZoom": 13,
+    "regions": "map/regions.json",
+    "regionsNature": "scientific",
+    "note": {
+      "en": "Real coastline (Natural Earth 1:10m, coarse at this scale); the parts are this site's division after present-day geography. Grayshore itself names no regions.",
+      "zh": "真实海岸线（Natural Earth 1:10m，此比例下较粗）；分区是本站按现今地理所划，灰岸原作未命名任何区域。"
+    },
+    "source": "natural-earth"
+  }
+}

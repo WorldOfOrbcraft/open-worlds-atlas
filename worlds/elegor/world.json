@@ -1,0 +1,82 @@
+{
+  "id": "elegor",
+  "title": {
+    "en": "Elegor",
+    "zh": "埃莱戈尔"
+  },
+  "tagline": {
+    "en": "An open-canon high fantasy of many worlds joined by the Nexus, with four thousand years of recorded history.",
+    "zh": "以奈克瑟斯（Nexus）串起诸多世界的开放正典高奇幻设定，有四千年的记载历史。"
+  },
+  "license": {
+    "source": "CC-BY-4.0",
+    "content": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": {
+    "en": "Based on Elegor (https://elegor.world), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Original creators: Davide Ravasi and Riccardo Ravasi. Canon and seals curated by the Elegor Society. Changes were made: entries are this site's own summaries. Not endorsed by the Elegor Society.",
+    "zh": "基于 Elegor（https://elegor.world），采用 CC BY 4.0 许可（https://creativecommons.org/licenses/by/4.0/）。原创者：Davide Ravasi 与 Riccardo Ravasi。正典与印章由 Elegor Society 管理。已作修改：条目为本站自行撰写的概述。未经 Elegor Society 认可。"
+  },
+  "sources": [
+    {
+      "id": "elegor-site",
+      "title": "Elegor (project site)",
+      "authors": [
+        "Davide Ravasi",
+        "Riccardo Ravasi",
+        "Elegor Society"
+      ],
+      "url": "https://elegor.world/",
+      "license": "CC-BY-4.0",
+      "accessed": "2026-12-11",
+      "prefix": "elegor/main_",
+      "fileUrl": "https://elegor.world/"
+    },
+    {
+      "id": "elegor-compendium",
+      "title": "The Elegor Compendium",
+      "authors": [
+        "Elegor Society"
+      ],
+      "url": "https://lore.elegor.world/",
+      "license": "CC-BY-4.0",
+      "accessed": "2026-12-11",
+      "prefix": "elegor/",
+      "fileUrl": "https://lore.elegor.world/"
+    }
+  ],
+  "frame": {
+    "id": "elegor-world",
+    "label": {
+      "en": "Elegor (planet; geography unpublished)",
+      "zh": "埃莱戈尔（行星；地理未发布）"
+    },
+    "shape": "sphere",
+    "radiusStatus": "unknown",
+    "nature": "editorial"
+  },
+  "time": {
+    "kind": "fictional",
+    "id": "elegor-pa",
+    "label": {
+      "en": "P.A. / B.A. years",
+      "zh": "P.A. / B.A. 纪年"
+    },
+    "era": {
+      "en": "P.A.",
+      "zh": "P.A."
+    },
+    "eraBefore": {
+      "en": "B.A.",
+      "zh": "B.A."
+    },
+    "epochOffset": 5000
+  },
+  "map": {
+    "kind": "none",
+    "note": {
+      "en": "The Compendium's Worlds pillar is still in progress: no world or continent page, map or coordinates were published when this site was built (2026-12-11). This site does not draw Elegor's geography; places are listed without positions.",
+      "zh": "Compendium 的「世界」部分尚在建设：本站构建时（2026-12-11）未发布任何世界或大陆页面、地图或坐标。本站不绘制埃莱戈尔的地理，地点只列出而不标位置。"
+    }
+  }
+}

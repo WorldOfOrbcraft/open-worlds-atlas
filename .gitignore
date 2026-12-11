@@ -1,0 +1,9 @@
+node_modules/
+dist/
+public/data/
+.sources/
+.tmp/
+.vercel/
+.env*
+*.log
+*.tsbuildinfo
