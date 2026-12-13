@@ -1,3 +1,4 @@
+import { createDrawMarker } from '@dajiaohuang/orbcraft/view'
 // The map of a world: the region partition (Orbcraft createRegionPainter over the decoded topology, with its
 // levels of detail), routes (orbcraft.records/v1), the placed entries as points, a graticule with labels and a
 // scale bar. The camera, gestures (drag with inertia, pinch, wheel, keys) and taps come from Orbcraft
@@ -14,7 +15,7 @@ import { graticuleLabelRequests, layoutLabels, placedLabelBoxes, pointLabelCandi
 import { fitPlaneCamera, fitPlaneZoom, planeScaleBar, type PlaneCameraFrame } from '@dajiaohuang/orbcraft/view'
 import { mapCameras, mountCameraView, planeCameras, type CameraViewFrame } from '@dajiaohuang/orbcraft/view/interact'
 import type { GeoProjection } from 'd3-geo'
-import { fetchBytes } from '../data/load'
+import { fetchBytes } from '@dajiaohuang/orbcraft/data/bytes'
 import { idOfRef, refOf, type SiteIndex, type WorldId } from '../data/types'
 import { go, href } from '../app/route'
 import { Link, pick, T, useLang } from '../app/ui'
@@ -30,7 +31,7 @@ const FILL: Record<string, string> = { land: '#e9e2cf', water: '#c9dbe6' }
 const LAND_TINTS = ['#e8dcc0', '#dfe5c8', '#e6d3c3', '#d9e0d3', '#ece0cc', '#e1d6e2']
 const POINT_FONT = '12px system-ui, sans-serif', GRATICULE_FONT = '10px system-ui, sans-serif'
 // `map-drawn` marks the first frame with the map on it, for orbcraft-phone-perf and the smoke test.
-let markedDrawn = false
+const markDrawn = createDrawMarker()
 
 export default function MapPage({ index, world, focus }: { index: SiteIndex, world: WorldId, focus?: string }) {
   const lang = useLang()
@@ -48,7 +49,7 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
     let live = true
     setData(null); setSelected(focus ?? null)
     if (!info.files.regions) return
-    Promise.all([fetchBytes(info.files.regions), info.files.features ? fetchBytes(info.files.features) : null]).then(([r, f]) => {
+    Promise.all([loadMapBytes(info.files.regions), info.files.features ? loadMapBytes(info.files.features) : null]).then(([r, f]) => {
       if (!live) return
       const { topology, detail } = decodeRegionTopology(r)
       const painter = createRegionPainter(topology, { detail })
@@ -201,7 +202,7 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
       ctx.font = '11px system-ui, sans-serif'
       ctx.fillText(sb.m >= 1000 ? `${sb.m / 1000} km` : `${sb.m} m`, w - 20 - sb.px, h - 22)
     }
-    if (!markedDrawn) { markedDrawn = true; performance.mark('map-drawn') }
+    markDrawn()
     return { projection, shown }
   }
 
@@ -229,4 +230,16 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
       <p className="note">{pick(info.map.note, lang)}</p>
     </section>
   )
+}
+
+// Keep binary loading off the initial shell. Failed loads may be retried.
+const mapFiles = new Map<string, Promise<Uint8Array>>()
+function loadMapBytes(path: string) {
+  let hit = mapFiles.get(path)
+  if (!hit) {
+    hit = fetchBytes('/' + path, { encoding: 'none', maximumBytes: 8 * 1024 * 1024 })
+    hit.catch(() => mapFiles.delete(path))
+    mapFiles.set(path, hit)
+  }
+  return hit
 }
