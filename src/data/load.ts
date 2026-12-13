@@ -17,18 +17,6 @@ export function fetchJson<T>(path: string): Promise<T> {
   }
   return hit as Promise<T>
 }
-export function fetchBytes(path: string): Promise<Uint8Array> {
-  let hit = cache.get(path)
-  if (!hit) {
-    hit = fetch('/' + path).then(async r => {
-      if (!r.ok) throw Error(`${path}: ${r.status}`)
-      return new Uint8Array(await r.arrayBuffer())
-    })
-    cache.set(path, hit)
-  }
-  return hit as Promise<Uint8Array>
-}
-
 export const loadIndex = () => fetchJson<SiteIndex>('data/index.json')
 export const loadOutline = (world: WorldId) => fetchJson<ContentPack>(`data/${world}/outline.json`)
 
