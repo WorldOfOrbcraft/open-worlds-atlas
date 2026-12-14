@@ -1,10 +1,10 @@
 // Search across the two worlds with Orbcraft's scan search (no index to build or ship; it finds a word
 // anywhere inside names, aliases and summaries, in either language, Chinese included).
 import { useEffect, useState } from 'react'
-import { createScanSearch, searchDocumentsOf, type ContentEntity, type ScanSearch } from '@dajiaohuang/orbcraft/content'
+import { createScanSearch, localized, searchDocumentsOf, type ContentEntity, type ScanSearch } from '@dajiaohuang/orbcraft/content'
 import { loadOutline } from '../../data/load'
 import { ENTRY_KINDS, idOfRef, WORLD_IDS, type SiteIndex, type WorldId } from '../../data/types'
-import { Link, pick, T, useLang } from '../ui'
+import { Link, T, useLang } from '../ui'
 
 interface Catalogue { search: ScanSearch, byRef: Map<string, { world: WorldId, entity: ContentEntity }> }
 let catalogue: Promise<Catalogue> | null = null
@@ -36,9 +36,9 @@ export default function SearchPage({ index, query }: { index: SiteIndex, query: 
         <ul className="entries">
           {hits.map(({ world, entity }) => (
             <li key={entity.ref}>
-              <Link to={{ page: 'entry', world, id: idOfRef(entity.ref) }}>{pick(entity.name, lang)}</Link>
-              <span className="tag">{pick(index.worlds.find(w => w.id === world)!.title, lang)} · {pick(ENTRY_KINDS[String(entity.attributes?.kind)] ?? { en: '', zh: '' }, lang)}</span>
-              {entity.summary && <span className="summary">{pick(entity.summary, lang)}</span>}
+              <Link to={{ page: 'entry', world, id: idOfRef(entity.ref) }}>{localized(entity.name, lang)}</Link>
+              <span className="tag">{localized(index.worlds.find(w => w.id === world)!.title, lang)} · {localized(ENTRY_KINDS[String(entity.attributes?.kind)] ?? { en: '', zh: '' }, lang)}</span>
+              {entity.summary && <span className="summary">{localized(entity.summary, lang)}</span>}
             </li>
           ))}
         </ul>

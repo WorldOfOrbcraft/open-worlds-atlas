@@ -1,9 +1,9 @@
 // The home page (the two worlds) and a world's page (what it is, its licence, its entries by kind).
 import { useEffect, useState } from 'react'
-import type { ContentEntity, ContentPack } from '@dajiaohuang/orbcraft/content'
+import { localized, type ContentEntity, type ContentPack } from '@dajiaohuang/orbcraft/content'
 import { loadOutline } from '../../data/load'
 import { ENTRY_KINDS, idOfRef, type SiteIndex, type WorldId } from '../../data/types'
-import { Link, pick, T, useLang } from '../ui'
+import { Link, T, useLang } from '../ui'
 
 export function HomePage({ index }: { index: SiteIndex }) {
   const lang = useLang()
@@ -17,8 +17,8 @@ export function HomePage({ index }: { index: SiteIndex }) {
       <div className="cards">
         {index.worlds.map(w => (
           <Link key={w.id} to={{ page: 'world', world: w.id }} className="card">
-            <h2>{pick(w.title, lang)}</h2>
-            <p>{pick(w.tagline, lang)}</p>
+            <h2>{localized(w.title, lang)}</h2>
+            <p>{localized(w.tagline, lang)}</p>
             <p className="meta">{w.license.content} · {w.counts.entries + w.counts.places} <T en="entries" zh="条目" />
               {w.counts.regions ? <> · {w.counts.regions} <T en="map parts" zh="地图分区" /></> : null}</p>
           </Link>
@@ -54,23 +54,23 @@ export function WorldPage({ index, world }: { index: SiteIndex, world: WorldId }
   return (
     <>
       <section className="intro">
-        <h1>{pick(info.title, lang)}</h1>
-        <p>{pick(info.tagline, lang)}</p>
+        <h1>{localized(info.title, lang)}</h1>
+        <p>{localized(info.tagline, lang)}</p>
         <p className="actions">
           {info.map.kind !== 'none' && <Link to={{ page: 'map', world }} className="button"><T en="Map" zh="地图" /></Link>}
           {info.counts.events > 0 && <Link to={{ page: 'timeline', world }} className="button"><T en="Timeline" zh="年表" /></Link>}
         </p>
-        <p className="note">{pick(info.map.note, lang)}</p>
-        <p className="license"><T en="Licence" zh="许可" />: <a href={info.license.url} rel="license">{info.license.content}</a> — {pick(info.attribution, lang)}</p>
+        <p className="note">{localized(info.map.note, lang)}</p>
+        <p className="license"><T en="Licence" zh="许可" />: <a href={info.license.url} rel="license">{info.license.content}</a> — {localized(info.attribution, lang)}</p>
       </section>
       {!outline ? <p className="loading">…</p> : sorted.map(([kind, list]) => (
         <section key={kind} className="group">
-          <h2>{pick(ENTRY_KINDS[kind] ?? { en: kind, zh: kind }, lang)} <span className="count">{list.length}</span></h2>
+          <h2>{localized(ENTRY_KINDS[kind] ?? { en: kind, zh: kind }, lang)} <span className="count">{list.length}</span></h2>
           <ul className="entries">
             {list.map(e => (
               <li key={e.id}>
-                <Link to={{ page: 'entry', world, id: idOfRef(e.ref) }}>{pick(e.name, lang)}</Link>
-                {e.summary && <span className="summary">{pick(e.summary, lang)}</span>}
+                <Link to={{ page: 'entry', world, id: idOfRef(e.ref) }}>{localized(e.name, lang)}</Link>
+                {e.summary && <span className="summary">{localized(e.summary, lang)}</span>}
               </li>
             ))}
           </ul>

@@ -1,12 +1,10 @@
-// Small shared pieces: language, links, the localized-text picker, a Markdown reader for entry bodies.
+// Small shared pieces: language, links, a Markdown reader for entry bodies.
 import { createContext, useContext, type ReactNode } from 'react'
-import type { LocalizedText } from '@dajiaohuang/orbcraft/content'
 import type { Lang } from '../data/types'
 import { href, onLink, type Route } from './route'
 
 export const LangContext = createContext<Lang>('zh')
 export const useLang = () => useContext(LangContext)
-export const pick = (text: LocalizedText | undefined, lang: Lang) => text ? (lang === 'zh' ? text.zh || text.en : text.en) : ''
 export const T = ({ en, zh }: { en: string, zh: string }) => <>{useLang() === 'zh' ? zh : en}</>
 export const useT = () => { const lang = useLang(); return (en: string, zh: string) => lang === 'zh' ? zh : en }
 
