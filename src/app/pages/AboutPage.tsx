@@ -1,6 +1,7 @@
 // Licences and attribution of each world, what the site adds, and where the data and the code are.
 import type { SiteIndex } from '../../data/types'
-import { pick, T, useLang } from '../ui'
+import { localized } from '@dajiaohuang/orbcraft/content'
+import { T, useLang } from '../ui'
 
 export function AboutPage({ index }: { index: SiteIndex }) {
   const lang = useLang()
@@ -11,10 +12,10 @@ export function AboutPage({ index }: { index: SiteIndex }) {
         zh="本图集为非官方、非商业作品。以下各世界均按其创作者选择的许可使用；本站文字以自己的话写成，并按各世界相同的条款共享（灰岸 CC0、瓦尔德里斯 CC BY-SA 4.0）。本站不使用各项目的图片、标志或字体。" /></p>
       {index.worlds.map(w => (
         <section key={w.id}>
-          <h2>{pick(w.title, lang)}</h2>
+          <h2>{localized(w.title, lang)}</h2>
           <p><a href={w.license.url} rel="license">{w.license.content}</a></p>
-          <p>{pick(w.attribution, lang)}</p>
-          <p className="note">{pick(w.map.note, lang)}</p>
+          <p>{localized(w.attribution, lang)}</p>
+          <p className="note">{localized(w.map.note, lang)}</p>
           <p><a href={`/data/${w.id}/pack.json`} download><T en="Download this world's content pack (JSON)" zh="下载此世界的内容包（JSON）" /></a></p>
         </section>
       ))}

@@ -1,11 +1,11 @@
 // An entry: its text, where it is on the map, what it rests on (claims, each with its nature and source) and
 // what the sources leave open.
 import { useEffect, useState } from 'react'
-import type { CitationLocator, Claim, ContentEntity, ContentPack, SourceRecord } from '@dajiaohuang/orbcraft/content'
+import { localized, type CitationLocator, type Claim, type ContentEntity, type ContentPack, type SourceRecord } from '@dajiaohuang/orbcraft/content'
 import { formatLocator } from '@dajiaohuang/orbcraft/content/model'
 import { loadEntity } from '../../data/load'
 import { ENTRY_KINDS, idOfRef, refOf, type SiteIndex, type WorldId } from '../../data/types'
-import { Link, Markdown, pick, T, useLang, useT } from '../ui'
+import { Link, Markdown, T, useLang, useT } from '../ui'
 import { useOutline } from './WorldPage'
 
 const NATURE: Record<Claim['nature'], { en: string, zh: string }> = {
@@ -26,9 +26,9 @@ export default function EntryPage({ index, world, id }: { index: SiteIndex, worl
     return () => { live = false }
   }, [world, id])
   const e = state.entity
-  useEffect(() => { if (e) document.title = `${pick(e.name, lang)} · ${pick(info.title, lang)}` }, [e, lang, info])
+  useEffect(() => { if (e) document.title = `${localized(e.name, lang)} · ${localized(info.title, lang)}` }, [e, lang, info])
   if (!state.done) return <p className="loading">…</p>
-  if (!e) return <p><T en="No such entry." zh="没有这个条目。" /> <Link to={{ page: 'world', world }}>{pick(info.title, lang)}</Link></p>
+  if (!e) return <p><T en="No such entry." zh="没有这个条目。" /> <Link to={{ page: 'world', world }}>{localized(info.title, lang)}</Link></p>
 
   const pack = state.pack!
   const claims = (pack.claims ?? []).filter(c => e.claims.includes(c.id))
@@ -50,20 +50,20 @@ export default function EntryPage({ index, world, id }: { index: SiteIndex, worl
 
   return (
     <article className="entry">
-      <p className="crumbs"><Link to={{ page: 'world', world }}>{pick(info.title, lang)}</Link> · {pick(ENTRY_KINDS[kind] ?? { en: kind, zh: kind }, lang)}</p>
-      <h1>{pick(e.name, lang)}{lang === 'zh' && e.name.zh && <span className="original"> {e.name.en}</span>}</h1>
-      {e.aliases?.length ? <p className="aliases"><T en="Also" zh="又名" />: {e.aliases.map(a => pick(a, lang)).join(' · ')}</p> : null}
-      {e.summary && <p className="lede">{pick(e.summary, lang)}</p>}
+      <p className="crumbs"><Link to={{ page: 'world', world }}>{localized(info.title, lang)}</Link> · {localized(ENTRY_KINDS[kind] ?? { en: kind, zh: kind }, lang)}</p>
+      <h1>{localized(e.name, lang)}{lang === 'zh' && e.name.zh && <span className="original"> {e.name.en}</span>}</h1>
+      {e.aliases?.length ? <p className="aliases"><T en="Also" zh="又名" />: {e.aliases.map(a => localized(a, lang)).join(' · ')}</p> : null}
+      {e.summary && <p className="lede">{localized(e.summary, lang)}</p>}
       <p className="actions">
-        {regionEntity && <><T en="Region" zh="所在地区" />: <Link to={{ page: 'entry', world, id: idOfRef(regionEntity.ref) }}>{pick(regionEntity.name, lang)}</Link> </>}
+        {regionEntity && <><T en="Region" zh="所在地区" />: <Link to={{ page: 'entry', world, id: idOfRef(regionEntity.ref) }}>{localized(regionEntity.name, lang)}</Link> </>}
         {(placed || (info.map.kind !== 'none' && region === undefined && kind === 'region')) &&
           <Link to={{ page: 'map', world, focus: id }} className="button"><T en="Show on the map" zh="在地图上查看" /></Link>}
         {placed && placement?.basis !== 'measured' && <span className="tag"><T en="position illustrative" zh="位置为示意" /></span>}
       </p>
-      {placement?.note && <p className="note"><T en="Placed on the map" zh="地图上的位置" />: <span lang="en">{pick(placement.note, 'en')}</span></p>}
-      {e.body ? <div className="body"><Markdown text={pick(e.body, lang)} /></div>
+      {placement?.note && <p className="note"><T en="Placed on the map" zh="地图上的位置" />: <span lang="en">{localized(placement.note, 'en')}</span></p>}
+      {e.body ? <div className="body"><Markdown text={localized(e.body, lang)} /></div>
         : <p className="note"><T en="Only a gazetteer line so far." zh="目前只有地名录中的一句说明。" /></p>}
-      {typeof e.attributes?.hint === 'object' && e.attributes.hint && <p className="note"><T en="Where the sources put it" zh="原作中的方位" />: {pick(e.attributes.hint as any, lang)}</p>}
+      {typeof e.attributes?.hint === 'object' && e.attributes.hint && <p className="note"><T en="Where the sources put it" zh="原作中的方位" />: {localized(e.attributes.hint as any, lang)}</p>}
 
       {pending.length > 0 && (
         <section className="pending">
@@ -77,7 +77,7 @@ export default function EntryPage({ index, world, id }: { index: SiteIndex, worl
         <section className="related">
           <h2><T en="See also" zh="相关条目" /></h2>
           <ul className="inline">{[...new Set([...related, ...backlinks.map(b => b.ref), ...inRegion.filter(x => x.body !== undefined || String(x.attributes?.kind) !== 'place').map(b => b.ref)])].map(r => (
-            <li key={r}><Link to={{ page: 'entry', world, id: idOfRef(r) }}>{pick(names.get(r)?.name, lang)}</Link></li>
+            <li key={r}><Link to={{ page: 'entry', world, id: idOfRef(r) }}>{localized(names.get(r)?.name, lang)}</Link></li>
           ))}</ul>
         </section>
       )}
@@ -88,7 +88,7 @@ export default function EntryPage({ index, world, id }: { index: SiteIndex, worl
           const link = c.links[0], src = link && sources.get(link.sourceId)
           return (
             <li key={c.id}>
-              <span className={`nature ${c.nature}`}>{pick(NATURE[c.nature], lang)}</span> {pick(c.statement, lang)}
+              <span className={`nature ${c.nature}`}>{localized(NATURE[c.nature], lang)}</span> {localized(c.statement, lang)}
               {src && <span className="src"> — {src.url ? <a href={sourceHref(src, link.locator)}>{src.title}</a> : src.title}{link.locator ? `, ${formatLocator(link.locator, { language: lang })}` : ''}</span>}
             </li>
           )

@@ -52,3 +52,9 @@ with the stand-in the site uses meanwhile.
 - A claim about a region layer as a whole → `regionLayers/<id>` subjects (0.16.0, #86); used.
 - A scale bar for plane frames → `planeScaleBar` (0.16.0); used.
 - Point and region labels in one layout → `/labels` (0.17.0); used for places and the graticule, see 1 for regions.
+
+## After the 0.23.0 upgrade (2026-12-15)
+
+The site's bilingual reader `pick` is gone; pages and the map use `localized` of `./content`. Nothing else in the site
+duplicates 0.23's unified code (gestures, serving and fetching were already the library's). Still open: region labels in
+the shared `/labels` layout (1 above).

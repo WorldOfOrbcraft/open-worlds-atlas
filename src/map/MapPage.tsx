@@ -7,7 +7,7 @@ import { createDrawMarker } from '@dajiaohuang/orbcraft/view'
 // (./labels), and the region painter's labels keep clear of them.
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { visiblePointProjector } from '@dajiaohuang/orbcraft'
-import { decodeRecords, decodeRegionTopology, type ContentEntity, type Region, type RegionTopology, type DetailLevels } from '@dajiaohuang/orbcraft/content'
+import { decodeRecords, decodeRegionTopology, localized, type ContentEntity, type Region, type RegionTopology, type DetailLevels } from '@dajiaohuang/orbcraft/content'
 import { createRegionPainter, featurePaths, type MapKeepOut, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
 import { pickFirst, pointPicker, regionPicker, type Picker } from '@dajiaohuang/orbcraft/overlays/pick'
 import { graticule, scaleBar } from '@dajiaohuang/orbcraft/guides'
@@ -18,7 +18,7 @@ import type { GeoProjection } from 'd3-geo'
 import { fetchBytes } from '@dajiaohuang/orbcraft/data/bytes'
 import { idOfRef, refOf, type SiteIndex, type WorldId } from '../data/types'
 import { go, href } from '../app/route'
-import { Link, pick, T, useLang } from '../app/ui'
+import { Link, T, useLang } from '../app/ui'
 import { useOutline } from '../app/pages/WorldPage'
 
 interface MapData { topology: RegionTopology, detail?: DetailLevels, painter: RegionPainter, routes: { id: string, name: { en: string, zh?: string }, geometry: GeoJSON.LineString }[] }
@@ -137,7 +137,7 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
     const rank = (pt: Point) => pt.ref === refOf(world, selected ?? '') ? 0 : pt.kind === 'settlement' || pt.kind === 'ruin' || pt.kind === 'landmark' ? 1 : 2
     ctx.font = POINT_FONT
     const requests: LabelRequest<{ text: string, kind: string }>[] = [...shown].sort((a, b) => rank(a.pt) - rank(b.pt)).map(({ pt, x, y }) => {
-      const text = pick(pt.name, lang), width = ctx.measureText(text).width
+      const text = localized(pt.name, lang), width = ctx.measureText(text).width
       return { kind: 'point', width, height: 14, candidates: pointLabelCandidates(x, y, width, 14, { positions: ['e', 'ne', 'se', 'w', 'nw', 'sw'] }), data: { text, kind: 'point' } }
     })
     ctx.font = GRATICULE_FONT
@@ -155,7 +155,7 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
     data.painter.draw(ctx, projection, {
       fill: r => tint.get(r.id), stroke: '#8a7f6a', strokeWidth: 0.8, fillOpacity: 1,
       selected: selectedRegion, hovered: hover,
-      label: r => pick(r.name, lang), labelMinSize: 46, font: '600 13px system-ui, sans-serif', labelColor: '#4a4234',
+      label: r => localized(r.name, lang), labelMinSize: 46, font: '600 13px system-ui, sans-serif', labelColor: '#4a4234',
       labelKeepOut: [controls, ...placedLabelBoxes(placed, 3)],
     })
     const path = featurePaths(projection)
@@ -211,9 +211,9 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
 
   return (
     <section className="map-page">
-      <p className="crumbs"><Link to={{ page: 'world', world }}>{pick(info.title, lang)}</Link> · <T en="Map" zh="地图" /></p>
+      <p className="crumbs"><Link to={{ page: 'world', world }}>{localized(info.title, lang)}</Link> · <T en="Map" zh="地图" /></p>
       <div className="map-wrap">
-        <canvas ref={canvas} className="map" role="img" aria-label={`${pick(info.title, lang)} map`} />
+        <canvas ref={canvas} className="map" role="img" aria-label={`${localized(info.title, lang)} map`} />
         <div className="map-controls">
           <button onClick={() => view.current?.controller.zoomBy(0.5)} aria-label="Zoom in">+</button>
           <button onClick={() => view.current?.controller.zoomBy(-0.5)} aria-label="Zoom out">−</button>
@@ -221,13 +221,13 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
         {(selectedEntity || selectedRegion) && (
           <aside className="map-card">
             <button className="close" onClick={() => setSelected(null)} aria-label="Close">×</button>
-            <h2>{pick(selectedEntity?.name ?? selectedRegion?.name, lang)}</h2>
-            {selectedEntity?.summary && <p>{pick(selectedEntity.summary, lang)}</p>}
+            <h2>{localized(selectedEntity?.name ?? selectedRegion?.name, lang)}</h2>
+            {selectedEntity?.summary && <p>{localized(selectedEntity.summary, lang)}</p>}
             {selectedEntity && <a href={href({ page: 'entry', world, id: selected! })} onClick={e => { e.preventDefault(); go(href({ page: 'entry', world, id: selected! })) }}><T en="Read the entry" zh="阅读条目" /> →</a>}
           </aside>
         )}
       </div>
-      <p className="note">{pick(info.map.note, lang)}</p>
+      <p className="note">{localized(info.map.note, lang)}</p>
     </section>
   )
 }

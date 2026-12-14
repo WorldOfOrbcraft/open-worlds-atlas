@@ -4,7 +4,8 @@ import { lazy, Suspense, useEffect, useState, type FormEvent } from 'react'
 import type { Lang, SiteIndex, WorldId } from '../data/types'
 import { loadIndex } from '../data/load'
 import { go, href, useRoute, type Route } from './route'
-import { LangContext, Link, pick, T } from './ui'
+import { localized } from '@dajiaohuang/orbcraft/content'
+import { LangContext, Link, T } from './ui'
 import { HomePage, WorldPage } from './pages/WorldPage'
 import { AboutPage } from './pages/AboutPage'
 
@@ -30,7 +31,7 @@ export function App() {
   const info = index?.worlds.find(w => w.id === world)
   useEffect(() => {
     const base = lang === 'zh' ? '开放世界图集' : 'Open Worlds Atlas'
-    document.title = info ? `${pick(info.title, lang)} · ${base}` : base
+    document.title = info ? `${localized(info.title, lang)} · ${base}` : base
   }, [info, lang])
 
   return (
@@ -41,7 +42,7 @@ export function App() {
           {(index?.worlds ?? []).map(w => (
             <a key={w.id} href={href(switchTo(route, w.id))} className={w.id === world ? 'on' : ''}
               onClick={e => { if (e.button === 0 && !e.metaKey && !e.ctrlKey) { e.preventDefault(); go(href(switchTo(route, w.id))) } }}>
-              {pick(w.title, lang)}
+              {localized(w.title, lang)}
             </a>
           ))}
         </nav>
@@ -60,7 +61,7 @@ export function App() {
       <footer className="foot">
         <p><T en="An unofficial, non-commercial fan atlas. Not affiliated with or endorsed by the creators of Grayshore or Valdris."
           zh="非官方、非商业的爱好者图集，与灰岸、瓦尔德里斯的创作者无关联，也未获其认可。" /></p>
-        {info ? <p className="attribution">{pick(info.attribution, lang)}</p> : (index?.worlds ?? []).map(w => <p key={w.id} className="attribution">{pick(w.attribution, lang)}</p>)}
+        {info ? <p className="attribution">{localized(info.attribution, lang)}</p> : (index?.worlds ?? []).map(w => <p key={w.id} className="attribution">{localized(w.attribution, lang)}</p>)}
         <p><Link to={{ page: 'about' }}><T en="Licences, sources and how to reuse this atlas" zh="许可、来源与复用方法" /></Link></p>
       </footer>
     </LangContext.Provider>
