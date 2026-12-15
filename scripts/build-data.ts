@@ -14,6 +14,7 @@ import {
   type Claim, type ContentEntity, type ContentProfile, type ContentEvent, type ContentPack, type ContentRelation, type Region, type RegionLayer, type SourceRecord,
 } from '@dajiaohuang/orbcraft/content'
 import { modelProfile } from '@dajiaohuang/orbcraft/content/model'
+import { fieldFacet, mergeSearchFacets, natureFacet, placementFacet, searchFacetsOf, type SearchFacets } from '@dajiaohuang/orbcraft/content/search-facets'
 import {
   ENTITY_TYPE, WORLD_IDS, refOf, type DraftEntry, type DraftEvent, type DraftFile, type DraftPlace, type DraftRoute,
   type PlacedPoint, type SiteIndex, type WorldSpec,
@@ -37,6 +38,9 @@ const generatedAt = '2026-12-11T00:00:00Z' // fixed, so that builds of the same 
 const read = <T>(path: string): T => JSON.parse(readFileSync(new URL(path, root), 'utf8'))
 
 const index: SiteIndex = { generatedAt, worlds: [] }
+// Search filters (orbcraft.facets/v1, data/facets.json): each entry's claim natures (real-world data, from the setting,
+// illustrative), its placement basis, whether it lists open questions, and its world; one table for both worlds.
+const facetTables: SearchFacets[] = []
 let failed = false
 if (!dry) { rmSync(out, { recursive: true, force: true }); mkdirSync(out, { recursive: true }) }
 
@@ -204,6 +208,9 @@ for (const id of WORLD_IDS) {
   console.log(`${id}: ${entities.length} entities, ${contentEvents.length} events, ${claims.length} claims, audit ${audit.issues.length} notes (${serious.length} errors)`)
   if (serious.length) { console.error(serious.slice(0, 10)); failed = true }
 
+  facetTables.push(searchFacetsOf(pack, [natureFacet, placementFacet,
+    fieldFacet('open', 'attributes.pending', { on: ['entity'], present: 'open' }), fieldFacet('world', () => id, { on: ['entity'] })]))
+
   // Delivery: the outline (names, kinds, summaries, places) for lists, search and the map; the full items in
   // chunks of about twelve entries, found through the manifest's index.
   const outline = outlineContentPack(pack, { regions: false })
@@ -233,6 +240,7 @@ for (const id of WORLD_IDS) {
 }
 
 if (!dry) writeFileSync(new URL('index.json', out), JSON.stringify(index))
+if (!dry) writeFileSync(new URL('facets.json', out), JSON.stringify(mergeSearchFacets(...facetTables)))
 if (failed) process.exit(1)
 
 // A place on the map and how its position was arrived at (Orbcraft Placement): real-world coordinates are

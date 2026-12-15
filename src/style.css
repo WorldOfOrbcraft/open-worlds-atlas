@@ -61,3 +61,6 @@ main { max-width: 64rem; margin: 0 auto; padding: 1rem; min-height: calc(100vh -
   .brand { grid-area: brand; } .lang { grid-area: lang; } .worlds { grid-area: worlds; } .search { grid-area: search; }
   main { min-height: calc(100vh - 8rem); }
 }
+.facets { display: flex; flex-wrap: wrap; gap: 6px 28px; margin: 8px 0 14px; font-size: 14px; }
+.facets fieldset { border: none; margin: 0; padding: 0; }
+.facets legend { font-weight: 600; padding: 0; margin-bottom: 2px; }
