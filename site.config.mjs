@@ -30,6 +30,14 @@ export default defineSite({
       { path: '/valdris/entries/grimhaven', selector: 'main h1' },
       { path: '/valdris/timeline', selector: 'main' },
       { path: '/search?q=%E7%81%AF%E5%A1%94', name: 'search', selector: 'main' },
+      // The filters (orbcraft 0.26 facets): real-world data lists Grayshore's real places; adding Valdris leaves none.
+      { path: '/search', name: 'search-filters', selector: '.facets', viewports: ['desktop'], steps: [
+        { name: 'tick real-world data', kind: 'click', target: '.facets fieldset[data-facet="nature"] label:has-text("real-world data") input' },
+        { name: 'real places listed', kind: 'expect', target: '.entries li', count: { min: 3 } },
+        { name: 'they are Grayshore\'s', kind: 'expect', target: '.entries', text: 'Golden Gate' },
+        { name: 'tick Valdris', kind: 'click', target: '.facets fieldset[data-facet="world"] label:has-text("Valdris") input' },
+        { name: 'none left', kind: 'expect', target: 'main', text: 'Nothing found' },
+      ] },
       { path: '/grayshore', text: 'Grayshore' },
     ],
     waitUntil: 'networkidle',
