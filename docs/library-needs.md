@@ -130,3 +130,31 @@ Not done, and why:
   outline would invent it (fabrication); the sub-areas stay as placed points.
 
 New needs: none.
+
+## After the 0.27.0 upgrade (2026-12-15)
+
+Upgrade alone: every fixed view identical but the search filters, whose layout came from FacetFilter's inline styles
+(0.27 moved them into classes, which `components.css` now gives); class lists without a trailing space and the removed
+`./worlds/*` reach nothing here; the map is flat or a small sphere drawn by the painter (no thin rings); no
+`fromLegacyView`.
+
+Adopted:
+
+- **Styles**: `tokens.css`, `base.css`, `components.css`, `ui.css`; the site's paper, text, line and link colours as
+  `--oc-*` overrides, its brick red (`--brand`) for the brand, the world pills, buttons and years.
+- **Shell**: `SiteShell` (header, skip link, footer notice, Suspense), `useLanguage` + `LanguageToggle` (same `lang`
+  storage key), `SearchBox` in the header, the library history (`navigate`, `usePath`, `useSearch`, `Link`) in place of
+  the site's listeners and click handler; `route.ts` keeps only the site's paths.
+- **Map**: `ZoomControls`, `MapCard`, `StateMessage` while loading; the colours in `src/map/theme.ts` as
+  `mergeTheme(themeFor('print', 'light'), …)` with the same values; `regionFill` for the tints; the scale bar drawn by
+  `drawScaleBar` (now on a plate, with end ticks).
+- **Badges and states**: claim natures through `Badge` (the site's three fills kept), loading through `StateMessage`.
+
+Fixed views re-recorded (`smoke --baseline --update-baseline`) after a side-by-side check.
+
+New needs (small):
+
+- `MapTheme.point` has one fill; a second kind of place (ruins and landmarks here) keeps a site constant. A `kinds`
+  map of point fills would cover it.
+- `SiteShell` leaves out an empty `nav`; a site whose navigation arrives with its data reserves the header's height in
+  its own CSS. An option to keep the (empty) row would do it.
