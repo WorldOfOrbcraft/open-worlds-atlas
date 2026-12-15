@@ -89,3 +89,23 @@ Still open:
   axes; a calendar definition for them is a step of its own), the nature/placement/verification search facets
   (`searchFacetsOf` needs the search page to load facet tables), Valdris' rivers and sub-regions (content).
 
+
+## After the 0.25.0 upgrade (2026-12-15)
+
+Met and adopted:
+
+- **2, a marker as an obstacle of its own point request** → `/labels` `createMapLabels`: each place is a point with
+  `marker: 4`, and the layout keeps every other label off it. The site's marker keep-out boxes are gone.
+- **6, fixed-view comparison as a command** → `orbcraft-site smoke --baseline` with `smoke.baseline` in
+  `site.config.mjs` (`.local/baseline`, 16 views, desktop and phone, threshold 24, at most 0.2 % of pixels).
+- **A label table for claim natures** → `claimNatureLabel` with `relabel.claimNatures`; the entry page's `NATURE` table
+  is gone (same words).
+- **Timeline years** → `fictionalTimeSystem(..., {grouping: false})` and `formatTime`.
+- **Budgets closed**: the first-screen `budget` is gone (`firstScreen: {from: 'html'}`); `orbcraft-site size` only
+  reports. No other size or time limit is left in the site.
+
+Still open (site, not library):
+
+- Nature/placement/verification search facets (`searchFacetsOf` needs the search page to load facet tables; deferred
+  again, medium).
+- Valdris' rivers and sub-regions (content).
