@@ -30,7 +30,13 @@ export default defineSite({
       { path: '/valdris/entries/grimhaven', selector: 'main h1' },
       { path: '/valdris/timeline', selector: 'main' },
       { path: '/search?q=%E7%81%AF%E5%A1%94', name: 'search', selector: 'main' },
+      { path: '/grayshore', text: 'Grayshore' },
     ],
     waitUntil: 'networkidle',
+    // Fixed views of the upgrade check (orbcraft 0.25 baselines): `bun run smoke --baseline` stores each route's ready
+    // view the first time and compares later runs pixel by pixel (a channel moved by more than 24 of 255 counts; more
+    // than 0.2 % of the pixels fails, with a picture of the difference in .local/baseline/diff); after a change that is
+    // meant, `bun run smoke --baseline --update-baseline`. The baselines are local (.local/ is not committed).
+    baseline: { dir: '.local/baseline', threshold: 24, maxRatio: 0.002 },
   },
 })
