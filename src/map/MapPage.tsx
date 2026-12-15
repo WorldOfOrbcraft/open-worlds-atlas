@@ -3,16 +3,17 @@ import { createDrawMarker } from '@dajiaohuang/orbcraft/view'
 // levels of detail), routes (orbcraft.records/v1), the placed entries as points, a graticule with labels and a
 // scale bar. The camera, gestures (drag with inertia, pinch, wheel, keys) and taps come from Orbcraft
 // ./view/interact (mountCameraView over mapCameras for a sphere, planeCameras for a plane frame); picking from
-// ./overlays/pick (a place first, then the region under the pointer); region, point and graticule labels share one
-// layout (./labels): the region painter hands its names to it (labelCandidates + labelLayout) and draws them where it
-// puts them. The graticule follows the view (viewGraticule over viewExtent).
+// ./overlays/pick (a place first, then the region under the pointer); region, point and graticule labels are one label
+// set of ./labels (createMapLabels): the region painter hands its names over, each place declares its marker, one
+// layout places them all and the page draws them (drawMapLabel). The graticule follows the view (viewGraticule over
+// viewExtent).
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { visiblePointProjector } from '@dajiaohuang/orbcraft'
 import { decodeRecords, decodeRegionTopology, localized, type ContentEntity, type Region, type RegionTopology, type DetailLevels } from '@dajiaohuang/orbcraft/content'
 import { createRegionPainter, featurePaths, type MapKeepOut, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
 import { pickFirst, pointPicker, regionPicker, type Picker } from '@dajiaohuang/orbcraft/overlays/pick'
 import { scaleBar, viewGraticule } from '@dajiaohuang/orbcraft/guides'
-import { graticuleLabelRequests, layoutLabels, nudgeOffsets, pointLabelCandidates, POINTS_FIRST, regionLabelAnchors, regionLabelCandidates, type LabelRequest, type PlacedLabel } from '@dajiaohuang/orbcraft/labels'
+import { createMapLabels, drawMapLabel, POINTS_FIRST } from '@dajiaohuang/orbcraft/labels'
 import { fitPlaneCamera, fitPlaneZoom, planeScaleBar, viewExtent, type PlaneCameraFrame } from '@dajiaohuang/orbcraft/view'
 import { mapCameras, mountCameraView, planeCameras, type CameraViewFrame } from '@dajiaohuang/orbcraft/view/interact'
 import type { GeoProjection } from 'd3-geo'
@@ -30,7 +31,7 @@ interface Drawn { projection: GeoProjection, shown: ShownPoint[] }
 
 const FILL: Record<string, string> = { land: '#e9e2cf', water: '#c9dbe6' }
 const LAND_TINTS = ['#e8dcc0', '#dfe5c8', '#e6d3c3', '#d9e0d3', '#ece0cc', '#e1d6e2']
-const POINT_FONT = '12px system-ui, sans-serif', GRATICULE_FONT = '10px system-ui, sans-serif'
+const POINT_FONT = '12px system-ui, sans-serif', GRATICULE_FONT = '10px system-ui, sans-serif', REGION_FONT = '600 13px system-ui, sans-serif'
 // `map-drawn` marks the first frame with the map on it, for orbcraft-phone-perf and the smoke test.
 const markDrawn = createDrawMarker()
 // A sphere's graticule: a quarter degree, a tenth past zoom 9.5; each made again only when the view's rounded extent changes.
@@ -133,25 +134,21 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
     })
     const lines = sphere ? (camera.zoom > 9.5 ? GRID_FINE : GRID_COARSE)(viewExtent(projection, { width: w, height: h })) : []
 
-    // Labels of places (east of the point first, then above and below it, then west; in priority order: the selected
-    // point, settlements, ruins and landmarks, the rest), of the graticule and of the regions in one layout, clear of
-    // the zoom buttons and of every marker.
+    // One label set: places (east of the point first, then above and below it, then west; in priority order: the
+    // selected point, settlements, ruins and landmarks, the rest), each with its 4 px marker, which no label covers;
+    // the graticule; and the region names the painter hands over (at any of its anchors, or nudged off a marker). One
+    // layout, clear of the zoom buttons.
     const rank = (pt: Point) => pt.ref === refOf(world, selected ?? '') ? 0 : pt.kind === 'settlement' || pt.kind === 'ruin' || pt.kind === 'landmark' ? 1 : 2
+    const labels = createMapLabels()
     ctx.font = POINT_FONT
-    const requests: LabelRequest<{ text: string, kind: string }>[] = [...shown].sort((a, b) => rank(a.pt) - rank(b.pt)).map(({ pt, x, y }) => {
-      const text = localized(pt.name, lang), width = ctx.measureText(text).width
-      return { kind: 'point', width, height: 14, candidates: pointLabelCandidates(x, y, width, 14, { positions: ['e', 'ne', 'se', 'w', 'nw', 'sw'] }), data: { text, kind: 'point' } }
+    const ordered = [...shown].sort((a, b) => rank(a.pt) - rank(b.pt))
+    ordered.forEach(({ pt, x, y }, i) => {
+      const text = localized(pt.name, lang)
+      labels.point(x, y, ctx.measureText(text).width, 14, text, { positions: ['e', 'ne', 'se', 'w', 'nw', 'sw'], marker: 4, font: POINT_FONT, id: pt.ref, priority: ordered.length - i })
     })
     ctx.font = GRATICULE_FONT
-    for (const r of graticuleLabelRequests(lines, projection, { measure: t => [ctx.measureText(t).width + 2, 12], extent: [[0, 0], [w, h]] })) {
-      requests.push({ ...r, data: { text: r.data!.text, kind: 'graticule' } })
-    }
+    labels.graticule(lines, projection, { measure: t => [ctx.measureText(t).width + 2, 12], extent: [[0, 0], [w, h]], font: GRATICULE_FONT })
     const controls: MapKeepOut = [w - 48, 0, w, 90]
-    // No label covers a place's marker (its 4 px disc).
-    const markers: MapKeepOut[] = shown.map(({ x, y }) => [x - 4, y - 4, x + 4, y + 4])
-    const layout = (more: readonly LabelRequest<{ text: string, kind: string }>[]) =>
-      layoutLabels([...more, ...requests], { width: w, height: h, gap: 4, padding: 2, order: POINTS_FIRST, keepOut: [controls, ...markers] })
-    let placed: PlacedLabel<{ text: string, kind: string }>[] | null = null
 
     const regions = data.topology.layers[0].regions
     const tint = new Map(regions.map((r, i) => [r.id, r.kind === 'water' ? FILL.water : LAND_TINTS[i % LAND_TINTS.length]]))
@@ -159,15 +156,10 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
     data.painter.draw(ctx, projection, {
       fill: r => tint.get(r.id), stroke: '#8a7f6a', strokeWidth: 0.8, fillOpacity: 1,
       selected: selectedRegion, hovered: hover,
-      label: r => localized(r.name, lang), labelMinSize: 46, font: '600 13px system-ui, sans-serif', labelColor: '#4a4234',
-      // A region's name may sit at any of its anchors, or shifted off a marker there (nudgeOffsets).
-      labelCandidates: (r, { width, height }, at) => regionLabelCandidates(data.painter.labelAnchors(r.id, regionLabelAnchors), at, width, height,
-        { minSize: 46, offsets: nudgeOffsets(width, height) }),
-      // The painter knows its own requests by identity: they go to the layout as they are.
-      labelLayout: regionRequests => (placed = layout(regionRequests as unknown as LabelRequest<{ text: string, kind: string }>[])),
+      label: r => localized(r.name, lang), labelMinSize: 46,
+      ...labels.regions(data.painter, { font: REGION_FONT, minSize: 46 }),
     })
-    // No region label to place (none fits at this zoom): the other labels still get their layout.
-    placed ??= layout([])
+    const placed = labels.layout({ width: w, height: h, gap: 4, padding: 2, order: POINTS_FIRST, keepOut: [controls] })
     const path = featurePaths(projection)
     // Graticule lines on a sphere.
     if (lines.length) {
@@ -187,15 +179,13 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
       ctx.fillStyle = on ? '#c0392b' : pt.kind === 'ruin' || pt.kind === 'landmark' ? '#6c3483' : '#1f3b57'
       ctx.fill(); ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.5; ctx.stroke()
     }
-    // Labels, centred on the places the layout chose.
+    // Labels, centred on the places the layout chose (a region name at the scale of the fallback it took).
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
     for (const label of placed) {
-      if (label.request.kind === 'region') continue
-      const { text, kind } = label.request.data!
-      if (kind === 'graticule') { ctx.font = GRATICULE_FONT; ctx.fillStyle = 'rgba(40,60,80,0.7)'; ctx.fillText(text, label.x, label.y); continue }
-      ctx.font = POINT_FONT
-      ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(255,255,255,0.85)'; ctx.strokeText(text, label.x, label.y)
-      ctx.fillStyle = '#1d1d1d'; ctx.fillText(text, label.x, label.y)
+      const kind = label.request.data!.kind
+      if (kind === 'region') drawMapLabel(ctx, label, { fill: '#4a4234' })
+      else if (kind === 'graticule') drawMapLabel(ctx, label, { fill: 'rgba(40,60,80,0.7)' })
+      else drawMapLabel(ctx, label, { fill: '#1d1d1d', halo: 'rgba(255,255,255,0.85)', haloWidth: 3 })
     }
     ctx.textAlign = 'start'; ctx.textBaseline = 'alphabetic'
     // Scale bar: a round length of at most 120 px (on a sphere at the bar's place; on a plane the same everywhere).
