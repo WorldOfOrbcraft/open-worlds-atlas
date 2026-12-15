@@ -8,7 +8,7 @@ One site shell serves both, and switching between them never reloads the page.
 | **Grayshore** 灰岸 | CC0 | [filiph/grayshore](https://github.com/filiph/grayshore) | Real San Francisco Bay coastline (Natural Earth), divided into parts by this site |
 | **Valdris** 瓦尔德里斯 | CC BY-SA 4.0 | [offendingcommit/valdris](https://github.com/offendingcommit/valdris) | Illustrative plane map drawn by this site from the vault's directions |
 
-The repository also serves as a public example for [Orbcraft](https://github.com/WorldOfOrbcraft/orbcraft) 0.25.0:
+The repository also serves as a public example for [Orbcraft](https://github.com/WorldOfOrbcraft/orbcraft) 0.26.0:
 a small site that uses the library's content packs, region topology, encodings and map drawing instead of
 writing its own, and that you can copy to start a new world atlas (see below).
 
