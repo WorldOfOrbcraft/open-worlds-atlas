@@ -2,11 +2,14 @@
 // what the sources leave open.
 import { useEffect, useState } from 'react'
 import { localized, type CitationLocator, type Claim, type ContentEntity, type ContentPack, type SourceRecord } from '@dajiaohuang/orbcraft/content'
-import { formatLocator } from '@dajiaohuang/orbcraft/content/model'
+import { LocatorCite, PlacementBadge, VerificationMark } from '@dajiaohuang/orbcraft/react/model'
 import { loadEntity } from '../../data/load'
 import { ENTRY_KINDS, idOfRef, refOf, type SiteIndex, type WorldId } from '../../data/types'
 import { Link, Markdown, T, useLang, useT } from '../ui'
 import { useOutline } from './WorldPage'
+
+// Placement badges keep saying that an inferred position is illustrative (the library's word is only "Inferred").
+const PLACEMENT_WORDS = { relabel: { placementBases: { inferred: { en: 'Inferred; position illustrative', zh: '推定；位置为示意' } } } }
 
 const NATURE: Record<Claim['nature'], { en: string, zh: string }> = {
   scientific: { en: 'real-world data', zh: '现实数据' },
@@ -58,7 +61,7 @@ export default function EntryPage({ index, world, id }: { index: SiteIndex, worl
         {regionEntity && <><T en="Region" zh="所在地区" />: <Link to={{ page: 'entry', world, id: idOfRef(regionEntity.ref) }}>{localized(regionEntity.name, lang)}</Link> </>}
         {(placed || (info.map.kind !== 'none' && region === undefined && kind === 'region')) &&
           <Link to={{ page: 'map', world, focus: id }} className="button"><T en="Show on the map" zh="在地图上查看" /></Link>}
-        {placed && placement?.basis !== 'measured' && <span className="tag"><T en="position illustrative" zh="位置为示意" /></span>}
+        {placed && placement && <PlacementBadge placement={placement} language={lang} registry={PLACEMENT_WORDS} className="tag" />}
       </p>
       {placement?.note && <p className="note"><T en="Placed on the map" zh="地图上的位置" />: <span lang="en">{localized(placement.note, 'en')}</span></p>}
       {e.body ? <div className="body"><Markdown text={localized(e.body, lang)} /></div>
@@ -67,7 +70,7 @@ export default function EntryPage({ index, world, id }: { index: SiteIndex, worl
 
       {pending.length > 0 && (
         <section className="pending">
-          <h2><T en="Open questions in the sources" zh="原作中的矛盾与待核" /></h2>
+          <h2><T en="Open questions in the sources" zh="原作中的矛盾与待核" /> <VerificationMark verification="unverified" language={lang} /></h2>
           <ul>{pending.map((p, i) => <li key={i} lang="en">{p}</li>)}</ul>
           {lang === 'zh' && <p className="note">以上为编者笔记，暂仅英文。</p>}
         </section>
@@ -89,7 +92,7 @@ export default function EntryPage({ index, world, id }: { index: SiteIndex, worl
           return (
             <li key={c.id}>
               <span className={`nature ${c.nature}`}>{localized(NATURE[c.nature], lang)}</span> {localized(c.statement, lang)}
-              {src && <span className="src"> — {src.url ? <a href={sourceHref(src, link.locator)}>{src.title}</a> : src.title}{link.locator ? `, ${formatLocator(link.locator, { language: lang })}` : ''}</span>}
+              {src && <span className="src"> — {src.url ? <a href={sourceHref(src, link.locator)}>{src.title}</a> : src.title}{link.locator ? <>, <LocatorCite locator={link.locator} language={lang} /></> : null}</span>}
             </li>
           )
         })}</ul>

@@ -90,3 +90,24 @@ round was stopped when the machine slowed under other sites' browsers, so these 
 LCP within budget (≤ 2.5 s) everywhere. Map TBT rose (one round; the new map draws its first frame through the
 camera view's frame scheduler and lays out labels in one pass) — to re-measure with several rounds on a quiet machine
 before acting on it. Interaction timings (pan/zoom frame cost) were not measured this round.
+
+## 0.24.0 (from 0.23.0; 2026-12-15)
+
+### Behaviour changes, checked
+
+| Change | Effect here |
+| --- | --- |
+| Local servers send `Content-Encoding` only with a stored copy | `orbcraft-site serve`/`smoke` serve an unprecompressed build correctly; no switch needed. |
+| One rule set for a folder both precompressed and data | `/data` is both; vercel.json is byte-identical without `data: []`. |
+| `NameList` shows verification, `detailPixels`, antimeridian split | Not used here. |
+
+### Adopted
+
+| Capability | Replaces |
+| --- | --- |
+| Painter `labelCandidates` + `labelLayout`, `/labels` `regionLabelCandidates`, `nudgeOffsets` | the second label layout chained by `placedLabelBoxes` (`src/map/MapPage.tsx`) |
+| `/guides` `viewGraticule`, `/view` `viewExtent` | the ±3° graticule window round the camera |
+| `createRegistry([coreProfile, modelProfile, siteProfile], {open: true})` | `modelProblems` + `modelRules` by hand (`scripts/build-data.ts`) |
+| `orbcraft-site size` (`firstScreen`) | `scripts/postbuild.ts` (31 lines, deleted) and `dist/budget.json` |
+| `/react/model` `PlacementBadge`, `VerificationMark`, `LocatorCite` | the "position illustrative" tag and `formatLocator` on the entry page |
+
