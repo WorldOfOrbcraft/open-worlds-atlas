@@ -1,7 +1,8 @@
 // An entry: its text, where it is on the map, what it rests on (claims, each with its nature and source) and
 // what the sources leave open.
 import { useEffect, useState } from 'react'
-import { localized, type CitationLocator, type Claim, type ContentEntity, type ContentPack, type SourceRecord } from '@dajiaohuang/orbcraft/content'
+import { localized, type CitationLocator, type CitationLocatorInput, type Claim, type ContentEntity, type ContentPack, type SourceRecord } from '@dajiaohuang/orbcraft/content'
+import { citationLocator } from '@dajiaohuang/orbcraft/content/model'
 import { LocatorCite, PlacementBadge, VerificationMark } from '@dajiaohuang/orbcraft/react/model'
 import { loadEntity } from '../../data/load'
 import { ENTRY_KINDS, idOfRef, refOf, type SiteIndex, type WorldId } from '../../data/types'
@@ -102,7 +103,9 @@ export default function EntryPage({ index, world, id }: { index: SiteIndex, worl
   )
 }
 
-function sourceHref(src: SourceRecord, locator?: CitationLocator) {
+// 0.25: a link's locator may be a one-line string; citationLocator reads it as a `note` (no file title).
+function sourceHref(src: SourceRecord, input?: CitationLocatorInput) {
+  const locator: CitationLocator | undefined = input === undefined ? undefined : citationLocator(input)
   const file = locator?.title
   if (!file) return src.url!
   if (/^https?:/.test(file)) return file
