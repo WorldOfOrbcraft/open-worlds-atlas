@@ -1,7 +1,8 @@
 // Small shared pieces: language, links, a Markdown reader for entry bodies.
 import { createContext, useContext, type ReactNode } from 'react'
 import type { Lang } from '../data/types'
-import { href, onLink, type Route } from './route'
+import { Link as ShellLink } from '@dajiaohuang/orbcraft/react/shell'
+import { href, type Route } from './route'
 
 export const LangContext = createContext<Lang>('zh')
 export const useLang = () => useContext(LangContext)
@@ -9,7 +10,7 @@ export const T = ({ en, zh }: { en: string, zh: string }) => <>{useLang() === 'z
 export const useT = () => { const lang = useLang(); return (en: string, zh: string) => lang === 'zh' ? zh : en }
 
 export function Link({ to, children, className, title }: { to: Route, children: ReactNode, className?: string, title?: string }) {
-  return <a href={href(to)} onClick={onLink} className={className} title={title}>{children}</a>
+  return <ShellLink to={href(to)} className={className} title={title}>{children}</ShellLink>
 }
 
 // Entry bodies are Markdown written for this site: headings (###), paragraphs, lists, **bold** and *italic*.

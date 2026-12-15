@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 import { claimNatureLabel, localized, type CitationLocator, type CitationLocatorInput, type ContentEntity, type ContentPack, type SourceRecord } from '@dajiaohuang/orbcraft/content'
 import { citationLocator } from '@dajiaohuang/orbcraft/content/model'
 import { LocatorCite, PlacementBadge, VerificationMark } from '@dajiaohuang/orbcraft/react/model'
+import { Badge, StateMessage } from '@dajiaohuang/orbcraft/react/ui'
 import { loadEntity } from '../../data/load'
 import { ENTRY_KINDS, idOfRef, refOf, type SiteIndex, type WorldId } from '../../data/types'
 import { Link, Markdown, T, useLang, useT } from '../ui'
@@ -23,7 +24,7 @@ export default function EntryPage({ index, world, id }: { index: SiteIndex, worl
   }, [world, id])
   const e = state.entity
   useEffect(() => { if (e) document.title = `${localized(e.name, lang)} · ${localized(info.title, lang)}` }, [e, lang, info])
-  if (!state.done) return <p className="loading">…</p>
+  if (!state.done) return <StateMessage kind="loading" language={lang} />
   if (!e) return <p><T en="No such entry." zh="没有这个条目。" /> <Link to={{ page: 'world', world }}>{localized(info.title, lang)}</Link></p>
 
   const pack = state.pack!
@@ -84,7 +85,7 @@ export default function EntryPage({ index, world, id }: { index: SiteIndex, worl
           const link = c.links[0], src = link && sources.get(link.sourceId)
           return (
             <li key={c.id}>
-              <span className={`nature ${c.nature}`}>{claimNatureLabel(c.nature, lang, SITE_WORDS)}</span> {localized(c.statement, lang)}
+              <Badge className={`nature ${c.nature}`} tone={c.nature === 'illustrative' ? 'illustrative' : undefined}>{claimNatureLabel(c.nature, lang, SITE_WORDS)}</Badge> {localized(c.statement, lang)}
               {src && <span className="src"> — {src.url ? <a href={sourceHref(src, link.locator)}>{src.title}</a> : src.title}{link.locator ? <>, <LocatorCite locator={link.locator} language={lang} /></> : null}</span>}
             </li>
           )

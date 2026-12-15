@@ -9,6 +9,7 @@ import { TimeText } from '@dajiaohuang/orbcraft/react/model'
 import { idOfRef, type SiteIndex, type WorldId } from '../../data/types'
 import { Link, T, useLang } from '../ui'
 import { useOutline } from './WorldPage'
+import { StateMessage } from '@dajiaohuang/orbcraft/react/ui'
 
 export default function TimelinePage({ index, world }: { index: SiteIndex, world: WorldId }) {
   const lang = useLang()
@@ -24,7 +25,7 @@ export default function TimelinePage({ index, world }: { index: SiteIndex, world
       <p className="crumbs"><Link to={{ page: 'world', world }}>{localized(info.title, lang)}</Link></p>
       <h1><T en="Timeline" zh="年表" /></h1>
       <p className="note"><T en="Dates as the sources give them; where the sources disagree, the entries say so." zh="日期按原作所载；原作自相矛盾之处见各条目说明。" /></p>
-      {!outline ? <p className="loading">…</p> : (
+      {!outline ? <StateMessage kind="loading" language={lang} /> : (
         <ol className="timeline">
           {events.map(ev => (
             <li key={ev.id}>
