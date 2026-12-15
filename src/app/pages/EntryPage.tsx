@@ -1,7 +1,7 @@
 // An entry: its text, where it is on the map, what it rests on (claims, each with its nature and source) and
 // what the sources leave open.
 import { useEffect, useState } from 'react'
-import { localized, type CitationLocator, type CitationLocatorInput, type Claim, type ContentEntity, type ContentPack, type SourceRecord } from '@dajiaohuang/orbcraft/content'
+import { claimNatureLabel, localized, type CitationLocator, type CitationLocatorInput, type ContentEntity, type ContentPack, type SourceRecord } from '@dajiaohuang/orbcraft/content'
 import { citationLocator } from '@dajiaohuang/orbcraft/content/model'
 import { LocatorCite, PlacementBadge, VerificationMark } from '@dajiaohuang/orbcraft/react/model'
 import { loadEntity } from '../../data/load'
@@ -9,14 +9,13 @@ import { ENTRY_KINDS, idOfRef, refOf, type SiteIndex, type WorldId } from '../..
 import { Link, Markdown, T, useLang, useT } from '../ui'
 import { useOutline } from './WorldPage'
 
-// Placement badges keep saying that an inferred position is illustrative (the library's word is only "Inferred").
-const PLACEMENT_WORDS = { relabel: { placementBases: { inferred: { en: 'Inferred; position illustrative', zh: '推定；位置为示意' } } } }
-
-const NATURE: Record<Claim['nature'], { en: string, zh: string }> = {
-  scientific: { en: 'real-world data', zh: '现实数据' },
-  editorial: { en: 'from the setting', zh: '出自原作' },
-  illustrative: { en: 'illustrative', zh: '示意' },
-}
+// The site's words for the library's labels (a registry's `relabel`): placement badges keep saying that an inferred
+// position is illustrative (the library's word is only "Inferred"), and claim natures read as what they are here
+// (real-world data, from the setting); `illustrative` keeps the library's 示意 / Illustrative.
+const SITE_WORDS = { relabel: {
+  placementBases: { inferred: { en: 'Inferred; position illustrative', zh: '推定；位置为示意' } },
+  claimNatures: { scientific: { en: 'real-world data', zh: '现实数据' }, editorial: { en: 'from the setting', zh: '出自原作' } },
+} }
 
 export default function EntryPage({ index, world, id }: { index: SiteIndex, world: WorldId, id: string }) {
   const lang = useLang(), t = useT()
@@ -62,7 +61,7 @@ export default function EntryPage({ index, world, id }: { index: SiteIndex, worl
         {regionEntity && <><T en="Region" zh="所在地区" />: <Link to={{ page: 'entry', world, id: idOfRef(regionEntity.ref) }}>{localized(regionEntity.name, lang)}</Link> </>}
         {(placed || (info.map.kind !== 'none' && region === undefined && kind === 'region')) &&
           <Link to={{ page: 'map', world, focus: id }} className="button"><T en="Show on the map" zh="在地图上查看" /></Link>}
-        {placed && placement && <PlacementBadge placement={placement} language={lang} registry={PLACEMENT_WORDS} className="tag" />}
+        {placed && placement && <PlacementBadge placement={placement} language={lang} registry={SITE_WORDS} className="tag" />}
       </p>
       {placement?.note && <p className="note"><T en="Placed on the map" zh="地图上的位置" />: <span lang="en">{localized(placement.note, 'en')}</span></p>}
       {e.body ? <div className="body"><Markdown text={localized(e.body, lang)} /></div>
@@ -92,7 +91,7 @@ export default function EntryPage({ index, world, id }: { index: SiteIndex, worl
           const link = c.links[0], src = link && sources.get(link.sourceId)
           return (
             <li key={c.id}>
-              <span className={`nature ${c.nature}`}>{localized(NATURE[c.nature], lang)}</span> {localized(c.statement, lang)}
+              <span className={`nature ${c.nature}`}>{claimNatureLabel(c.nature, lang, SITE_WORDS)}</span> {localized(c.statement, lang)}
               {src && <span className="src"> — {src.url ? <a href={sourceHref(src, link.locator)}>{src.title}</a> : src.title}{link.locator ? <>, <LocatorCite locator={link.locator} language={lang} /></> : null}</span>}
             </li>
           )
