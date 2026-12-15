@@ -58,3 +58,34 @@ with the stand-in the site uses meanwhile.
 The site's bilingual reader `pick` is gone; pages and the map use `localized` of `./content`. Nothing else in the site
 duplicates 0.23's unified code (gestures, serving and fetching were already the library's). Still open: region labels in
 the shared `/labels` layout (1 above).
+
+## After the 0.24.0 upgrade (2026-12-15)
+
+Met and adopted:
+
+- **1, region labels in the shared layout** → painter `labelCandidates` (`regionLabelCandidates` over
+  `painter.labelAnchors(id, regionLabelAnchors)` with `nudgeOffsets`) and `labelLayout` (0.24): region, place and
+  graticule labels are one `layoutLabels` call (`POINTS_FIRST`, as before); the second layout and `placedLabelBoxes`
+  are gone.
+- **3** (d3 projections as `LabelProjection`) has been met since 0.18; no cast is left.
+- **4, model checks without closing the vocabulary** → `createRegistry([coreProfile, modelProfile, siteProfile], {open:
+  true})` in `scripts/build-data.ts`. The registry also checks relation endpoints, so the site's profile declares its two
+  types that relations use (`faction` extends `group`, `character` extends `person`); the dry run is unchanged.
+- **5, one folder both precompressed and data** → merged by the 0.24 site kit: `data: []` is gone from
+  `site.config.mjs`, vercel.json is byte-identical.
+- First-screen budget → `orbcraft-site size` (`firstScreen: {from: 'html', budget: {js: 160 KiB}}`);
+  `scripts/postbuild.ts` (31 lines) and `dist/budget.json` are gone.
+- Graticule → `viewGraticule` + `viewExtent` in place of the ±3° window round the camera.
+- Entry page → `PlacementBadge` (every placed entry, measured ones too), `VerificationMark` on the open questions,
+  `LocatorCite` for claim locators (`formatLocator` dropped).
+
+Still open:
+
+- **2, a marker as an obstacle of its own point request**: the 0.24 content line left it (`keepOut: markers` stays).
+- **6, fixed-view comparison as a command**: not in 0.24 (site line, "Not done").
+- **A label table for claim natures** (scientific / editorial / illustrative): `./content/model` has placement,
+  precision and verification labels but none for `Claim.nature`, so the entry page keeps its `NATURE` table.
+- Deferred from the 0.24 plan: `TimeText`/`EraList` on the timeline (the worlds' calendars are `epochOffset − year`
+  axes; a calendar definition for them is a step of its own), the nature/placement/verification search facets
+  (`searchFacetsOf` needs the search page to load facet tables), Valdris' rivers and sub-regions (content).
+

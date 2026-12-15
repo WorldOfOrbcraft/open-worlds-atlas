@@ -31,8 +31,7 @@ scripts/
   maps/valdris.ts           authors Valdris' coarse map (plane frame, metres)
   maps/grayshore.ts         cuts the Bay Area from Natural Earth and divides it into parts
   fetch-sources.ts          recreates .sources/ (setting repositories at pinned commits, Natural Earth)
-  postbuild.ts              first-screen budget (≤ 160 KB Brotli), dist/budget.json
-site.config.mjs             the site kit (orbcraft-site): vercel.json, precompression, serve, smoke test, checks
+site.config.mjs             the site kit (orbcraft-site): first-screen budget, vercel.json, precompression, serve, smoke, checks
 src/
   app/                      the shell, routes (History API) and pages; imports no Orbcraft drawing code
   map/MapPage.tsx           the map (lazy chunk): createRegionPainter, featurePaths, graticule, scaleBar
@@ -46,7 +45,7 @@ tests/                      data checks and browser interaction tests
 ```sh
 bun install --frozen-lockfile
 bun run check        # typecheck, content check, data build dry run, vercel.json up to date, orbcraft-site check
-bun run build        # data, site, budget and precompression (orbcraft-site precompress) → dist/
+bun run build        # data, site, first-screen budget (orbcraft-site size) and precompression → dist/
 bun run test         # data tests and headless-Chrome interaction tests (needs a build and Chrome)
 bun run smoke        # every route at desktop and phone size in headless Chrome (orbcraft-site smoke)
 bun run serve        # serve dist/ as vercel.json says, on a free port (orbcraft-site serve)
@@ -60,18 +59,20 @@ bun run maps         # redraw worlds/*/map/regions.json (Grayshore needs .source
 | Need | Orbcraft | Where |
 | --- | --- | --- |
 | Worlds, frames, calendars, entities, events, claims with `nature` (scientific / editorial / illustrative) | `/content` content packs | `scripts/build-data.ts` |
-| Pack validation and audit | `validateContentPack`, `auditContentPack` | build, tests |
+| Pack validation and audit | `validateContentPack`, `auditContentPack` with `createRegistry([coreProfile, modelProfile, siteProfile], {open: true})` (the site's profile declares only the types relations check) | build, tests |
 | First-screen outline and on-demand entry chunks | `outlineContentPack`, `splitContentPack`, `contentPackManifest` | build, `src/data/load.ts` |
 | Seamless partitions | `checkRegionTopology`, `snapRegionLayer` | `scripts/maps/grayshore.ts`, build |
 | Illustrative coast detail on an authored map | `refineRegionLayer` (frame edges locked) | build (Valdris) |
 | Arc topology, levels of detail, binary encoding | `buildRegionTopology`, `rankRegionTopology`, `encodeRegionTopology` / `decodeRegionTopology` | build, map |
 | Lines that are not a partition (trade routes) | `encodeRecords` / `decodeRecords` (orbcraft.records/v1) | build, map |
-| Drawing, labels, picking, culling to the view | `createRegionPainter`, `featurePaths`, `visiblePointProjector` | map |
+| Drawing, picking, culling to the view | `createRegionPainter`, `featurePaths`, `visiblePointProjector`, `/overlays/pick` | map |
+| Region, place and graticule labels in one layout | painter `labelCandidates` + `labelLayout` with `/labels` `layoutLabels`, `regionLabelAnchors`, `regionLabelCandidates`, `nudgeOffsets`, `pointLabelCandidates`, `graticuleLabelRequests` | map |
 | Sphere and plane projections | `createProjection`, `panCamera`, `zoomCamera`, `planeFrameProjection` | map |
-| Graticule, its labels, scale bar | `/guides` `graticule`, `graticuleLabels`, `scaleBar` | map |
+| Graticule that follows the view, scale bar | `/guides` `viewGraticule` with `/view` `viewExtent`, `scaleBar`, `planeScaleBar` | map |
+| How a place was placed, open questions, citation places | `/react/model` `PlacementBadge`, `VerificationMark`, `LocatorCite` | entry page |
 | Search in both languages without an index | `createScanSearch`, `searchDocumentsOf` | search page |
 | Bundling | `/bundler` `splitModules`, `copySharedChunks`, `firstScreenGuard` | `vite.config.ts` |
-| vercel.json, precompression, local serving, smoke test, .vercelignore and licensing checks | `/site`, `orbcraft-site` | `site.config.mjs` |
+| First-screen budget, vercel.json, precompression, local serving, smoke test, .vercelignore and licensing checks | `/site`, `orbcraft-site` (`size`, `vercel`, `precompress`, `serve`, `smoke`, `check`) | `site.config.mjs` |
 
 ## Starting a new world atlas from this repository
 
@@ -99,7 +100,9 @@ bun run maps         # redraw worlds/*/map/regions.json (Grayshore needs .source
    `map/places.json` only where the source says where they are, and mark them `illustrative` unless they are
    real-world data.
 6. Add the world's id to `worlds` in `site.config.mjs` and run `bun run vercel` to regenerate `vercel.json`, then
-   `bun run build`, `bun run check`, `bun run test` and `bun run smoke`.
+   `bun run build`, `bun run check`, `bun run test` and `bun run smoke`. If your entries use entity types of their
+   own in relations (here `faction` and `character`), declare them in `siteProfile` of `scripts/build-data.ts` as
+   subtypes of a core type, so the registry can check them.
 
 ## Status
 
