@@ -5,6 +5,7 @@ public/data/
 .sources/
 .tmp/
 .vercel/
+.local/
 .env*
 *.log
 content-drafts/
