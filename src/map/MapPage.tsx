@@ -10,7 +10,7 @@ import { createDrawMarker } from '@dajiaohuang/orbcraft/view'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { visiblePointProjector } from '@dajiaohuang/orbcraft'
 import { decodeRecords, decodeRegionTopology, localized, type ContentEntity, type Region, type RegionTopology, type DetailLevels } from '@dajiaohuang/orbcraft/content'
-import { createRegionPainter, featurePaths, type MapKeepOut, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
+import { createRegionPainter, drawScaleBar, featurePaths, type MapKeepOut, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
 import { pickFirst, pointPicker, regionPicker, type Picker } from '@dajiaohuang/orbcraft/overlays/pick'
 import { scaleBar, viewGraticule } from '@dajiaohuang/orbcraft/guides'
 import { createMapLabels, drawMapLabel, POINTS_FIRST } from '@dajiaohuang/orbcraft/labels'
@@ -19,7 +19,10 @@ import { mapCameras, mountCameraView, planeCameras, type CameraViewFrame } from 
 import type { GeoProjection } from 'd3-geo'
 import { fetchBytes } from '@dajiaohuang/orbcraft/data/bytes'
 import { idOfRef, refOf, type SiteIndex, type WorldId } from '../data/types'
-import { go, href } from '../app/route'
+import { MapCard, ZoomControls } from '@dajiaohuang/orbcraft/react/map-ui'
+import { StateMessage } from '@dajiaohuang/orbcraft/react/ui'
+import { regionFill } from '@dajiaohuang/orbcraft/themes'
+import { LANDMARK_POINT, OPEN_WORLDS_THEME as THEME } from './theme'
 import { Link, T, useLang } from '../app/ui'
 import { useOutline } from '../app/pages/WorldPage'
 
@@ -29,9 +32,7 @@ interface ShownPoint { pt: Point, x: number, y: number }
 // What a frame drew, for picking until the next one.
 interface Drawn { projection: GeoProjection, shown: ShownPoint[] }
 
-const FILL: Record<string, string> = { land: '#e9e2cf', water: '#c9dbe6' }
-const LAND_TINTS = ['#e8dcc0', '#dfe5c8', '#e6d3c3', '#d9e0d3', '#ece0cc', '#e1d6e2']
-const POINT_FONT = '12px system-ui, sans-serif', GRATICULE_FONT = '10px system-ui, sans-serif', REGION_FONT = '600 13px system-ui, sans-serif'
+const POINT_FONT = THEME.label.place.font, GRATICULE_FONT = THEME.graticule.label.font, REGION_FONT = THEME.label.region.font
 // `map-drawn` marks the first frame with the map on it, for orbcraft-phone-perf and the smoke test.
 const markDrawn = createDrawMarker()
 // A sphere's graticule: a quarter degree, a tenth past zoom 9.5; each made again only when the view's rounded extent changes.
@@ -48,6 +49,7 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
   const canvas = useRef<HTMLCanvasElement>(null)
   const sphere = info.map.kind === 'sphere'
   const view = useRef<ReturnType<typeof mountCameraView> | null>(null)
+  const [controller, setController] = useState<ReturnType<typeof mountCameraView>['controller'] | null>(null)
   const drawn = useRef<Drawn | null>(null)
 
   useEffect(() => {
@@ -103,7 +105,8 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
       onHover: pixel => setHover(pixel ? pickAt(pixel) : null),
     })
     view.current = v
-    return () => { v.dispose(); view.current = null; drawn.current = null }
+    setController(v.controller)
+    return () => { v.dispose(); view.current = null; drawn.current = null; setController(null) }
   }, [world])
   useEffect(() => view.current?.invalidate(), [data, selected, hover, lang, points])
 
@@ -125,7 +128,7 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
     const ctx = el.getContext('2d')!
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
     ctx.clearRect(0, 0, w, h)
-    ctx.fillStyle = FILL.water
+    ctx.fillStyle = THEME.ocean
     ctx.fillRect(0, 0, w, h)
     const project = sphere ? visiblePointProjector(projection) : (p: [number, number]) => projection(p) as [number, number] | null
     const shown: ShownPoint[] = points.flatMap(pt => {
@@ -151,10 +154,12 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
     const controls: MapKeepOut = [w - 48, 0, w, 90]
 
     const regions = data.topology.layers[0].regions
-    const tint = new Map(regions.map((r, i) => [r.id, r.kind === 'water' ? FILL.water : LAND_TINTS[i % LAND_TINTS.length]]))
+    const tints = THEME.region.tints
+    const order = new Map(regions.map((r, i) => [r.id, i]))
+    const fill = regionFill(THEME, { color: r => tints[order.get(r.id)! % tints.length] })
     const selectedRegion = selected && regions.some(r => r.id === selected) ? selected : null
     data.painter.draw(ctx, projection, {
-      fill: r => tint.get(r.id), stroke: '#8a7f6a', strokeWidth: 0.8, fillOpacity: 1,
+      fill, stroke: THEME.region.stroke.stroke, strokeWidth: THEME.region.stroke.width, fillOpacity: THEME.region.fillOpacity,
       selected: selectedRegion, hovered: hover,
       label: r => localized(r.name, lang), labelMinSize: 46,
       ...labels.regions(data.painter, { font: REGION_FONT, minSize: 46 }),
@@ -163,46 +168,39 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
     const path = featurePaths(projection)
     // Graticule lines on a sphere.
     if (lines.length) {
-      ctx.strokeStyle = 'rgba(60,80,100,0.18)'; ctx.lineWidth = 0.6
+      ctx.strokeStyle = THEME.graticule.stroke; ctx.lineWidth = THEME.graticule.width
       for (const line of lines) ctx.stroke(path(line))
     }
     // Routes.
     if (data.routes.length) {
-      ctx.setLineDash([6, 4]); ctx.strokeStyle = '#8b3a2e'; ctx.lineWidth = 1.6
+      const road = THEME.line.road
+      ctx.setLineDash(road.dash ?? []); ctx.strokeStyle = road.stroke; ctx.lineWidth = road.width
       for (const r of data.routes) ctx.stroke(path(r.geometry))
       ctx.setLineDash([])
     }
     // Points.
     for (const { pt, x, y } of shown) {
       const on = pt.ref === refOf(world, selected ?? '') || idOfRef(pt.ref) === hover
-      ctx.beginPath(); ctx.arc(x, y, on ? 6 : 4, 0, Math.PI * 2)
-      ctx.fillStyle = on ? '#c0392b' : pt.kind === 'ruin' || pt.kind === 'landmark' ? '#6c3483' : '#1f3b57'
-      ctx.fill(); ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.5; ctx.stroke()
+      ctx.beginPath(); ctx.arc(x, y, on ? THEME.point.selectedRadius : THEME.point.radius, 0, Math.PI * 2)
+      ctx.fillStyle = on ? THEME.point.selected : pt.kind === 'ruin' || pt.kind === 'landmark' ? LANDMARK_POINT : THEME.point.fill
+      ctx.fill(); ctx.strokeStyle = THEME.point.stroke; ctx.lineWidth = 1.5; ctx.stroke()
     }
     // Labels, centred on the places the layout chose (a region name at the scale of the fallback it took).
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
     for (const label of placed) {
       const kind = label.request.data!.kind
-      if (kind === 'region') drawMapLabel(ctx, label, { fill: '#4a4234' })
-      else if (kind === 'graticule') drawMapLabel(ctx, label, { fill: 'rgba(40,60,80,0.7)' })
-      else drawMapLabel(ctx, label, { fill: '#1d1d1d', halo: 'rgba(255,255,255,0.85)', haloWidth: 3 })
+      if (kind === 'region') drawMapLabel(ctx, label, { fill: THEME.label.region.fill })
+      else if (kind === 'graticule') drawMapLabel(ctx, label, { fill: THEME.graticule.label.fill })
+      else drawMapLabel(ctx, label, THEME.label.place)
     }
     ctx.textAlign = 'start'; ctx.textBaseline = 'alphabetic'
-    // Scale bar: a round length of at most 120 px (on a sphere at the bar's place; on a plane the same everywhere).
-    let sb: { px: number, m: number } | null = null
-    if (sphere) {
-      const at = projection.invert?.([w - 90, h - 24])
-      const bar = at && info.frame.radiusM ? scaleBar(projection, at as [number, number], info.frame.radiusM, { maxPixels: 120 }) : null
-      if (bar) sb = { px: bar.pixels, m: bar.metres }
-    } else {
-      const bar = planeScaleBar({ extent: info.frame.extent as [number, number, number, number] }, camera.zoom, { metresPerUnit: 1, maxPixels: 120 })
-      sb = { px: bar.pixels, m: bar.length }
-    }
-    if (sb) {
-      ctx.fillStyle = '#333'; ctx.fillRect(w - 20 - sb.px, h - 18, sb.px, 3)
-      ctx.font = '11px system-ui, sans-serif'
-      ctx.fillText(sb.m >= 1000 ? `${sb.m / 1000} km` : `${sb.m} m`, w - 20 - sb.px, h - 22)
-    }
+    // Scale bar: a round length of at most 120 px (on a sphere at the bar's place; on a plane the same everywhere),
+    // drawn by the library in the theme's style.
+    const at = sphere ? projection.invert?.([w - 90, h - 24]) : null
+    const bar = sphere
+      ? (at && info.frame.radiusM ? scaleBar(projection, at as [number, number], info.frame.radiusM, { maxPixels: 120 }) : null)
+      : (() => { const b = planeScaleBar({ extent: info.frame.extent as [number, number, number, number] }, camera.zoom, { metresPerUnit: 1, maxPixels: 120 }); return { metres: b.length, pixels: b.pixels, metresPerPixel: b.length / b.pixels, isotropic: true } })()
+    if (bar) drawScaleBar(ctx, bar, { x: w - 20 - bar.pixels, y: h - 14, theme: THEME })
     markDrawn()
     return { projection, shown }
   }
@@ -215,17 +213,15 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
       <p className="crumbs"><Link to={{ page: 'world', world }}>{localized(info.title, lang)}</Link> · <T en="Map" zh="地图" /></p>
       <div className="map-wrap">
         <canvas ref={canvas} className="map" role="img" aria-label={`${localized(info.title, lang)} map`} />
-        <div className="map-controls">
-          <button onClick={() => view.current?.controller.zoomBy(0.5)} aria-label="Zoom in">+</button>
-          <button onClick={() => view.current?.controller.zoomBy(-0.5)} aria-label="Zoom out">−</button>
-        </div>
+        {!data && info.files.regions && <StateMessage kind="loading" language={lang} className="map-status" />}
+        <ZoomControls controller={controller} step={0.5} position="top-right" className="map-controls"
+          labels={lang === 'zh' ? { group: '缩放', in: '放大', out: '缩小' } : undefined} />
         {(selectedEntity || selectedRegion) && (
-          <aside className="map-card">
-            <button className="close" onClick={() => setSelected(null)} aria-label="Close">×</button>
-            <h2>{localized(selectedEntity?.name ?? selectedRegion?.name, lang)}</h2>
+          <MapCard className="map-card" position="bottom-left" title={localized(selectedEntity?.name ?? selectedRegion?.name, lang)}
+            onClose={() => setSelected(null)} closeLabel={lang === 'zh' ? '关闭' : 'Close'}>
             {selectedEntity?.summary && <p>{localized(selectedEntity.summary, lang)}</p>}
-            {selectedEntity && <a href={href({ page: 'entry', world, id: selected! })} onClick={e => { e.preventDefault(); go(href({ page: 'entry', world, id: selected! })) }}><T en="Read the entry" zh="阅读条目" /> →</a>}
-          </aside>
+            {selectedEntity && <Link to={{ page: 'entry', world, id: selected! }}><T en="Read the entry" zh="阅读条目" /> →</Link>}
+          </MapCard>
         )}
       </div>
       <p className="note">{localized(info.map.note, lang)}</p>

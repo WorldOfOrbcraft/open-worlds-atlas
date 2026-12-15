@@ -1,5 +1,6 @@
-// Paths the site answers, read from and written to the History API: switching worlds or pages never reloads.
-import { useEffect, useState } from 'react'
+// Paths the site answers, read from and written by Orbcraft's shell history (./react/shell navigate, usePath, Link):
+// switching worlds or pages never reloads.
+import { navigate, usePath, useSearch } from '@dajiaohuang/orbcraft/react/shell'
 import { WORLD_IDS, type WorldId } from '../data/types'
 
 export type Route =
@@ -39,30 +40,10 @@ export function href(route: Route): string {
   }
 }
 
-const listeners = new Set<() => void>()
-export function go(to: string, replace = false) {
-  if (to === location.pathname + location.search) return
-  history[replace ? 'replaceState' : 'pushState'](null, '', to)
-  listeners.forEach(l => l())
-  if (!replace) window.scrollTo(0, 0)
-}
-
+/** The route of the address bar, kept current by the library's history (`navigate`, `Link`, back and forward). */
 export function useRoute(): Route {
-  const [route, setRoute] = useState(() => parse(location.pathname, location.search))
-  useEffect(() => {
-    const update = () => setRoute(parse(location.pathname, location.search))
-    listeners.add(update)
-    addEventListener('popstate', update)
-    return () => { listeners.delete(update); removeEventListener('popstate', update) }
-  }, [])
-  return route
+  return parse(usePath(), useSearch())
 }
 
-/** A link that moves within the site without a reload; modified clicks keep the browser's behaviour. */
-export function onLink(event: { preventDefault(): void, button: number, metaKey: boolean, ctrlKey: boolean, shiftKey: boolean, altKey: boolean, currentTarget: { getAttribute(n: string): string | null } }) {
-  if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
-  const to = event.currentTarget.getAttribute('href')
-  if (!to || !to.startsWith('/')) return
-  event.preventDefault()
-  go(to)
-}
+/** Go to a route without a reload. */
+export const go = (route: Route) => navigate(href(route))

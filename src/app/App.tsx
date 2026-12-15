@@ -1,10 +1,12 @@
-// The shell shared by the two worlds: header with the world switcher, language and search; the page; the
+// The shell shared by the two worlds (Orbcraft SiteShell): header with the world switcher, search and language; the page; the
 // footer with the notice and the current world's attribution. Changing world or page swaps the page in place.
-import { lazy, Suspense, useEffect, useState, type FormEvent } from 'react'
+import { lazy, useEffect, useState } from 'react'
 import type { Lang, SiteIndex, WorldId } from '../data/types'
 import { loadIndex } from '../data/load'
-import { go, href, useRoute, type Route } from './route'
+import { href, useRoute, type Route } from './route'
 import { localized } from '@dajiaohuang/orbcraft/content'
+import { LanguageToggle, navigate, SearchBox, SiteShell, useLanguage, type LanguageOption } from '@dajiaohuang/orbcraft/react/shell'
+import { StateMessage } from '@dajiaohuang/orbcraft/react/ui'
 import { LangContext, Link, T } from './ui'
 import { HomePage, WorldPage } from './pages/WorldPage'
 import { AboutPage } from './pages/AboutPage'
@@ -14,56 +16,41 @@ const TimelinePage = lazy(() => import('./pages/TimelinePage'))
 const SearchPage = lazy(() => import('./pages/SearchPage'))
 const MapPage = lazy(() => import('../map/MapPage'))
 
-const initialLang = (): Lang => {
-  const saved = localStorage.getItem('lang')
-  if (saved === 'en' || saved === 'zh') return saved
-  return navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en'
-}
+// Kept under the key the site has always used; a browser whose language is Chinese starts in Chinese.
+const LANGUAGES: readonly LanguageOption<Lang>[] = [{ id: 'en', label: 'EN', name: 'English' }, { id: 'zh', label: '中文', name: '中文', lang: 'zh-Hans' }]
 
 export function App() {
   const route = useRoute()
-  const [lang, setLang] = useState<Lang>(initialLang)
+  const [lang, setLang] = useLanguage({ languages: LANGUAGES, storageKey: 'lang' })
   const [index, setIndex] = useState<SiteIndex | null>(null)
   const [error, setError] = useState<string | null>(null)
   useEffect(() => { loadIndex().then(setIndex, e => setError(String(e))) }, [])
-  useEffect(() => { document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : 'en'; localStorage.setItem('lang', lang) }, [lang])
   const world = 'world' in route ? route.world : undefined
   const info = index?.worlds.find(w => w.id === world)
   useEffect(() => {
     const base = lang === 'zh' ? '开放世界图集' : 'Open Worlds Atlas'
     document.title = info ? `${localized(info.title, lang)} · ${base}` : base
   }, [info, lang])
+  const loading = <StateMessage kind="loading" language={lang} />
 
   return (
     <LangContext.Provider value={lang}>
-      <header className="top">
-        <Link to={{ page: 'home' }} className="brand"><T en="Open Worlds Atlas" zh="开放世界图集" /></Link>
-        <nav className="worlds" aria-label={lang === 'zh' ? '世界' : 'Worlds'}>
-          {(index?.worlds ?? []).map(w => (
-            <a key={w.id} href={href(switchTo(route, w.id))} className={w.id === world ? 'on' : ''}
-              onClick={e => { if (e.button === 0 && !e.metaKey && !e.ctrlKey) { e.preventDefault(); go(href(switchTo(route, w.id))) } }}>
-              {localized(w.title, lang)}
-            </a>
-          ))}
-        </nav>
-        <SearchBox initial={route.page === 'search' ? route.query : ''} />
-        <button className="lang" onClick={() => setLang(lang === 'zh' ? 'en' : 'zh')} aria-label="Language">
-          {lang === 'zh' ? 'EN' : '中文'}
-        </button>
-      </header>
-      <main>
-        {error ? <p className="error">{error}</p> : !index ? <p className="loading">…</p> : (
-          <Suspense fallback={<p className="loading">…</p>}>
-            <Page route={route} index={index} />
-          </Suspense>
-        )}
-      </main>
-      <footer className="foot">
-        <p><T en="An unofficial, non-commercial fan atlas. Not affiliated with or endorsed by the creators of Grayshore or Valdris."
-          zh="非官方、非商业的爱好者图集，与灰岸、瓦尔德里斯的创作者无关联，也未获其认可。" /></p>
-        {info ? <p className="attribution">{localized(info.attribution, lang)}</p> : (index?.worlds ?? []).map(w => <p key={w.id} className="attribution">{localized(w.attribution, lang)}</p>)}
-        <p><Link to={{ page: 'about' }}><T en="Licences, sources and how to reuse this atlas" zh="许可、来源与复用方法" /></Link></p>
-      </footer>
+      <SiteShell className="atlas"
+        brand={<T en="Open Worlds Atlas" zh="开放世界图集" />}
+        nav={(index?.worlds ?? []).map(w => ({ to: href(switchTo(route, w.id)), label: localized(w.title, lang), match: (path: string) => path === `/${w.id}` || path.startsWith(`/${w.id}/`) }))}
+        search={<HeaderSearch initial={route.page === 'search' ? route.query : ''} lang={lang} />}
+        language={<LanguageToggle languages={LANGUAGES} value={lang} onChange={setLang}
+          labels={{ switchTo: option => lang === 'zh' ? `切换到${option.name}` : `Switch to ${option.name}` }} />}
+        labels={lang === 'zh' ? { skip: '跳到正文', navigation: '世界', loading: '加载中…' } : { navigation: 'Worlds' }}
+        fallback={loading}
+        notice={<>
+          <p><T en="An unofficial, non-commercial fan atlas. Not affiliated with or endorsed by the creators of Grayshore or Valdris."
+            zh="非官方、非商业的爱好者图集，与灰岸、瓦尔德里斯的创作者无关联，也未获其认可。" /></p>
+          {info ? <p className="attribution">{localized(info.attribution, lang)}</p> : (index?.worlds ?? []).map(w => <p key={w.id} className="attribution">{localized(w.attribution, lang)}</p>)}
+          <p><Link to={{ page: 'about' }}><T en="Licences, sources and how to reuse this atlas" zh="许可、来源与复用方法" /></Link></p>
+        </>}>
+        {error ? <StateMessage kind="error" language={lang}>{error}</StateMessage> : !index ? loading : <Page route={route} index={index} />}
+      </SiteShell>
     </LangContext.Provider>
   )
 }
@@ -88,14 +75,12 @@ function Page({ route, index }: { route: Route, index: SiteIndex }) {
   }
 }
 
-function SearchBox({ initial }: { initial: string }) {
+function HeaderSearch({ initial, lang }: { initial: string, lang: Lang }) {
   const [q, setQ] = useState(initial)
   useEffect(() => setQ(initial), [initial])
-  const submit = (e: FormEvent) => { e.preventDefault(); if (q.trim()) go(href({ page: 'search', query: q.trim() })) }
   return (
-    <form className="search" role="search" onSubmit={submit}>
-      <input value={q} onChange={e => setQ(e.target.value)} onFocus={() => void import('./pages/SearchPage')}
-        placeholder="Search · 搜索" aria-label="Search" />
-    </form>
+    <SearchBox value={q} onChange={value => { setQ(value); void import('./pages/SearchPage') }}
+      onSubmit={value => { if (value.trim()) navigate(href({ page: 'search', query: value.trim() })) }}
+      placeholder="Search · 搜索" labels={{ search: lang === 'zh' ? '搜索' : 'Search' }} />
   )
 }

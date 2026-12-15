@@ -4,6 +4,7 @@ import { localized, type ContentEntity, type ContentPack } from '@dajiaohuang/or
 import { loadOutline } from '../../data/load'
 import { ENTRY_KINDS, idOfRef, type SiteIndex, type WorldId } from '../../data/types'
 import { Link, T, useLang } from '../ui'
+import { StateMessage } from '@dajiaohuang/orbcraft/react/ui'
 
 export function HomePage({ index }: { index: SiteIndex }) {
   const lang = useLang()
@@ -63,7 +64,7 @@ export function WorldPage({ index, world }: { index: SiteIndex, world: WorldId }
         <p className="note">{localized(info.map.note, lang)}</p>
         <p className="license"><T en="Licence" zh="许可" />: <a href={info.license.url} rel="license">{info.license.content}</a> — {localized(info.attribution, lang)}</p>
       </section>
-      {!outline ? <p className="loading">…</p> : sorted.map(([kind, list]) => (
+      {!outline ? <StateMessage kind="loading" language={lang} /> : sorted.map(([kind, list]) => (
         <section key={kind} className="group">
           <h2>{localized(ENTRY_KINDS[kind] ?? { en: kind, zh: kind }, lang)} <span className="count">{list.length}</span></h2>
           <ul className="entries">

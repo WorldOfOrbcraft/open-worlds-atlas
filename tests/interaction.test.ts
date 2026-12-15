@@ -25,11 +25,11 @@ afterAll(async () => { await browser?.close(); await server?.close() })
 test('switching worlds does not reload the page', async () => {
   await page.goto(`${origin}/grayshore`, { waitUntil: 'networkidle' })
   await page.evaluate(() => { (window as any).__marker = 1 })
-  await page.click('nav.worlds a:has-text("瓦尔德里斯")')
+  await page.click('.oc-shell-nav a:has-text("瓦尔德里斯")')
   await page.waitForSelector('h1:has-text("瓦尔德里斯")')
   expect(page.url()).toEndWith('/valdris')
   expect(await page.evaluate(() => (window as any).__marker)).toBe(1)
-  await page.click('nav.worlds a:has-text("灰岸")')
+  await page.click('.oc-shell-nav a:has-text("灰岸")')
   await page.waitForSelector('h1:has-text("灰岸")')
   expect(page.url()).toEndWith('/grayshore')
   expect(await page.evaluate(() => (window as any).__marker)).toBe(1)
@@ -38,8 +38,8 @@ test('switching worlds does not reload the page', async () => {
 test('the Valdris map draws and a point opens its card', async () => {
   await page.goto(`${origin}/valdris/map?at=grimhaven`, { waitUntil: 'networkidle' })
   await page.waitForTimeout(400)
-  await page.waitForSelector('.map-card h2')
-  expect(await page.textContent('.map-card h2')).toContain('格里姆黑文')
+  await page.waitForSelector('.map-card .oc-map-card-title')
+  expect(await page.textContent('.map-card .oc-map-card-title')).toContain('格里姆黑文')
   // The canvas is drawn: some pixels differ from the sea colour.
   const drawn = await page.evaluate(() => {
     const c = document.querySelector('canvas.map') as HTMLCanvasElement
@@ -49,7 +49,7 @@ test('the Valdris map draws and a point opens its card', async () => {
     return land
   })
   expect(drawn).toBeGreaterThan(100)
-  await page.click('.map-card a')
+  await page.click('.map-card a:has-text("阅读条目")')
   await page.waitForSelector('article.entry h1')
   expect(page.url()).toEndWith('/valdris/entries/grimhaven')
 }, 20000)
@@ -66,7 +66,7 @@ test('dragging pans the map and the zoom buttons zoom', async () => {
   await page.mouse.up()
   const panned = await shot()
   expect(Buffer.compare(before, panned)).not.toBe(0)
-  await page.click('.map-controls button[aria-label="Zoom in"]')
+  await page.click('.map-controls button[aria-label="放大"]')
   expect(Buffer.compare(panned, await shot())).not.toBe(0)
 }, 20000)
 
@@ -83,14 +83,14 @@ test('a tap picks what is under it, and a drag does not', async () => {
   expect(await page.locator('.map-card').count()).toBe(0)
   // A tap on the land picks the region (or a place) there and opens its card.
   await page.mouse.click(box.x + box.width / 2 + 60, box.y + box.height * 0.75 + 20)
-  await page.waitForSelector('.map-card h2')
-  expect((await page.textContent('.map-card h2'))!.length).toBeGreaterThan(0)
+  await page.waitForSelector('.map-card .oc-map-card-title')
+  expect((await page.textContent('.map-card .oc-map-card-title'))!.length).toBeGreaterThan(0)
 }, 20000)
 
 test('search finds a Chinese name across worlds', async () => {
   await page.goto(`${origin}/`, { waitUntil: 'networkidle' })
-  await page.fill('form.search input', '灯塔')
-  await page.press('form.search input', 'Enter')
+  await page.fill('.oc-shell-search input', '灯塔')
+  await page.press('.oc-shell-search input', 'Enter')
   await page.waitForSelector('ul.entries li')
   expect(await page.locator('ul.entries li').count()).toBeGreaterThan(0)
   expect(errors).toEqual([])

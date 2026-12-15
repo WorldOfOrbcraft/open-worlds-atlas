@@ -11,6 +11,7 @@ import { fetchJson, loadOutline } from '../../data/load'
 import { ENTRY_KINDS, idOfRef, WORLD_IDS, type SiteIndex, type WorldId } from '../../data/types'
 import { SITE_WORDS } from '../../data/words'
 import { Link, T, useLang, useT } from '../ui'
+import { StateMessage } from '@dajiaohuang/orbcraft/react/ui'
 
 interface Catalogue { search: ScanSearch, refs: string[], byRef: Map<string, { world: WorldId, entity: ContentEntity }>, facets: SearchFacets }
 let catalogue: Promise<Catalogue> | null = null
@@ -54,7 +55,7 @@ export default function SearchPage({ index, query }: { index: SiteIndex, query: 
         only={['nature', 'placement', 'open', 'world']}
         headings={{ nature: t('Claims', '陈述性质'), placement: t('Place on the map', '地图位置'), open: t('Open questions', '待核问题'), world: t('World', '世界') }}
         labels={{ open: () => t('Lists open questions', '列有待核问题'), world: worldName }} />}
-      {!hits ? <p className="loading">…</p> : !words && !picked ? <p><T en="Type a word in the search box, or tick a filter." zh="在搜索框输入词语，或勾选筛选条件。" /></p>
+      {!hits ? <StateMessage kind="loading" language={lang} /> : !words && !picked ? <p><T en="Type a word in the search box, or tick a filter." zh="在搜索框输入词语，或勾选筛选条件。" /></p>
         : !hits.length ? <p><T en="Nothing found." zh="没有找到。" /></p> : (
         <>
           <p className="note">{t(`${hits.length} entries`, `${hits.length} 条`)}</p>
