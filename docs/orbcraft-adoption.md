@@ -111,3 +111,27 @@ before acting on it. Interaction timings (pan/zoom frame cost) were not measured
 | `orbcraft-site size` (`firstScreen`) | `scripts/postbuild.ts` (31 lines, deleted) and `dist/budget.json` |
 | `/react/model` `PlacementBadge`, `VerificationMark`, `LocatorCite` | the "position illustrative" tag and `formatLocator` on the entry page |
 
+
+## 0.25.0 (from 0.24.0; 2026-12-15)
+
+### Behaviour changes, checked
+
+| Change | Effect here |
+| --- | --- |
+| `captureAfter` (5 px before a gesture takes the pointer) | `mountCameraView` on the map: a tap on a place no longer starts a pan; no switch. |
+| Wider citation locator (`CitationLocatorInput`) | `sourceHref` reads locators with `citationLocator`. |
+| `NameCard` cites, `Datings` clash marks, stricter names-only | Not used here. |
+| `formatTime` word order | Chinese timeline years read 「AS 1000 年」/「新纪元前 300 年」 (was "1000 AS"); English unchanged. |
+
+### Adopted
+
+| Capability | Replaces |
+| --- | --- |
+| `/labels` `createMapLabels`, `drawMapLabel`, point `marker` | marker keep-out boxes and the hand-built request lists in `src/map/MapPage.tsx` (24+/34−) |
+| `claimNatureLabel` + `relabel.claimNatures` | the entry page's `NATURE` table (10+/11−) |
+| `fictionalTimeSystem` + `formatTime` | the timeline's own year formatting (7+/8−) |
+| `smoke.baseline` / `orbcraft-site smoke --baseline` | the outside 1280 × 860 screenshot script |
+| `firstScreen` without `budget` | the 160 KiB first-screen limit |
+
+Fixed views after the change (against the 0.24 build): map pages 0.03–0.18 % of pixels differ (region names a few
+pixels off), all other views identical.

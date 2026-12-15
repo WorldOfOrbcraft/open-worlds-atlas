@@ -8,7 +8,7 @@ One site shell serves both, and switching between them never reloads the page.
 | **Grayshore** 灰岸 | CC0 | [filiph/grayshore](https://github.com/filiph/grayshore) | Real San Francisco Bay coastline (Natural Earth), divided into parts by this site |
 | **Valdris** 瓦尔德里斯 | CC BY-SA 4.0 | [offendingcommit/valdris](https://github.com/offendingcommit/valdris) | Illustrative plane map drawn by this site from the vault's directions |
 
-The repository also serves as a public example for [Orbcraft](https://github.com/WorldOfOrbcraft/orbcraft) 0.17.0:
+The repository also serves as a public example for [Orbcraft](https://github.com/WorldOfOrbcraft/orbcraft) 0.25.0:
 a small site that uses the library's content packs, region topology, encodings and map drawing instead of
 writing its own, and that you can copy to start a new world atlas (see below).
 
@@ -66,13 +66,14 @@ bun run maps         # redraw worlds/*/map/regions.json (Grayshore needs .source
 | Arc topology, levels of detail, binary encoding | `buildRegionTopology`, `rankRegionTopology`, `encodeRegionTopology` / `decodeRegionTopology` | build, map |
 | Lines that are not a partition (trade routes) | `encodeRecords` / `decodeRecords` (orbcraft.records/v1) | build, map |
 | Drawing, picking, culling to the view | `createRegionPainter`, `featurePaths`, `visiblePointProjector`, `/overlays/pick` | map |
-| Region, place and graticule labels in one layout | painter `labelCandidates` + `labelLayout` with `/labels` `layoutLabels`, `regionLabelAnchors`, `regionLabelCandidates`, `nudgeOffsets`, `pointLabelCandidates`, `graticuleLabelRequests` | map |
+| Region, place and graticule labels in one layout, markers kept clear | `/labels` `createMapLabels` (`regions` from the painter, `graticule`, points with `marker`), `drawMapLabel` | map |
 | Sphere and plane projections | `createProjection`, `panCamera`, `zoomCamera`, `planeFrameProjection` | map |
 | Graticule that follows the view, scale bar | `/guides` `viewGraticule` with `/view` `viewExtent`, `scaleBar`, `planeScaleBar` | map |
-| How a place was placed, open questions, citation places | `/react/model` `PlacementBadge`, `VerificationMark`, `LocatorCite` | entry page |
+| How a place was placed, open questions, citation places, claim natures | `/react/model` `PlacementBadge`, `VerificationMark`, `LocatorCite`; `claimNatureLabel` with the site's `relabel.claimNatures` | entry page |
+| Years on the worlds' own calendars | `/time` `fictionalTimeSystem` (`grouping: false`) and `formatTime` | timeline |
 | Search in both languages without an index | `createScanSearch`, `searchDocumentsOf` | search page |
 | Bundling | `/bundler` `splitModules`, `copySharedChunks`, `firstScreenGuard` | `vite.config.ts` |
-| First-screen size report, vercel.json, precompression, local serving, smoke test, .vercelignore and licensing checks | `/site`, `orbcraft-site` (`size`, `vercel`, `precompress`, `serve`, `smoke`, `check`) | `site.config.mjs` |
+| First-screen size report (no limit), vercel.json, precompression, local serving, smoke test with fixed-view baselines, .vercelignore and licensing checks | `/site`, `orbcraft-site` (`size`, `vercel`, `precompress`, `serve`, `smoke --baseline`, `check`) | `site.config.mjs` |
 
 ## Starting a new world atlas from this repository
 
