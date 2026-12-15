@@ -9,9 +9,10 @@ First version: 2026-12-11.
   - 69 gazetteer places have one line each. Most can grow into entries from the region files.
   - Many contradictions between vault files are listed under "open questions" on each entry; they are not
     resolved. The worst: which side the Quiet Lands lie on, and the date of the Awakening.
-  - Map: sub-areas (Frozen Marches, Ironwood Forests, Saltmarsh Deltas, Eastern Plains and others) and rivers
-    (Goldwater, Silverfish) as illustrative records (orbcraft.records/v1). Only 20 places have map points; the
-    others have no position hint.
+  - Map: sub-areas (Frozen Marches, Ironwood Forests, Saltmarsh Deltas, Eastern Plains) are placed points. Their
+    outlines and the rivers (Goldwater, Silverfish) are not drawn: the vault gives one point or a relative part
+    ("southern", "northernmost") at most, so a course or an outline would be invented (checked 2026-12-15). Only 20
+    places have map points; the others have no position hint.
   - The Chinese text was drafted by the writing agents and has had no native review.
 - **Grayshore**
   - The source is small (about 1,200 words), and everything in it is covered. More content needs the setting to
