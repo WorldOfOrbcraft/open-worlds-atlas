@@ -109,3 +109,24 @@ Still open (site, not library):
 - Nature/placement/verification search facets (`searchFacetsOf` needs the search page to load facet tables; deferred
   again, medium).
 - Valdris' rivers and sub-regions (content).
+
+## After the 0.26.0 upgrade (2026-12-15)
+
+Met and adopted:
+
+- **Search facets** (deferred twice) → 0.26 `searchFacetsOf` with `natureFacet`, `placementFacet` and `fieldFacet`
+  (`open` from the entries' open questions, `world`), joined by `mergeSearchFacets` into `data/facets.json`; the page
+  reads it with `parseSearchFacets` and filters with `facetFilter`, `facetCounts` and `FacetFilter`.
+- **Year word order** → calendar `yearFormat` (`{zh: '{year} {era}'}` where the era is the same Latin abbreviation in
+  both languages); the timeline writes years with `TimeText`.
+- **Ports** → `serveSite` avoids unsafe and reserved ports; the site had no helper of its own to delete.
+
+Not done, and why:
+
+- `EraList`: neither world's sources name ages; an ordinal calendar would be invented (fabrication).
+- Valdris' rivers and sub-area outlines as records: the sources give the Silverfish only where it meets the sea
+  (Saltmarsh Deltas) and the Goldwater only as the valley's river through Goldwater Crossing (not placed); the Ironwood
+  Forests and the Frozen Marches only as "southern" and "northernmost" parts of the Reaches. Drawing a course or an
+  outline would invent it (fabrication); the sub-areas stay as placed points.
+
+New needs: none.

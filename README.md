@@ -70,8 +70,9 @@ bun run maps         # redraw worlds/*/map/regions.json (Grayshore needs .source
 | Sphere and plane projections | `createProjection`, `panCamera`, `zoomCamera`, `planeFrameProjection` | map |
 | Graticule that follows the view, scale bar | `/guides` `viewGraticule` with `/view` `viewExtent`, `scaleBar`, `planeScaleBar` | map |
 | How a place was placed, open questions, citation places, claim natures | `/react/model` `PlacementBadge`, `VerificationMark`, `LocatorCite`; `claimNatureLabel` with the site's `relabel.claimNatures` | entry page |
-| Years on the worlds' own calendars | `/time` `fictionalTimeSystem` (`grouping: false`) and `formatTime` | timeline |
+| Years on the worlds' own calendars | `/time` `fictionalTimeSystem` (`grouping: false`, `yearFormat` for a Latin era in Chinese) and `/react/model` `TimeText` | timeline |
 | Search in both languages without an index | `createScanSearch`, `searchDocumentsOf` | search page |
+| Search filters: claim nature, placement, open questions, world | `/content/search-facets` `searchFacetsOf` with `natureFacet`, `placementFacet`, `fieldFacet`, `mergeSearchFacets` (build, `data/facets.json`); `parseSearchFacets`, `facetFilter`, `facetCounts` and `/react/content` `FacetFilter` (page) | build, search page |
 | Bundling | `/bundler` `splitModules`, `copySharedChunks`, `firstScreenGuard` | `vite.config.ts` |
 | First-screen size report (no limit), vercel.json, precompression, local serving, smoke test with fixed-view baselines, .vercelignore and licensing checks | `/site`, `orbcraft-site` (`size`, `vercel`, `precompress`, `serve`, `smoke --baseline`, `check`) | `site.config.mjs` |
 

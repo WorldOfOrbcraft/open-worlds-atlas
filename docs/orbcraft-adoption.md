@@ -135,3 +135,22 @@ before acting on it. Interaction timings (pan/zoom frame cost) were not measured
 
 Fixed views after the change (against the 0.24 build): map pages 0.03–0.18 % of pixels differ (region names a few
 pixels off), all other views identical.
+
+## 0.26.0 (from 0.25.0; 2026-12-15)
+
+### Behaviour changes, checked
+
+| Change | Effect here |
+| --- | --- |
+| `serveSite` on port 0 skips unsafe and Windows-reserved ports | the smoke server can no longer be handed 6669 (the last round's failure); no switch. |
+| `projectionReady`, `mountMapView` `inputTime`, `Element` gestures, source short names, graticule `rim` | not used here; fixed views identical (16 of 16, 0.00 %). |
+
+### Adopted
+
+| Capability | Replaces / adds |
+| --- | --- |
+| `searchFacetsOf` + `fieldFacet` + `mergeSearchFacets`, `parseSearchFacets`, `facetFilter`, `facetCounts`, `FacetFilter` | search filters by claim nature, placement, open questions and world (new); `data/facets.json` |
+| Calendar `yearFormat` | Valdris' Chinese years read 「1000 AS」 again (0.25 had 「AS 1000 年」) |
+| `TimeText` | the timeline's bare `formatTime` call |
+
+Not adopted: `EraList` (neither world's sources name ages, so there is no ordinal calendar).
