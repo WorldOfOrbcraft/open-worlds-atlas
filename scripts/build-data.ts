@@ -8,12 +8,12 @@
 //   bun scripts/build-data.ts --dry      checks only
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import {
-  auditContentPack, buildRegionTopology, checkRegionTopology, contentPackManifest, CONTENT_PACK_FORMAT,
+  auditContentPack, buildRegionTopology, coreProfile, createRegistry, checkRegionTopology, contentPackManifest, CONTENT_PACK_FORMAT,
   encodeRecords, encodeRegionTopology, outlineContentPack, rankRegionTopology, refineRegionLayer,
   serializeContentPack, splitContentPack, topologyStats, validateContentPack,
-  type Claim, type ContentEntity, type ContentEvent, type ContentPack, type ContentRelation, type Region, type RegionLayer, type SourceRecord,
+  type Claim, type ContentEntity, type ContentProfile, type ContentEvent, type ContentPack, type ContentRelation, type Region, type RegionLayer, type SourceRecord,
 } from '@dajiaohuang/orbcraft/content'
-import { modelProblems, modelRules } from '@dajiaohuang/orbcraft/content/model'
+import { modelProfile } from '@dajiaohuang/orbcraft/content/model'
 import {
   ENTITY_TYPE, WORLD_IDS, refOf, type DraftEntry, type DraftEvent, type DraftFile, type DraftPlace, type DraftRoute,
   type PlacedPoint, type SiteIndex, type WorldSpec,
@@ -21,6 +21,16 @@ import {
 import { sourceFor } from '../src/data/sources'
 
 const root = new URL('../', import.meta.url)
+// The core and model profiles, open (the site's other types and attributes need no declaration), plus the two
+// types that relations check: a faction is a group and a character a person.
+const siteProfile: ContentProfile = {
+  id: 'open-worlds', label: { en: 'Open Worlds Atlas', zh: '开放世界图集' },
+  entityTypes: [
+    { id: 'faction', label: { en: 'Faction', zh: '派系' }, extends: 'group' },
+    { id: 'character', label: { en: 'Character', zh: '人物' }, extends: 'person' },
+  ],
+}
+const REGISTRY = createRegistry([coreProfile, modelProfile, siteProfile], { open: true })
 const dry = process.argv.includes('--dry')
 const out = new URL('public/data/', root)
 const generatedAt = '2026-12-11T00:00:00Z' // fixed, so that builds of the same inputs give the same bytes
@@ -185,11 +195,11 @@ for (const id of WORLD_IDS) {
     frames: [spec.frame], sources, claims, entities, relations, events: contentEvents,
     ...(layers.length ? { regionLayers: layers } : {}),
   }
-  // Claim locators and placements are checked by Orbcraft's model (./content/model: modelProblems, modelRules) as
-  // well as the core validation; the core vocabulary itself stays open (site attributes are not declared per type).
-  const problems = [...validateContentPack(pack), ...modelProblems(pack)]
+  // The core validation and Orbcraft's model (claim locators, placements) in one registry; open, so the site's own
+  // entity types and attributes need no declaration.
+  const problems = validateContentPack(pack, { registry: REGISTRY })
   if (problems.length) { console.error(`${id}: pack problems`, problems.slice(0, 10)); failed = true }
-  const audit = auditContentPack(pack, { rules: modelRules })
+  const audit = auditContentPack(pack, { registry: REGISTRY })
   const serious = audit.issues.filter(i => i.severity === 'error')
   console.log(`${id}: ${entities.length} entities, ${contentEvents.length} events, ${claims.length} claims, audit ${audit.issues.length} notes (${serious.length} errors)`)
   if (serious.length) { console.error(serious.slice(0, 10)); failed = true }
