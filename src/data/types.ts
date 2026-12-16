@@ -136,6 +136,7 @@ export const ENTRY_KINDS: Record<string, LocalizedText> = {
   landmark: { en: 'Landmarks', zh: '地标' },
   ruin: { en: 'Ruins', zh: '遗迹' },
   place: { en: 'Places', zh: '地点' },
+  route: { en: 'Routes', zh: '路线' },
   polity: { en: 'Polities', zh: '政体' },
   faction: { en: 'Factions', zh: '派系' },
   institution: { en: 'Institutions', zh: '机构' },
@@ -155,7 +156,7 @@ export const ENTRY_KINDS: Record<string, LocalizedText> = {
 /** Orbcraft entity type of each editorial kind (core and setting profiles). */
 export const ENTITY_TYPE: Record<string, string> = {
   overview: 'continent', region: 'region', settlement: 'settlement', landmark: 'landmark', ruin: 'landmark',
-  place: 'place', polity: 'polity', faction: 'faction', institution: 'organization', person: 'character',
+  place: 'place', route: 'place', polity: 'polity', faction: 'faction', institution: 'organization', person: 'character',
   people: 'people', age: 'event-topic', era: 'event-topic', lore: 'concept', concept: 'concept', magic: 'concept',
   technology: 'concept', economy: 'concept', society: 'concept', language: 'concept',
 }

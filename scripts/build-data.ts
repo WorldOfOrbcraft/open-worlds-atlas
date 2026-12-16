@@ -74,6 +74,8 @@ for (const id of WORLD_IDS) {
 
   const seen = new Set<string>()
   const entities: ContentEntity[] = []
+  const mappedRoutes = routes.filter(r => r.stops.length >= 2 && r.stops.every(stop => placed[stop]))
+  const mappedRouteIds = new Set(mappedRoutes.map(r => r.id))
   const regionIds = new Set<string>()
   const layerSource = spec.map.regions ? read<any>(dir + spec.map.regions) : null
   for (const f of layerSource?.features ?? []) regionIds.add(f.properties.id)
@@ -89,6 +91,7 @@ for (const id of WORLD_IDS) {
       claims: claimIds,
       attributes: {
         kind: e.type,
+        ...(mappedRouteIds.has(e.id) ? { mappedRoute: true } : {}),
         sources: e.sources.map(s => s.file),
         ...(e.related?.length ? { related: e.related.map(r => refOf(id, r)) } : {}),
         ...(e.pending?.length ? { pending: e.pending.join('\n') } : {}),
@@ -167,11 +170,10 @@ for (const id of WORLD_IDS) {
   }
 
   // Lines and points that are not a partition: routes between placed stops, as records.
-  const lineRecords = routes.flatMap(r => {
-    const pts = r.stops.map(s => placed[s]?.at).filter((p): p is [number, number] => !!p)
-    if (pts.length < 2) return []
-    return [{ id: r.id, kind: 'route', name: r.name, note: r.note, geometry: { type: 'LineString' as const, coordinates: pts } }]
-  })
+  const lineRecords = mappedRoutes.map(r => ({
+    id: r.id, kind: 'route', name: r.name, note: r.note,
+    geometry: { type: 'LineString' as const, coordinates: r.stops.map(stop => placed[stop].at) },
+  }))
   if (lineRecords.length) {
     const bytes = encodeRecords(lineRecords, { digits: spec.frame.shape === 'plane' ? 0 : 5 })
     featuresFile = `data/${id}/features.bin`
