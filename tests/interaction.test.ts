@@ -87,6 +87,17 @@ test('a tap picks what is under it, and a drag does not', async () => {
   expect((await page.textContent('.map-card .oc-map-card-title'))!.length).toBeGreaterThan(0)
 }, 20000)
 
+test('the Valdris map search opens a waterway and a route', async () => {
+  await page.goto(`${origin}/valdris/map`, { waitUntil: 'networkidle' })
+  const search = page.locator('.map-search input')
+  await search.fill('金水河')
+  await page.getByRole('button', { name: '金水河', exact: true }).click()
+  expect(await page.textContent('.map-card .oc-map-card-title')).toBe('金水河')
+  await search.fill('Great Circuit')
+  await page.getByRole('button', { name: '大循环线', exact: true }).click()
+  expect(await page.textContent('.map-card .oc-map-card-title')).toBe('大循环线')
+})
+
 test('search finds a Chinese name across worlds', async () => {
   await page.goto(`${origin}/`, { waitUntil: 'networkidle' })
   await page.fill('.oc-shell-search input', '灯塔')

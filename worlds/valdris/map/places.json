@@ -47,6 +47,31 @@
   "nature": "illustrative",
   "note": "Farming village in the Whispering Valley."
  },
+ "silent-sentinel": {
+  "at": [432000, 545000],
+  "nature": "illustrative",
+  "note": "Overlooks Millbrook (The Heartlands, Millbrook)."
+ },
+ "goldwater-crossing": {
+  "at": [345000, 415000],
+  "nature": "illustrative",
+  "note": "Road–river crossing in the Whispering Valley (The Heartlands, Goldwater Crossing)."
+ },
+ "goldwater-river": {
+  "at": [363000, 429000],
+  "nature": "illustrative",
+  "note": "Label near Goldwater Crossing; the point does not trace the river (The Heartlands, Goldwater Crossing)."
+ },
+ "singing-channels": {
+  "at": [381000, 406000],
+  "nature": "illustrative",
+  "note": "Representative point in the valley for the irrigation network fed by the Goldwater (The Heartlands, Waterways and Resources)."
+ },
+ "silverfish-river": {
+  "at": [105000, 415000],
+  "nature": "illustrative",
+  "note": "Label beside the mouth at Tidecrest (Cerulean Coast, Tidecrest)."
+ },
  "thymeris-the-golden": {
   "at": [
    470000,

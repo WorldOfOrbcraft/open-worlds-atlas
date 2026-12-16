@@ -907,8 +907,10 @@
         "en": "The river builds saltmarsh deltas at the coast. Fish use the shallows as nurseries, while small vessels find shelter there. Tidecrest handles trade from the inland river corridor and controls access to the marshes.",
         "zh": "河流在海岸形成盐沼三角洲。鱼类在浅水区育幼，小型船只也可在此避风。潮冠镇承接内陆水路贸易，并控制进入沼泽的通道。"
       },
+      "region": "cerulean-coast",
       "related": [
-        "cerulean-coast"
+        "tidecrest",
+        "saltmarsh-deltas"
       ],
       "sources": [
         {
@@ -921,6 +923,12 @@
           "zh": "盐沼三角洲位于大断崖以南，可为小型船只提供庇护。",
           "file": "valdris/Regions/Cerulean Coast.md",
           "section": "Overview > Physical Coastline > The Saltmarsh Deltas"
+        },
+        {
+          "en": "Tidecrest stands where the Silverfish reaches the sea and controls access to the marshes.",
+          "zh": "潮冠镇坐落于银鱼河入海处，控制通往沼泽的通道。",
+          "file": "valdris/Regions/Cerulean Coast.md",
+          "section": "Tidecrest"
         }
       ]
     }

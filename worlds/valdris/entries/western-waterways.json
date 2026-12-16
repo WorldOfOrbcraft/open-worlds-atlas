@@ -1,0 +1,72 @@
+{
+  "world": "valdris",
+  "entries": [
+    {
+      "id": "goldwater-river",
+      "type": "place",
+      "name": { "en": "Goldwater River", "zh": "金水河" },
+      "summary": { "en": "Valley streams feed the Goldwater, which supplies the Singing Channels and carries trade through the Heartlands.", "zh": "谷地溪流汇入金水河。金水河为歌唱水渠供水，也是心脏地带的贸易水道。" },
+      "body": { "en": "Streams from the Whispering Valley feed its principal river. The Heartlands account describes three uses for the Goldwater: cargo navigation, power for mills and workshops, and irrigation through the Singing Channels. Goldwater Crossing marks the meeting of the river and the old Architect road network. The sources identify those connections but do not trace a channel or delimit a drainage basin.", "zh": "低语谷的溪流汇入这条主河。《心脏地带》记载了金水河的三项用途：运送货物、为磨坊与工坊提供动力，以及经歌唱水渠灌溉农田。金水渡口位于河流与古代建造者路网的交会处。资料记下了这些联系，但没有给出河道走向或分水岭。" },
+      "region": "whispering-valley",
+      "related": ["singing-channels", "goldwater-crossing", "thymeris-the-golden"],
+      "sources": [{ "file": "valdris/World Map.md", "section": "The Whispering Valley" }, { "file": "valdris/Regions/The Heartlands.md", "section": "The Goldwater River" }],
+      "claims": [
+        { "en": "Streams in the Whispering Valley drain into the Goldwater.", "zh": "低语谷内的溪流汇入金水河。", "file": "valdris/World Map.md", "section": "The Whispering Valley" },
+        { "en": "The Goldwater supplies the Singing Channels and powers mills and workshops.", "zh": "金水河为歌唱水渠供水，并为磨坊和工坊提供动力。", "file": "valdris/Regions/The Heartlands.md", "section": "The Goldwater River" },
+        { "en": "Reports of glowing water are especially associated with Thymeris.", "zh": "河水发出金光的记载尤其集中在泰梅里斯附近。", "file": "valdris/Regions/The Heartlands.md", "section": "The Goldwater River" }
+      ]
+    },
+    {
+      "id": "goldwater-crossing",
+      "type": "settlement",
+      "name": { "en": "Goldwater Crossing", "zh": "金水渡口" },
+      "summary": { "en": "The old Architect road network meets the Goldwater at this Heartlands gateway.", "zh": "古代建造者路网在这座心脏地带的门户与金水河交会。" },
+      "body": { "en": "The crossing sits at the junction of the river and the old road system. Its customs houses oversee the valley's main trade passage. The regional account identifies it as the principal entry for visitors to the Heartlands, without specifying an approach direction or identifying it as a stop on the Great Circuit.", "zh": "渡口建在河流与古路网的交会处，当地海关管理山谷的主要贸易通道。《心脏地带》称这里为访客进入该地区的主要门户，但没有交代从哪个方向进入，也没有把渡口列作大循环线的停靠点。" },
+      "region": "whispering-valley",
+      "related": ["goldwater-river"],
+      "sources": [{ "file": "valdris/Regions/The Heartlands.md", "section": "Goldwater Crossing" }],
+      "claims": [
+        { "en": "The settlement stands where the Architect road system intersects the Goldwater.", "zh": "聚落位于建造者路网与金水河的交会处。", "file": "valdris/Regions/The Heartlands.md", "section": "Goldwater Crossing" },
+        { "en": "The town controls a major trade passage through the valley.", "zh": "镇上控制着穿过山谷的主要贸易通道。", "file": "valdris/Regions/The Heartlands.md", "section": "Goldwater Crossing" }
+      ]
+    },
+    {
+      "id": "singing-channels",
+      "type": "landmark",
+      "name": { "en": "Singing Channels", "zh": "歌唱水渠" },
+      "summary": { "en": "An ancient irrigation network supplied by the Goldwater River.", "zh": "由金水河供水的古代灌溉水网。" },
+      "body": { "en": "The Heartlands account describes the channels both as an irrigation system and as part of the region's Architect infrastructure. They receive water from the Goldwater and produce audible tones. The same account associates them with changes in water flow, but provides no surveyed channel network.", "zh": "《心脏地带》把这套水渠同时列作灌溉系统和当地的建造者设施。水渠引入金水河的水，还会发出可听见的音调。文献提到它们与水流变化有关，但没有提供实测渠网。" },
+      "region": "whispering-valley",
+      "related": ["goldwater-river"],
+      "sources": [{ "file": "valdris/Regions/The Heartlands.md", "section": "Waterways and Resources" }],
+      "claims": [
+        { "en": "The Goldwater supplies this irrigation network.", "zh": "金水河向这套灌溉水网供水。", "file": "valdris/Regions/The Heartlands.md", "section": "The Goldwater River" },
+        { "en": "The ancient channels produce musical tones.", "zh": "这些古代水渠会发出乐音。", "file": "valdris/Regions/The Heartlands.md", "section": "Architect Influence" }
+      ]
+    },
+    {
+      "id": "great-circuit",
+      "type": "route",
+      "name": { "en": "The Great Circuit", "zh": "大循环线" },
+      "summary": { "en": "The World Map's five-region trade loop, from Grimhaven via Millbrook, Harmony, Stonehaven and Ironhold and back.", "zh": "《世界地图》记载的五区商路，从格里姆黑文出发，经磨坊溪镇、和鸣镇、石港、铁堡后折返。" },
+      "body": { "en": "The World Map puts Grimhaven on the Cerulean Coast, Millbrook in the Whispering Valley, Harmony in the Singing Hills, Stonehaven in the Quiet Lands and Ironhold in the Northern Reaches. It lists those stops in that order and closes the loop at Grimhaven. The atlas connects the stops schematically. The trade handbook instead describes a three-center loop under its own route heading, so its stops are kept with that account.", "zh": "《世界地图》把格里姆黑文列在蔚蓝海岸、磨坊溪镇列在低语谷、和鸣镇列在歌唱丘陵、石港列在静土、铁堡列在北境。商路按这个顺序行经各站，最后回到格里姆黑文。本站以示意线连接各站。商贸手册在另一条路线的标题下记述了三处贸易中心之间的环线，其站点按该记载单列。" },
+      "related": ["grimhaven", "millbrook", "harmony", "stonehaven", "ironhold", "golden-circuit"],
+      "sources": [{ "file": "valdris/World Map.md", "section": "The Great Circuit" }],
+      "claims": [
+        { "en": "The World Map lists five named settlements in a closed interregional itinerary.", "zh": "《世界地图》为这条跨区环线列出五座具名聚落。", "file": "valdris/World Map.md", "section": "The Great Circuit" }
+      ]
+    },
+    {
+      "id": "golden-circuit",
+      "type": "route",
+      "name": { "en": "The Golden Circuit", "zh": "黄金环线" },
+      "summary": { "en": "The trade handbook's loop between Grimhaven, Thymeris Trading Post and Heartland Capital.", "zh": "商贸手册记下的格里姆黑文、泰梅里斯贸易站与心脏地带首府之间的环线。" },
+      "body": { "en": "The route description starts at Grimhaven, goes to Thymeris Trading Post and Heartland Capital, then returns to Grimhaven. The source names the latter two stops in that itinerary without furnishing positions that can be plotted independently, so the atlas links this record to its confirmed port and keeps the other stop names in the itinerary.", "zh": "路线从格里姆黑文出发，依次到达泰梅里斯贸易站和心脏地带首府，再返回格里姆黑文。资料在行程中列出了后两站的名称，却没有给出可单独落图的位置，因此本站把条目与可定位的港口相连，其余站名保留在行程文字中。" },
+      "related": ["grimhaven", "great-circuit"],
+      "sources": [{ "file": "valdris/Economics & Trade/Trade Routes & Networks.md", "section": "The Golden Circuit" }],
+      "claims": [
+        { "en": "The trade handbook describes a closed loop through Grimhaven, Thymeris Trading Post and Heartland Capital.", "zh": "商贸手册将格里姆黑文、泰梅里斯贸易站与心脏地带首府列为一条环线的三站。", "file": "valdris/Economics & Trade/Trade Routes & Networks.md", "section": "The Golden Circuit" }
+      ]
+    }
+  ]
+}

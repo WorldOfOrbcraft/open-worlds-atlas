@@ -55,6 +55,8 @@ export default function EntryPage({ index, world, id }: { index: SiteIndex, worl
         {regionEntity && <><T en="Region" zh="所在地区" />: <Link to={{ page: 'entry', world, id: idOfRef(regionEntity.ref) }}>{localized(regionEntity.name, lang)}</Link> </>}
         {(placed || (info.map.kind !== 'none' && region === undefined && kind === 'region')) &&
           <Link to={{ page: 'map', world, focus: id }} className="button"><T en="Show on the map" zh="在地图上查看" /></Link>}
+        {e.attributes?.mappedRoute === true &&
+          <Link to={{ page: 'map', world, focus: id }} className="button"><T en="Show route on the map" zh="在地图上查看路线" /></Link>}
         {placed && placement && <PlacementBadge placement={placement} language={lang} registry={SITE_WORDS} className="tag" />}
       </p>
       {placement?.note && <p className="note"><T en="Placed on the map" zh="地图上的位置" />: <span lang="en">{localized(placement.note, 'en')}</span></p>}

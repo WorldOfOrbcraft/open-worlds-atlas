@@ -11,7 +11,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { visiblePointProjector } from '@dajiaohuang/orbcraft'
 import { decodeRecords, decodeRegionTopology, localized, type ContentEntity, type Region, type RegionTopology, type DetailLevels } from '@dajiaohuang/orbcraft/content'
 import { createRegionPainter, drawScaleBar, featurePaths, type MapKeepOut, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
-import { pickFirst, pointPicker, regionPicker, screenLines, type Picker } from '@dajiaohuang/orbcraft/overlays/pick'
+import { linePicker, pickFirst, pointPicker, regionPicker, screenLines, type Picker, type ScreenLine } from '@dajiaohuang/orbcraft/overlays/pick'
 import { scaleBar, viewGraticule } from '@dajiaohuang/orbcraft/guides'
 import { createMapLabels, drawMapLabel, POINTS_FIRST } from '@dajiaohuang/orbcraft/labels'
 import { fitPlaneCamera, fitPlaneZoom, planeScaleBar, viewExtent, type PlaneCameraFrame } from '@dajiaohuang/orbcraft/view'
@@ -29,8 +29,9 @@ import { useOutline } from '../app/pages/WorldPage'
 interface MapData { topology: RegionTopology, detail?: DetailLevels, painter: RegionPainter, routes: { id: string, name: { en: string, zh?: string }, geometry: GeoJSON.LineString }[] }
 interface Point { ref: string, name: { en: string, zh?: string }, at: [number, number], kind: string }
 interface ShownPoint { pt: Point, x: number, y: number }
+interface ShownRoute extends ScreenLine { id: string }
 // What a frame drew, for picking until the next one.
-interface Drawn { projection: GeoProjection, shown: ShownPoint[] }
+interface Drawn { projection: GeoProjection, shown: ShownPoint[], routes: ShownRoute[] }
 
 const POINT_FONT = THEME.label.place.font, GRATICULE_FONT = THEME.graticule.label.font, REGION_FONT = THEME.label.region.font
 // `map-drawn` marks the first frame with the map on it, for orbcraft-phone-perf and the smoke test.
@@ -46,6 +47,7 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
   const [data, setData] = useState<MapData | null>(null)
   const [selected, setSelected] = useState<string | null>(focus ?? null)
   const [hover, setHover] = useState<string | null>(null)
+  const [query, setQuery] = useState('')
   const canvas = useRef<HTMLCanvasElement>(null)
   const sphere = info.map.kind === 'sphere'
   const view = useRef<ReturnType<typeof mountCameraView> | null>(null)
@@ -92,9 +94,10 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
     const pickAt = (pixel: [number, number]): string | null => {
       const d = drawn.current, painter = now.current.data?.painter
       if (!d || !painter) return null
-      const pickers: Picker<ShownPoint | Region>[] = [pointPicker(d.shown), regionPicker(painter, d.projection)]
-      const hit = pickFirst<ShownPoint | Region>(pickers, pixel, 9)
-      return !hit ? null : hit.kind === 'point' ? idOfRef((hit.item as ShownPoint).pt.ref) : (hit.item as Region).id
+      const pickers: Picker<ShownPoint | ShownRoute | Region>[] = [pointPicker(d.shown), linePicker(d.routes), regionPicker(painter, d.projection)]
+      const hit = pickFirst(pickers, pixel, 9)
+      if (!hit) return null
+      return 'pt' in hit.item ? idOfRef(hit.item.pt.ref) : hit.item.id
     }
     const v = mountCameraView(el, {
       model: plane ? planeCameras(plane) : mapCameras(info.map.projection ?? 'orthographic'),
@@ -110,15 +113,20 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
   }, [world])
   useEffect(() => view.current?.invalidate(), [data, selected, hover, lang, points])
 
-  // Centre a focused place once the map and outline are there.
-  useEffect(() => {
+  function centerFeature(id: string) {
     const c = view.current?.controller
-    if (!focus || !c || !outline) return
-    const at = entities.get(refOf(world, focus))?.places?.[0]?.position as [number, number] | undefined
+    const el = canvas.current
+    if (!c || !el || el.clientWidth <= 48 || el.clientHeight <= 48) return
+    const point = points.find(p => p.ref === refOf(world, id))
+    const route = data?.routes.find(r => r.id === id)
+    const segment = route?.geometry.coordinates
+    const at = point?.at ?? (segment && [(segment[0][0] + segment[1][0]) / 2, (segment[0][1] + segment[1][1]) / 2])
     if (!at) return
-    const zoom = sphere ? Math.max(c.camera.zoom, (info.map.camera?.zoom ?? 8) + 1) : c.camera.zoom
-    c.jumpTo({ ...c.camera, longitude: at[0], latitude: at[1], zoom })
-  }, [focus, outline, world])
+    const overview = sphere ? (info.map.camera?.zoom ?? 8) : fitPlaneZoom(
+      { extent: info.frame.extent as [number, number, number, number] }, { width: el.clientWidth, height: el.clientHeight }, 24)
+    c.jumpTo({ ...c.camera, longitude: at[0], latitude: at[1], zoom: Math.max(c.camera.zoom, overview + 1.5) })
+  }
+  useEffect(() => { if (focus) centerFeature(focus) }, [focus, points, data, controller])
 
   function draw(el: HTMLCanvasElement, frame: CameraViewFrame, { data, selected, hover, lang, points }: typeof now.current): Drawn | null {
     const { projection, camera, pixelRatio: dpr } = frame
@@ -151,12 +159,13 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
     })
     ctx.font = GRATICULE_FONT
     labels.graticule(lines, projection, { measure: t => [ctx.measureText(t).width + 2, 12], extent: [[0, 0], [w, h]], font: GRATICULE_FONT })
-    const overviewZoom = sphere ? (info.map.camera?.zoom ?? 8) : fitPlaneZoom({ extent: info.frame.extent as [number, number, number, number] }, { width: w, height: h }, 24)
+    const overviewZoom = sphere ? (info.map.camera?.zoom ?? 8) : fitPlaneZoom({ extent: info.frame.extent as [number, number, number, number] }, { width: w, height: h }, Math.min(24, Math.min(w, h) / 4))
     const local = camera.zoom >= overviewZoom + 1
+    const routes = data.routes.map(route => ({ id: route.id, lines: screenLines(projection, route.geometry) }))
     if (local) {
       ctx.font = POINT_FONT
-      for (const route of data.routes) {
-        const run = screenLines(projection, route.geometry).sort((a, b) => b.length - a.length)[0]
+      for (const [i, route] of data.routes.entries()) {
+        const run = [...routes[i].lines].sort((a, b) => b.length - a.length)[0]
         if (!run) continue
         const text = localized(route.name, lang)
         labels.line(run, ctx.measureText(text).width + 6, 14, text, { id: route.id, font: POINT_FONT, side: 'above' })
@@ -185,8 +194,11 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
     // Routes.
     if (data.routes.length) {
       const road = THEME.line.road
-      ctx.setLineDash(road.dash ?? []); ctx.strokeStyle = road.stroke; ctx.lineWidth = road.width
-      for (const r of data.routes) ctx.stroke(path(r.geometry))
+      ctx.setLineDash(road.dash ?? []); ctx.strokeStyle = road.stroke
+      for (const r of data.routes) {
+        ctx.lineWidth = road.width + (r.id === selected || r.id === hover ? 2 : 0)
+        ctx.stroke(path(r.geometry))
+      }
       ctx.setLineDash([])
     }
     // Points.
@@ -199,7 +211,7 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
     // Labels, centred on the places the layout chose (a region name at the scale of the fallback it took).
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
     for (const label of placed) {
-      const kind = label.request.data!.kind
+      const kind = label.request.data?.kind ?? label.request.kind
       if (kind === 'region') drawMapLabel(ctx, label, { fill: THEME.label.region.fill })
       else if (kind === 'graticule') drawMapLabel(ctx, label, { fill: THEME.graticule.label.fill })
       else drawMapLabel(ctx, label, THEME.label.place)
@@ -213,15 +225,24 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
       : (() => { const b = planeScaleBar({ extent: info.frame.extent as [number, number, number, number] }, camera.zoom, { metresPerUnit: 1, maxPixels: 120 }); return { metres: b.length, pixels: b.pixels, metresPerPixel: b.length / b.pixels, isotropic: true } })()
     if (bar) drawScaleBar(ctx, bar, { x: w - 20 - bar.pixels, y: h - 14, theme: THEME })
     markDrawn()
-    return { projection, shown }
+    return { projection, shown, routes }
   }
 
   const selectedEntity = selected ? entities.get(refOf(world, selected)) : undefined
   const selectedRegion = selected && data ? data.topology.layers[0].regions.find(r => r.id === selected) : undefined
+  const needle = query.trim().toLocaleLowerCase()
+  const matches = needle && world === 'valdris' ? [...points.map(p => ({ id: idOfRef(p.ref), name: p.name })), ...(data?.routes ?? [])]
+    .filter(p => [p.name.en, p.name.zh].some(name => name?.toLocaleLowerCase().includes(needle))).slice(0, 8) : []
 
   return (
     <section className="map-page">
       <p className="crumbs"><Link to={{ page: 'world', world }}>{localized(info.title, lang)}</Link> · <T en="Map" zh="地图" /></p>
+      {world === 'valdris' && <div className="map-search">
+        <label><T en="Find on the map" zh="地图内搜索" /> <input type="search" value={query} onChange={event => setQuery(event.target.value)} /></label>
+        {needle && (matches.length ? <ul>{matches.map(item => <li key={item.id}>
+          <button onClick={() => { setSelected(item.id); centerFeature(item.id); setQuery('') }}>{localized(item.name, lang)}</button>
+        </li>)}</ul> : <p role="status"><T en="No mapped matches" zh="没有匹配的地图要素" /></p>)}
+      </div>}
       <div className="map-wrap">
         <canvas ref={canvas} className="map" role="img" aria-label={`${localized(info.title, lang)} map`} />
         {!data && info.files.regions && <StateMessage kind="loading" language={lang} className="map-status" />}
