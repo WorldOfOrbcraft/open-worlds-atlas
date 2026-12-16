@@ -11,7 +11,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { visiblePointProjector } from '@dajiaohuang/orbcraft'
 import { decodeRecords, decodeRegionTopology, localized, type ContentEntity, type Region, type RegionTopology, type DetailLevels } from '@dajiaohuang/orbcraft/content'
 import { createRegionPainter, drawScaleBar, featurePaths, type MapKeepOut, type RegionPainter } from '@dajiaohuang/orbcraft/overlays'
-import { pickFirst, pointPicker, regionPicker, type Picker } from '@dajiaohuang/orbcraft/overlays/pick'
+import { pickFirst, pointPicker, regionPicker, screenLines, type Picker } from '@dajiaohuang/orbcraft/overlays/pick'
 import { scaleBar, viewGraticule } from '@dajiaohuang/orbcraft/guides'
 import { createMapLabels, drawMapLabel, POINTS_FIRST } from '@dajiaohuang/orbcraft/labels'
 import { fitPlaneCamera, fitPlaneZoom, planeScaleBar, viewExtent, type PlaneCameraFrame } from '@dajiaohuang/orbcraft/view'
@@ -151,6 +151,17 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
     })
     ctx.font = GRATICULE_FONT
     labels.graticule(lines, projection, { measure: t => [ctx.measureText(t).width + 2, 12], extent: [[0, 0], [w, h]], font: GRATICULE_FONT })
+    const overviewZoom = sphere ? (info.map.camera?.zoom ?? 8) : fitPlaneZoom({ extent: info.frame.extent as [number, number, number, number] }, { width: w, height: h }, 24)
+    const local = camera.zoom >= overviewZoom + 1
+    if (local) {
+      ctx.font = POINT_FONT
+      for (const route of data.routes) {
+        const run = screenLines(projection, route.geometry).sort((a, b) => b.length - a.length)[0]
+        if (!run) continue
+        const text = localized(route.name, lang)
+        labels.line(run, ctx.measureText(text).width + 6, 14, text, { id: route.id, font: POINT_FONT, side: 'above' })
+      }
+    }
     const controls: MapKeepOut = [w - 48, 0, w, 90]
 
     const regions = data.topology.layers[0].regions
@@ -164,7 +175,7 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
       label: r => localized(r.name, lang), labelMinSize: 46,
       ...labels.regions(data.painter, { font: REGION_FONT, minSize: 46 }),
     })
-    const placed = labels.layout({ width: w, height: h, gap: 4, padding: 2, order: POINTS_FIRST, keepOut: [controls] })
+    const placed = labels.layout({ width: w, height: h, gap: 4, padding: 2, order: local ? ['point', 'line', 'region', 'graticule'] : POINTS_FIRST, keepOut: [controls] })
     const path = featurePaths(projection)
     // Graticule lines on a sphere.
     if (lines.length) {

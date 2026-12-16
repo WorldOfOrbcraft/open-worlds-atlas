@@ -165,7 +165,9 @@
       },
       "related": [
         "grimhaven",
-        "continent-of-valdris"
+        "continent-of-valdris",
+        "grand-cliffs",
+        "silverfish-river"
       ],
       "sources": [
         {
@@ -856,6 +858,70 @@
       "pending": [
         "Legs and size: World Map.md says the structure has hundreds of spider-like legs. Architect Ruins/Walking Gardens file gives eight legs per pyramid. Regions/The Wandering Reaches.md says hundreds of legs and a structure spanning several miles. The Gardens file gives 300-foot bases and 200-foot heights; Player Map.md gives pyramids 150 feet tall.",
         "Wandering Reaches file and World Map.md both place the Gardens in the Northern Reaches. Entry follows them; the Gardens file also places them northeast of Frostholm, which is not in the assigned sources."
+      ]
+    },
+    {
+      "id": "grand-cliffs",
+      "type": "landmark",
+      "name": {
+        "en": "Grand Cliffs",
+        "zh": "大断崖"
+      },
+      "summary": {
+        "en": "Sea caves cut into the Cerulean Coast's cliff belt, where openings in the rock face shelter harbors.",
+        "zh": "海蚀洞切入蔚蓝海岸的断崖带，崖壁断开处形成避风港湾。"
+      },
+      "body": {
+        "en": "The regional account puts the cliffs at up to 300 feet above the sea. The openings are important to coastal navigation because they offer ships sheltered access through the otherwise steep shore.",
+        "zh": "地区志记载，崖顶高出海面可达 300 英尺。陡峭的岸段间，崖口为船只提供避风的进港通道。"
+      },
+      "related": [
+        "cerulean-coast"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Regions/Cerulean Coast.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The Grand Cliffs reach up to 300 feet and have sea caves and sheltered harbor openings.",
+          "zh": "大断崖最高约 300 英尺，分布着海蚀洞及可避风的港湾缺口。",
+          "file": "valdris/Regions/Cerulean Coast.md",
+          "section": "Overview > Physical Coastline > The Grand Cliffs"
+        }
+      ]
+    },
+    {
+      "id": "silverfish-river",
+      "type": "landmark",
+      "name": {
+        "en": "Silverfish River",
+        "zh": "银鱼河"
+      },
+      "summary": {
+        "en": "The Silverfish River reaches the Cerulean Coast at Tidecrest, south of the main cliffs.",
+        "zh": "银鱼河在大断崖以南的潮冠镇汇入蔚蓝海岸近海。"
+      },
+      "body": {
+        "en": "The river builds saltmarsh deltas at the coast. Fish use the shallows as nurseries, while small vessels find shelter there. Tidecrest handles trade from the inland river corridor and controls access to the marshes.",
+        "zh": "河流在海岸形成盐沼三角洲。鱼类在浅水区育幼，小型船只也可在此避风。潮冠镇承接内陆水路贸易，并控制进入沼泽的通道。"
+      },
+      "related": [
+        "cerulean-coast"
+      ],
+      "sources": [
+        {
+          "file": "valdris/Regions/Cerulean Coast.md"
+        }
+      ],
+      "claims": [
+        {
+          "en": "The saltmarsh deltas are south of the cliffs and provide shelter for small boats.",
+          "zh": "盐沼三角洲位于大断崖以南，可为小型船只提供庇护。",
+          "file": "valdris/Regions/Cerulean Coast.md",
+          "section": "Overview > Physical Coastline > The Saltmarsh Deltas"
+        }
       ]
     }
   ],
