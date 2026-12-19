@@ -8,7 +8,7 @@ One site shell serves both, and switching between them never reloads the page.
 | **Grayshore** 灰岸 | CC0 | [filiph/grayshore](https://github.com/filiph/grayshore) | Real San Francisco Bay coastline (Natural Earth), divided into parts by this site |
 | **Valdris** 瓦尔德里斯 | CC BY-SA 4.0 | [offendingcommit/valdris](https://github.com/offendingcommit/valdris) | Illustrative plane map drawn by this site from the vault's directions |
 
-The repository also serves as a public example for [Orbcraft](https://github.com/WorldOfOrbcraft/orbcraft) 0.26.0:
+The repository also serves as a public example for [Orbcraft](https://github.com/WorldOfOrbcraft/orbcraft):
 a small site that uses the library's content packs, region topology, encodings and map drawing instead of
 writing its own, and that you can copy to start a new world atlas (see below).
 
@@ -81,7 +81,7 @@ bun run maps         # redraw worlds/*/map/regions.json (Grayshore needs .source
 1. **Check the licence first.** Find the original source and its licence text, and write `docs/licensing.md`:
    the link, the date, short quotes of the key terms, and how the site complies. If the terms forbid this kind of
    use or AI-generated derivative work, stop there.
-2. **Copy the shell.** Keep `src/`, `scripts/`, `tests/`, `vite.config.ts`, `package.json` and `vendor/`. Delete
+2. **Copy the shell.** Keep `src/`, `scripts/`, `tests/`, `vite.config.ts` and `package.json`. Delete
    the worlds you do not need. A site with a single world can keep the switcher: it simply shows one tab.
 3. **Describe the world** in `worlds/<id>/world.json`, modelled on the two here:
    - `frame`. A planet is `shape: 'sphere'` with an explicit `radiusM`, or with `radiusStatus: 'unknown'` when the
