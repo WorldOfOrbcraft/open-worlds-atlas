@@ -2,7 +2,7 @@
 // draws and a click on a placed point opens its card, an entry links back, and search finds Chinese names.
 import { afterAll, beforeAll, expect, test } from 'bun:test'
 import { existsSync, readFileSync } from 'node:fs'
-import { serveVercel, type ServedSite } from '@dajiaohuang/orbcraft/site'
+import { serveVercel, settledScreenshot, type ServedSite } from '@dajiaohuang/orbcraft/site'
 import { chromium, type Browser, type Page } from 'playwright-core'
 
 const chrome = ['C:/Program Files/Google/Chrome/Application/chrome.exe', '/usr/bin/google-chrome', '/usr/bin/chromium'].find(existsSync)
@@ -56,8 +56,12 @@ test('the Valdris map draws and a point opens its card', async () => {
 
 test('dragging pans the map and the zoom buttons zoom', async () => {
   await page.goto(`${origin}/grayshore/map`, { waitUntil: 'networkidle' })
-  await page.waitForTimeout(300)
-  const shot = () => page.locator('canvas.map').screenshot()
+  // A shot of the canvas once fonts and images are ready and two captures in a row are equal (in place of a fixed wait).
+  const canvas = page.locator('canvas.map')
+  const shot = async () => {
+    const settled = await settledScreenshot({ evaluate: (fn: any, arg: any) => page.evaluate(fn, arg), screenshot: (options: any) => canvas.screenshot(options) } as unknown as Parameters<typeof settledScreenshot>[0], {}, { timeoutMs: 4000 })
+    return settled?.bytes ?? await canvas.screenshot()
+  }
   const before = await shot()
   const box = (await page.locator('canvas.map').boundingBox())!
   await page.mouse.move(box.x + 300, box.y + 300)
