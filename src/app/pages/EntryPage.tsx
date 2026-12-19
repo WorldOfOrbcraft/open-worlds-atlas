@@ -1,7 +1,7 @@
 // An entry: its text, where it is on the map, what it rests on (claims, each with its nature and source) and
 // what the sources leave open.
 import { useEffect, useState } from 'react'
-import { claimNatureLabel, localized, type CitationLocator, type CitationLocatorInput, type ContentEntity, type ContentPack, type SourceRecord } from '@dajiaohuang/orbcraft/content'
+import { claimNatureLabel, isLocalizedText, localized, type CitationLocator, type CitationLocatorInput, type ContentEntity, type ContentPack, type SourceRecord } from '@dajiaohuang/orbcraft/content'
 import { citationLocator } from '@dajiaohuang/orbcraft/content/model'
 import { LocatorCite, PlacementBadge, VerificationMark } from '@dajiaohuang/orbcraft/react/model'
 import { Badge, StateMessage } from '@dajiaohuang/orbcraft/react/ui'
@@ -62,7 +62,7 @@ export default function EntryPage({ index, world, id }: { index: SiteIndex, worl
       {placement?.note && <p className="note"><T en="Placed on the map" zh="地图上的位置" />: <span lang="en">{localized(placement.note, 'en')}</span></p>}
       {e.body ? <div className="body"><Markdown text={localized(e.body, lang)} /></div>
         : <p className="note"><T en="Only a gazetteer line so far." zh="目前只有地名录中的一句说明。" /></p>}
-      {typeof e.attributes?.hint === 'object' && e.attributes.hint && <p className="note"><T en="Where the sources put it" zh="原作中的方位" />: {localized(e.attributes.hint as any, lang)}</p>}
+      {isLocalizedText(e.attributes?.hint) && <p className="note"><T en="Where the sources put it" zh="原作中的方位" />: {localized(e.attributes.hint, lang)}</p>}
 
       {pending.length > 0 && (
         <section className="pending">
