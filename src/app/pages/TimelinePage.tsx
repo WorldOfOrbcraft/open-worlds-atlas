@@ -7,7 +7,9 @@ import { useMemo } from 'react'
 import { fictionalTimeSystem, localized } from '@dajiaohuang/orbcraft/content'
 import { TimeText } from '@dajiaohuang/orbcraft/react/model'
 import { idOfRef, type SiteIndex, type WorldId } from '../../data/types'
+import { Breadcrumbs } from '@dajiaohuang/orbcraft/react/shell'
 import { Link, T, useLang } from '../ui'
+import { href } from '../route'
 import { useOutline } from './WorldPage'
 import { StateMessage } from '@dajiaohuang/orbcraft/react/ui'
 
@@ -22,7 +24,7 @@ export default function TimelinePage({ index, world }: { index: SiteIndex, world
   const events = [...(outline?.events ?? [])].sort((a, b) => b.time.older - a.time.older)
   return (
     <section>
-      <p className="crumbs"><Link to={{ page: 'world', world }}>{localized(info.title, lang)}</Link></p>
+      <Breadcrumbs className="crumbs" label={lang === 'zh' ? '路径' : 'Breadcrumb'} items={[{ label: localized(info.title, lang), href: href({ page: 'world', world }) }]} />
       <h1><T en="Timeline" zh="年表" /></h1>
       <p className="note"><T en="Dates as the sources give them; where the sources disagree, the entries say so." zh="日期按原作所载；原作自相矛盾之处见各条目说明。" /></p>
       {!outline ? <StateMessage kind="loading" language={lang} /> : (

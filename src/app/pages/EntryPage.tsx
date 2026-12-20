@@ -7,7 +7,9 @@ import { LocatorCite, PlacementBadge, VerificationMark } from '@dajiaohuang/orbc
 import { Badge, StateMessage } from '@dajiaohuang/orbcraft/react/ui'
 import { loadEntity } from '../../data/load'
 import { ENTRY_KINDS, idOfRef, refOf, type SiteIndex, type WorldId } from '../../data/types'
+import { Breadcrumbs } from '@dajiaohuang/orbcraft/react/shell'
 import { Link, Markdown, T, useLang, useT } from '../ui'
+import { href } from '../route'
 import { useOutline } from './WorldPage'
 import { SITE_WORDS } from '../../data/words'
 
@@ -47,7 +49,7 @@ export default function EntryPage({ index, world, id }: { index: SiteIndex, worl
 
   return (
     <article className="entry">
-      <p className="crumbs"><Link to={{ page: 'world', world }}>{localized(info.title, lang)}</Link> · {localized(ENTRY_KINDS[kind] ?? { en: kind, zh: kind }, lang)}</p>
+      <Breadcrumbs className="crumbs" separator="·" label={lang === 'zh' ? '路径' : 'Breadcrumb'} items={[{ label: localized(info.title, lang), href: href({ page: 'world', world }) }, { label: localized(ENTRY_KINDS[kind] ?? { en: kind, zh: kind }, lang) }]} />
       <h1>{localized(e.name, lang)}{lang === 'zh' && e.name.zh && <span className="original"> {e.name.en}</span>}</h1>
       {e.aliases?.length ? <p className="aliases"><T en="Also" zh="又名" />: {e.aliases.map(a => localized(a, lang)).join(' · ')}</p> : null}
       {e.summary && <p className="lede">{localized(e.summary, lang)}</p>}

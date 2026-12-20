@@ -23,7 +23,9 @@ import { MapCard, ZoomControls } from '@dajiaohuang/orbcraft/react/map-ui'
 import { StateMessage } from '@dajiaohuang/orbcraft/react/ui'
 import { regionFill } from '@dajiaohuang/orbcraft/themes'
 import { LANDMARK_POINT, OPEN_WORLDS_THEME as THEME } from './theme'
+import { Breadcrumbs } from '@dajiaohuang/orbcraft/react/shell'
 import { Link, T, useLang } from '../app/ui'
+import { href } from '../app/route'
 import { useOutline } from '../app/pages/WorldPage'
 
 interface MapData { topology: RegionTopology, detail?: DetailLevels, painter: RegionPainter, routes: { id: string, name: { en: string, zh?: string }, geometry: GeoJSON.LineString }[] }
@@ -236,7 +238,7 @@ export default function MapPage({ index, world, focus }: { index: SiteIndex, wor
 
   return (
     <section className="map-page">
-      <p className="crumbs"><Link to={{ page: 'world', world }}>{localized(info.title, lang)}</Link> · <T en="Map" zh="地图" /></p>
+      <Breadcrumbs className="crumbs" separator="·" label={lang === 'zh' ? '路径' : 'Breadcrumb'} items={[{ label: localized(info.title, lang), href: href({ page: 'world', world }) }, { label: <T en="Map" zh="地图" /> }]} />
       {world === 'valdris' && <div className="map-search">
         <label><T en="Find on the map" zh="地图内搜索" /> <input type="search" value={query} onChange={event => setQuery(event.target.value)} /></label>
         {needle && (matches.length ? <ul>{matches.map(item => <li key={item.id}>
